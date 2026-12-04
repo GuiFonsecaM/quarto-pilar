@@ -203,81 +203,74 @@
   "anomes": 202606
  },
  "C0080367": {
-  "resumo": "O Banco Master chama atenção pelo alto custo de captação, baixa liquidez e aumento da inadimplência, além de alertas governamentais sobre riscos. Contudo, alguns indicadores como o ROE permanecem dentro de patamares considerados saudáveis, gerando divergências entre dados e narrativas de risco.",
+  "resumo": "O Banco Master chama a atenção no radar de risco por combinar indicadores financeiros pressionados — como alto custo de captação, baixa liquidez imediata e falta de divulgação do Índice de Basileia — com um forte crescimento de crédito e captações. Além disso, a instituição é citada em diversas investigações prorrogadas no STF sobre aportes de fundos previdenciários e contratação de influenciadores.",
   "pontos": [
    {
-    "texto": "O custo de captação está em 25,7% ao ano, 2,7 vezes acima da mediana dos pares, indicando pressão sobre a rentabilidade.",
+    "texto": "O banco apresenta um custo de captação elevado de 25,7% ao ano (2,7 vezes a mediana dos pares), concentrando 88,4% da sua captação em depósitos a prazo (CDB).",
     "evidencias": [
      "F1",
+     "F5",
+     "F6",
      "F10"
     ]
    },
    {
-    "texto": "A liquidez imediata representa apenas 0,6% da captação, muito inferior ao padrão do setor, expondo vulnerabilidade de curto prazo.",
+    "texto": "Existe pouca folga financeira imediata, com a liquidez representando apenas 0,6% da captação, associada a uma parcela significativa de 40,2% do ativo alocada fora de caixa, títulos, crédito e cartão.",
     "evidencias": [
+     "F2",
      "F4",
      "F11"
     ]
    },
    {
-    "texto": "88,4% da captação provém de CDBs, com aumento de 6,7 pontos percentuais em 12 meses, sinalizando alta concentração de funding.",
-    "evidencias": [
-     "F5",
-     "F6"
-    ]
-   },
-   {
-    "texto": "A carteira de crédito cresceu 55,6% em 12 meses, superando o crescimento da captação (34,9%), o que pode elevar o risco de crédito.",
-    "evidencias": [
-     "F9",
-     "F8"
-    ]
-   },
-   {
-    "texto": "A inadimplência subiu 5,5 pontos percentuais, atingindo 6,8% da carteira vencida há mais de 15 dias, indicando deterioração da qualidade dos ativos.",
-    "evidencias": [
-     "F7",
-     "F12"
-    ]
-   },
-   {
-    "texto": "O índice de Basileia não foi divulgado neste trimestre, reduzindo a transparência sobre a solvência do banco.",
+    "texto": "Houve interrupção na transparência de um indicador chave de solvência, pois o Índice de Basileia não foi divulgado no trimestre recente.",
     "evidencias": [
      "F3"
+    ]
+   },
+   {
+    "texto": "A instituição é alvo de apurações judiciais no STF envolvendo a prorrogação de investigações sobre aportes do Rioprevidência, agentes públicos e contratação de influenciadores.",
+    "evidencias": [
+     "N1",
+     "N2",
+     "N4",
+     "N6",
+     "N7",
+     "N8"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Apesar dos alertas governamentais, o ROE de 11,5% está em linha com bancos saudáveis, não evidenciando perda de rentabilidade.",
+    "texto": "A carteira de crédito cresceu 55,6% e a captação subiu 34,9% em 12 meses, mas ao mesmo tempo a inadimplência subiu 5,5 p.p. atingindo 6,8% e a liquidez imediata permaneceu em nível crítico de 0,6%.",
     "evidencias": [
-     "F13",
-     "N2"
+     "F4",
+     "F7",
+     "F8",
+     "F9",
+     "F11",
+     "F12"
     ]
    },
    {
-    "texto": "Embora as notícias enfatizem risco de investimento, 88,4% da captação vem de depósitos a prazo, fonte tradicionalmente estável.",
-    "evidencias": [
-     "F5",
-     "N5"
-    ]
-   },
-   {
-    "texto": "Os alertas ao setor previdenciário não mencionam o índice de Basileia, que permanece não divulgado, gerando lacuna de informação relevante.",
+    "texto": "O banco manteve forte expansão de captação e rendimento (ROE de 11,5%), porém deixou de informar seu Índice de Basileia e enfrenta inquéritos sobre a legitimidade de aportes recebidos.",
     "evidencias": [
      "F3",
-     "N4"
+     "F8",
+     "F13",
+     "N4",
+     "N7",
+     "N8"
     ]
    }
   ],
   "acompanhar": [
-   "Divulgação e evolução do Índice de Basileia",
-   "Tendência da inadimplência nos próximos trimestres",
-   "Variação da liquidez imediata sobre a captação",
-   "Crescimento da carteira de crédito em relação à captação"
+   "Retomada da divulgação e nível do Índice de Basileia no próximo balanço.",
+   "Comportamento da liquidez imediata e do custo de captação frente ao avanço da inadimplência.",
+   "Desdobramentos dos inquéritos e investigações prorrogados no STF."
   ],
   "metodo": "ia",
-  "chave": "ed264f477057",
+  "chave": "0bd4615c4491",
   "fatos": [
    {
     "id": "F1",
@@ -335,70 +328,245 @@
   "noticias": [
    {
     "id": "N1",
-    "texto": "A irritação de Alexandre de Moraes com Gonet no caso Master",
-    "data": "2026-12-03",
-    "fonte": "O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVU5UN0VRb3plMGMwdjdTTnRaOG90aF9LbEV1TU9RSUlGTURJVkpnckJMR0dNR2hNcTBVYVdmN1BMVlhDelVvRFRVdGZfdmV6V002WFZ0bHZJOTN4QTRlcHRvZDdLS1F2bWJmZnJBQ2xVUUVjT2R1T09JR1dZZ2NzTlpHX0lvTDBDQXBCdUJ5V3M3a3NMYXpKT3psSnpTQ3Ntemh2eFhNSjVoNWNTdmQyVmc1TjFkSXN2UHNfNE530gHMAUFVX3lxTE8xZEJzbkhmdkpwUExlTENZeVdXQlZYb2JYNEM4Sm9Xb2xyaFBrMjJDRjRaOTZzSUVOdm9vbjJQQUxfN0FjcHFMMVI5c29HSzNnNHRaaDEwWHBSc3RNa3JTY0oxV1RJS3pyTjkwTG5wcjZnZ1hfTTFmTUpzOUJ1Qzg1Q3ZnUHJhbV9reUxYd0dWemRnNmVmaFdpZkt4d3ctTjFTbDN1WnVJbXQ1UlpfSVhqNzdJWlRSZEZBczJ5enVhOXFKT01hZ19pYlRjTA?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "STF deve deixar para 2027 discussão sobre abertura de investigação de ministros por elo com Master",
+    "data": "2026-12-04",
+    "fonte": "Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0hKTlZLdDduM2FYa2Y5NFdJV1d6dFVDMENpWWRzbkRHNVpEVmx1OHluWmpYVFpXX0xzWlJzYTZvQTY0eElEQmMtUWlWTEpoUkQ3QndwSFAzdWpaUTZHNDNvVEJhM1FOelZ2UHNuWFd4T3VwOThTX1pZRFhWbThrVXJvLTZvdWEtQUR4YllBNTFDcEczckl5UjJKXzdXcHNRWXNmTENFNGY1QnBHMlN1SW01M1Ftb1hvbEVkc2pvbzRpTzlOTmtlTmUxSndieVRacHFyOTdib3FBX1dBVVY5eGNn?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N2",
-    "texto": "Governo diz que alertou fundos de previdência sobre riscos do Banco Master",
-    "data": "2026-12-02",
-    "fonte": "ISTOÉ Independente",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeENYVHVIU3ZHNlhCbTV0QXdBVV9WT2c1alNPWGFRQlM0ODh1dEVJUVNrWGR1XzZra3EwMEQ4SG8xQ3pMT3duRXlCUjFObmVjNm95ZzNWOXFrYXdzcWNGQUlMTXdUN2JUQnZkVHA0bXBKQWVpYkJlMkVoZUpkR1RtdQ?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Fachin prorroga por 60 dias investigação contra Claudio Castro no caso Master",
+    "data": "2026-12-04",
+    "fonte": "InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXJPZVBINVhNSXhoWGlmTXJfc1o0TU5LRXNxNWw0Vi01aXR4dkFPVGN5eG9qVTMyZzYxX0c4QThiVnpkWUExUHI0TENUV2RIYjZ4MTZpZkdrOFdnQjZMQUZPTHlHMkZBOE1fampJaktZUzdwS1lrSmxxTTVlTjBCOHB4MXdWN0lQMkdadHJVRktTTXVaUUJPWElVYUQxOGZPb001UDkySnRuMGYwbFVqc3JCQ19IUjDSAbwBQVVfeXFMT191eHFxOVFLaDlNRk0xSVViSTd0MzUxWlh0VW9CaFZ0LWdHSE9KbjFoWWF5V3pROTZmUHpRMElOUHpNeFlTSnlBNTl1cWJIeWotbEdaNkxaelAtUXNzUkdhQXgxSFhVR1o2N0VyZmNsM3JRUTAyY3p6WU1uV2JpUkM5QmFVbzB4MXFIX3YtdWFCSTY5U2RDb0dQeE9xNkoxU3NzQ0UyRkdvMXRWdWFMdVR5aWpUWktKM1BINHA?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N3",
-    "texto": "PGR defende mais 60 dias de investigação sobre ataques ao BC",
-    "data": "2026-12-02",
-    "fonte": "SBT News",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTVkc1pkYlVKekRzcW5McU14SmhnOTBWaTdYOWVrZmE5b3UxeFc4cDNJNldOTEVVR3JYenZ3OWJIbjJ0amhXb2RaYWJNSDB5LUw2OTRBd3oyeTRYd2JteUlmX2pVU3NxZ0VUVHNQcmZVbDJpTVRNUjU1SWFKb0EtQVlsTGtOdDJxMmFhLUdUYzhlVExuZUF3Q29OWDdIR1dNeWZoXw?oc=5",
+    "texto": "Fachin prorroga investigação sobre influenciadores e Banco Master",
+    "data": "2026-12-04",
+    "fonte": "Capital Política",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEZTZ0k5SjQtTm9UaE9ORmR4VXJuLVdoY3UxUHpPUGZtaUc1WWpSVDdJQVF6Y0M1YVF6NmFhM2FxazRqU2NGZnlJR3pqcGJ2RWQzWi1OSTJaREc5YlZYYUZqeERMaDUtMG10WHRiLXloY1lpN21pNmtWcXktNWtPMy1iYkd3OTlITUR6dzkxUQ?oc=5",
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N4",
-    "texto": "Governo alertou regimes próprios de previdência sobre riscos do Banco Master, diz ministro",
-    "data": "2026-12-02",
-    "fonte": "Portal 98 FM Natal",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeTFpelJkeXdVRHFNM1dIZm5Ick82T0M1NklRRzBzN0stYzdrazM3Nk43d1FDRE9pMmpQRVFBVnZrQnJzcjBjcGJCaWdfRmhlTzQxX0VMdTRjLVRweTYteU16VlZQRWdzOU9vLTFIa3JjdUIwa1J6TjhUcV9QQlJYa0FiM3poZi16ZjN5M1lyTGl0WmhQMFNOQi1mNkNCT2M?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Fachin prorroga investigação sobre aportes do RioPrevidência no Master",
+    "data": "2026-12-04",
+    "fonte": "CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlJEMTFPZ1hNdTU3cG5OQ1hrbjd2NWxIakFEdkFJNEphQkoxZzg5c3ZwYTZsNVd0WldkVDhrQVo5aFk0blNNX0luUTF1azVsNEFybENwZHVpeVNfRjFwRDBIRC1yS0x1VGc5YlRyeVZnbW9KdlJQNFM4VWhqeFNyeEREUUFoeXQ3d0xuS1pmeWpOYzhqYy1lS3lDdzNJOF9oYkdGOFBDd2tBVFhFSHc?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N5",
-    "texto": "Governo alertou fundos sobre Banco Master, revela Wolney Queiroz",
-    "data": "2026-12-02",
-    "fonte": "Capital Política",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16TV9RblpfeE9vNFlVa2MxWnF3cEYxVG55Ym1ONk5xdWtfcEJ5YV9vUGlpWmlJTVVtM05XaGNhQWRsU1lRdFlLSl81MzlEbXNRZVA2SlB0QldlTk5oNXg0UkRESE4yenFtMXhF?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Caso Master: Fachin prorroga inquérito sobre pagamentos a influenciadores",
+    "data": "2026-12-03",
+    "fonte": "Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRzNrSktJRERYb0pabnl4WUhJVjhhc2lyalFBZlJKMDNqemg4emcxR1M2MHAyNEdGZlVjRXFSbzA5cDdKWkhhUWpBNG1UTkVUTkFDOFdGWGtVSEJLaFVCSDMwTnVUTUV3clRFVUxLTWhfMGtIWmdWNUt0aXBkNXJ4NWs4VGVPNEVRLXZwN0RLX0FMcWdYeDY4RllEdS1DT1k1cGsxblpXaUVZN1MtSF8tN2hsYUVMQWJTUGRObmJWd2wxWkk?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N6",
-    "texto": "Wolney diz que governo alertou fundos de previdência sobre riscos do Banco Master",
-    "data": "2026-12-02",
-    "fonte": "Monitor Mercantil",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR01CdUt4WVZXQW5LVmZXZnZ1NllTblMyWmI5cE1fUEJiZEFnUENDdmw4b3RuczRxdXNfRWdTZnpZckdfeWtURFFJMl91V0xZLWd5cEpYRjhwTldfTmRUeWFjc1Nybk80bzE0Z2prajBJVUlxY3A0M1dLaU9pd2dDUk5zelh1eFhpLW14b00zSm5ITlNPWTc0dEx6TmpFY0Rxdi1iRmNhUFNjT1BRbVEzZUgyTm8?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Fachin prorroga investigação sobre influenciadores contratados para atacar BC e defender Master",
+    "data": "2026-12-03",
+    "fonte": "Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUTlXVVBkRExUb25JdGF4TTgtTDRpUW45dVoycTA1djdWUWRWOE1EWm14YTE5blpHREgtaUN3QXI2UnZzQ3d5aWYzVWtZNzQ4TVQ0SDRfcXlGS1FCN2gxWmF6emRWU0RZTGxicXI3c2tKYnVGTFpJaXlMWTcyajJfUVNOakFEdWEydE1BNG8xNWJXdWlVRDk0TGRIcloyejFxMXVfX3hCMktMT3d3NUg4Umxpc2tzY0RROXJiUGxiUkt4YkpzX0hBRVpuNEYwRnBSZzZRbERobXdMdFZjSHlWVGJwNFRXTEdQ0gH3AUFVX3lxTE85bkR6N0xmd0hXd2h3NmRtdVlldWZhcW1lY19fVFBTYy1uMURmQkNNZFFRNU1XOXdka2stNzlFOE4xRG5oUl9CVHc0ZXhtNGdZS054eHg0cFlTWExlb3pYOHNnUkFBUjFBRnVPZlo0OXhGTjBZek9pYjNQNXYzWjdVVU55RndkT2ZrWHBfQ3FuTHZheXRSMnFvRGJhZUpoczNMblk1UEl1bGRySGJiT0F4OG5RVzBfVENzeFo1SndVVzF6M1RvNGw3bTh6aDkzbFJpXzNOS3ZXUTJzRWVBMFdBN3RLWDRneWNzYjN2VEo5eU15ZUI0ZVE?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N7",
-    "texto": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que o governo federal alertou gestores de regimes próprios de previdência de estados e municípios sobre os riscos de investimentos no Banco Master. Segundo ele, a maior par",
-    "data": "2026-12-02",
-    "fonte": "Instagram",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvbzU0cDZDdldnZlJWcHpXUFZBRHI0LXZ5cGdzWktIRTA5M19wblBGRTVsTkd3QnVIczN2MlNZQkItT2xNMW91ekZ5TnBBUDdHU1E?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Fachin prorroga inquérito que mira Claudio Castro por aportes do Rioprevidência no Master",
+    "data": "2026-12-03",
+    "fonte": "Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPenl4akJqMTcyNGpOUmxrS29xUDAwdlhxLVVpSk5TU2VfU2FCUTk4WTJ6MktwQ0RPWElNbXN1cWhPcHAxVzZKOS1OLU1zNGtWLUpFcGhrNGlZYlJDa3FuNWkxWE5yWjB5V2czV1BiLV9SQ3o4OTdfUjFPbE4tcUZURHZhd0ZMTWdGc2U1cGZmZVJfOVBaX2RONjJFWHNGWlNKbTk4RDd6S1Q4LXFVc1Ntd21FZm85aTE0bHZ3QWQyeEZRTEdvUzNlSWxBZkZDU2xrUHRXcGVsRklIVVY3RkdTeEdHa0tfTDdrUmhQTWUwRjfSAf8BQVVfeXFMT2pIQkRwWXA1bHZrdjg4Z2JJSmtoUXZmaFFodll0ZkZxMTVaNlRhR1BWS1pJYjhmbHJaREhXb0dkQnRHdTd2YnNUMGtJaG9wR1pzOEJZQnJpc0s5T09hcDJMX05pU2FLT3BaRWZqdjJPYUppYnZiZ2k4dkVpVG1rRkJVeFhTZE9nbnhSZXFzVGRISV9IcXZSM0lGNjN3MkdPTWtZZXV5eWNBSWZIaV9seEROT2NicnRDa2FldnM2VUt2V0ltcDFjRjNQanI1R0hQWmdWLXhzVGtGUDZiUnFJX1pzZjY3Qnd1RWdLcUtvV19pdTJzbS1IUk90ajUyc040?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N8",
-    "texto": "Ministro da Previdência diz que gestores foram alertados sobre investir no Banco Master",
-    "data": "2026-12-02",
-    "fonte": "A Crítica de Campo Grande",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGcxWE5QNWdCZTVkRVBjdFJHZnNhUURQOXQyWi1qQWh5M3JFV1FTRFd2Sl9DQkFJb1NzQUtUOHczXzU3N3NXWDJYN3V6UHliQWhsNDAwZURsTk1udFpscmJhNmxCYm5sc0hUN0FLeWVjY2NHVjNWTmY3ZTByQVg3T2tGVGhCTi1wTHVyVDdDWmpTdnR5cTlPVVl6NG8xZkRTNDhUT0UxZG90MDhwcXd2dQ?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Fachin prorroga por mais 60 dias investigação sobre possíveis crimes de Castro em conexão com o Rioprevidência e o Banco Master",
+    "data": "2026-12-03",
+    "fonte": "G1",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNUl2TXhRa3kwU2dwdFcxZURkbW55NHNYeGprSDY2VDRRN0p3WS0yZXEzUzkxMGVMYTF3NWcyVnZQX19fd1lhYlBUTzVESzdJeXpCc3dNalRGb2k1N0pwQjlkYlRrRzJmYjF1M1FnLTFCaVVUb3FrOEJfRkZXd2VIaG9SS0JwS2hMYkxRUHY4T09lSERqaVBPOXhKeGZ0b1Rnbm5qSkRWdWR2dFdDVDVSY2JIaEV3NU02X1FGcU9MR01VVDczZ1VpWkpIZndneTVOVGNJdFBTU0VoRDQ3eFM4MFJ2aHBhVHVvM1ROM2F4S0ZVMWpqM1dRWFoxSm1uUFl6eGlPTEFtS2ktOFlLUHpVSm9OeFJIV3FiQU440gGqAkFVX3lxTE9KVkZsUnJDVUh5Y0NPSUZPM2ZCUjlUYnlOOTByVDhjRzlfdFI4TnNlWDJJRFZQUks2YVptalk0eVJQWGNBN0xHdjUwS2hpb09FOU1zanNTeWFvX2pvbUZmQ19CaEdBLVRzc1NsV0JKRlE4M0s0VHBZeDczb2p4emg2QmhMdWZvX1dhbmlpd2IyVjl2NXlPUGZSYldZZ0ZMRUNJaG1mWTNrNG5TajhjS1pEcGNmcFF5aWVMUDg0WGNVOTExY3NucXluUXhfd0tESnZpRW5Mc0MybUNpdzlsRi1jR1lPYm9URFV2bHVSa3JiWFZSdEowYnJOUXZoVlNoTmhnS3ZyVHpUNllRQXJ0b3BiX1p1RE53MWszc1RIR2N1a3dCZzdMci1HVlE?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    }
   ],
   "anomes": 202506
+ },
+ "C0080941": {
+  "resumo": "O Banco Genial atrai atenção do mercado por apresentar indicadores financeiros em nível crítico, com o Índice de Basileia operando abaixo do mínimo exigido e prejuízo no acumulado de 12 meses. Além da deterioração dos dados de balanço, a instituição foi citada na imprensa por intermediar operações de títulos financeiros sob apuração das autoridades.",
+  "pontos": [
+   {
+    "texto": "Deficiência de capitalização: O Índice de Basileia caiu para 7,8%, patamar inferior ao mínimo regulatório de 10.5%, acompanhado de um patrimônio líquido que representa apenas 2,6% do ativo total.",
+    "evidencias": [
+     "F1",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   },
+   {
+    "texto": "Deterioração do resultado financeiro e inadimplência: O banco registra prejuízo com ROE de -35,3% e taxa de inadimplência acima de 15 dias em 7,0%.",
+    "evidencias": [
+     "F2",
+     "F11",
+     "F12"
+    ]
+   },
+   {
+    "texto": "Citações em investigações sobre intermediação de títulos: Reportagens apontam a participação da instituição na intermediação de R$ 92,25 milhões em papéis do Banco Master destinados a previdências municipais.",
+    "evidencias": [
+     "N3",
+     "N4",
+     "N5",
+     "N6",
+     "N7",
+     "N8"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "A instituição divulga análises recomendando investimentos no mercado enquanto seus próprios números mostram prejuízo acentuado e desenquadramento do limite mínimo de Basileia.",
+    "evidencias": [
+     "F1",
+     "F2",
+     "N2"
+    ]
+   },
+   {
+    "texto": "Houve um avanço substancial na captação de recursos no mesmo período em que a carteira de crédito sofreu forte retração, gerando uma divergência de ritmo de 71,0 p.p. entre as duas operações.",
+    "evidencias": [
+     "F3",
+     "F7",
+     "F8"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "Ações para recomposição do Índice de Basileia e do Patrimônio Líquido para atendimento das exigências do Banco Central.",
+   "Evolução da inadimplência e da rentabilidade operacional nos próximos balanços.",
+   "Desdobramentos e impactos reputacionais ou operacionais decorrentes das apurações sobre a intermediação de papéis."
+  ],
+  "metodo": "ia",
+  "chave": "bad02effc726",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Basileia de 7,8%, abaixo do mínimo de 10,5%"
+   },
+   {
+    "id": "F2",
+    "texto": "Prejuízo em 12 meses (ROE de -35,3%)"
+   },
+   {
+    "id": "F3",
+    "texto": "Captação cresceu 71,0 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F4",
+    "texto": "Basileia caiu 4,3 p.p. em 12 meses"
+   },
+   {
+    "id": "F5",
+    "texto": "Patrimônio líquido de apenas 2,6% do ativo"
+   },
+   {
+    "id": "F6",
+    "texto": "Índice de Basileia: 7,8% (balanço de jun/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da captação em 12 meses: 29,3% (balanço de jun/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da carteira de crédito em 12 meses: -41,6% (balanço de jun/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Custo de captação em 12 meses: 7,8% (balanço de jun/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Liquidez imediata sobre a captação: 22,6% (balanço de jun/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 7,0% (balanço de jun/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "ROE em 12 meses: -35,3% (balanço de jun/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Levantamento da Genial Care aponta: 1 em cada 6 crianças iniciou intervenção antes do diagnóstico",
+    "data": "2026-12-03",
+    "fonte": "Canal Autismo",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbjNRaV9ubHNILXExcUl5QnpnNHVsRmxCTXpYT0JUdUxldml3Sy1IZERMb01GR1RzSno1RkJDenVoUmg3MVh5d3Y5M1BfckxCQnNpU2tWZ3RlQmlUbDZ2emxoWlBIZzVPdk9Od0R2Sk1VazIzcW5oTXVwbnhZaklJdnRxbDE1algxc0s3ZjBacnA0dS1Fc09tX215QW1fZzE5QVE2UlBjZ0NtZEJPSHpUUDVkYl9nOTY0Qlh5emI4Y1RrRlFoc1pYeWROcjlYUlBxMW53?oc=5",
+    "tipo": "Liquidação, intervenção ou RAET"
+   },
+   {
+    "id": "N2",
+    "texto": "Genial aponta 18 FIIs em destaque para dezembro após recuperação do IFIX",
+    "data": "2026-12-02",
+    "fonte": "melhorinvestimento.net",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcERYRGFkd01nOHh6YjV1R25TSElKTEp5dlpCRDk5cDY4TWVqcm9CQjY2cXlIZ3BnT19tX1pPSEJPMXd4VkFiRzFvNy10WXRlMEVnLTN2NDZtVGRWcWltMlFhS3hsMENxVDI0a1A0emdsZzJlWVRBMWw3bklibDhFTUoxd2VMck0xZHB1OEw0bnppYjhPaUhrTQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
+    "texto": "Banco Genial intermediou R$ 92,25 milhões em títulos do Master para previdências municipais",
+    "data": "2026-11-25",
+    "fonte": "BPMoney",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcGM0M0l0bjBybTBqNHhoamVCanpPN1pIbGdDcllkVVRUc0w3VTVwSVlMRTJNSDdWVjlJWktQNVZwRmV2dGtsdVJ0RDc3eG1sWl9YcFVyODhsWkt0alBpS0JTaWdJN2V1dnZNYnJHNGJNZGMwWFVBQmJGSU56WXlfa2x3NEdOZXdIZzlDVUs2ejlrdw?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N4",
+    "texto": "Genial intermediou R$ 92 milhões do Master a previdências, mostram mensagens da PF",
+    "data": "2026-11-25",
+    "fonte": "Painel Político",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDFhSlBpMGVybjFWOHE4SEtEN2w3eXUtb0pBaTdGTjB1X21iNFBpdTZVY3plUVlkN1FMcGRQdW8tZVNXRDdrXy1SVUNOM25FdTA2ZnVsMGdPYURfZUN4SlhGalpYTENkRllMLWFqUllNV21ld0Z4NDRBRnRNRU90Vnd2UWxvMzBJbGhISDVjMXVoaG5PSWZ6TEx3M3o2a015VVZVWTdqLUpSb0E?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N5",
+    "texto": "Banco Genial intermediou R$ 92,25 milhões em títulos do Banco Master",
+    "data": "2026-11-25",
+    "fonte": "BM&C",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmxiNGowSmxRWEItb0xfWHV4QWJhMXRtWlpWR0dsMlltTTRTQ2RGSkFhM295a05XZE1BNl9EMWNMYWxLMkE2b1VHb1NhX0czRmRuM1Uybk9JWG4xQ0JUNjZJMDJaMFZ0eGtxOFd0c3VSVG96TFlWUnp2Q29rZlMtYlpJQnltSy1FTFE4R3hPb2NDSmlzSXZNeENrRXNmUXNUb2NxU3VB?oc=5",
+    "tipo": "Venda de carteiras ou ativos para gerar caixa"
+   },
+   {
+    "id": "N6",
+    "texto": "Banco Genial, citado na Carbono Oculto, intermediou investimentos de previdências municipais no Master",
+    "data": "2026-11-25",
+    "fonte": "O Potiguar",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazRBUkN6ODA0U0N0NmRVZklKbVZRSHN6VjVXZEFITHZZcTFIWEpCVlpxMHhPbkJHWC13NzhZNlREby1vemJENjZ2dmlkd19lbkV5bHRidDJlRl82Z0hmWTBTUmVkWFdscFFRTTVra2g4Qk5lbF9lRmpXWjhxcElPLVRadGwyNFZIRzJiaHhCRXVmc0ZpaW8tdk1iR0VRNzFhR2tLc2hyYV9QV2lFeXlELWZGR3BES2g4bzQzdlVPYnRRQ0pQWVVHSg?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N7",
+    "texto": "Banco Genial repassou R$ 92 milhões do Master a previdências, apontam mensagens",
+    "data": "2026-11-25",
+    "fonte": "Rádio Metrópole",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUWNpT2dlMUExUzE5Q2k4TnBacDVlVU9OX21rNU9LTHFEZ3N6UFNpNkExS01lWGhMRDl2Tlp0REpVUktXZUFoY1NpWTB1SDVXTFRheWdkZVExc0RzS21lUzBmVWdrXzJwbFpMaVpPNjctaEZkcHUySHZUNFZyU0padFFMM3hDRTZnaHh3UkFlX1pRcjdQRzVkUmdPaGxtQmpVQldUOFJ5MzRqTU9nTklMS1o5ZjZlSXc4TEs5YTBGcHFJZXhDR3Y3emFaakxtVXc?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N8",
+    "texto": "Boletim UOL em 8: a alta do dólar e os papéis do Master no Genial",
+    "data": "2026-11-25",
+    "fonte": "UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaUQwb0IyMEoyWVRhMGFybkEyVzZMc2tJOEdiUHB1WUtRbDJpUTNaOHpBWVdDRmh0MFhMSnRjeEltZVkyUzVhNTMxbUttQUZQbGU1OVA1cGpVeTg1MVBMS3lFcWpTdWNJcTh0dHRvRzRkU0dVTkI2azJuUnZEMGx6Q2piWEdjOFpQSmpWdmlDUTdyaTVuYlpBdVV0UVpqT0NBcm9ncUFscGFDTXM2aEdaY3NmdFpfajRaSGxrVHJ1dFBnTzJIdDZzVm9WbndyQQ?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   }
+  ],
+  "anomes": 202606
  },
  "C0083539": {
   "resumo": "O Banco Afinz chama a atenção do mercado por apresentar índice de capitalização abaixo do exigido pelos reguladores e inadimplência muito acima da média. Além disso, a instituição enfrenta rentabilidade negativa expressiva e baixos níveis de liquidez imediata.",
@@ -521,64 +689,54 @@
   "anomes": 202606
  },
  "C0080642": {
-  "resumo": "Porto Seguro chama atenção pelo alto custo de captação, inadimplência elevada e crescimento desproporcional da captação em relação à carteira de crédito. Além disso, recentes operações contra fraude eletrônica apontam riscos operacionais adicionais.",
+  "resumo": "A instituição aparece no radar devido ao custo de captação elevado e ao ritmo de captação muito superior ao crescimento da carteira de crédito. Além disso, a taxa de inadimplência se mantém consideravelmente acima da média do mercado, embora a rentabilidade (ROE) continue positiva.",
   "pontos": [
    {
-    "texto": "Custo de captação de 21,8% ao ano, 1,7 vezes a mediana dos pares, indica pressão sobre a margem de lucro.",
-    "evidencias": [
-     "F1",
-     "F9"
-    ]
-   },
-   {
-    "texto": "Inadimplência de 13,8% da carteira, 4,5 vezes a mediana, eleva risco de crédito.",
+    "texto": "A inadimplência alcançou 13,8% da carteira (4,5 vezes a mediana dos pares), apresentando uma alta de 3,8 pontos percentuais em 12 meses.",
     "evidencias": [
      "F3",
+     "F5",
      "F11"
     ]
    },
    {
-    "texto": "Captação cresceu 73,7% em 12 meses, 55,8 pontos percentuais acima da expansão da carteira de crédito (17,8%), sugerindo risco de liquidez e necessidade de reinvestimento.",
+    "texto": "A captação de recursos cresceu 73,7% em 12 meses, superando o crescimento da carteira de crédito em 55,8 pontos percentuais, a um custo elevado de 21,8% ao ano.",
     "evidencias": [
+     "F1",
      "F2",
      "F4",
      "F7",
-     "F8"
+     "F8",
+     "F9"
     ]
    },
    {
-    "texto": "Operação Dominus que prendeu três suspeitos de fraude bancária evidencia risco operacional e potencial perda de R$ 331 mil, ainda não refletido nos indicadores financeiros.",
+    "texto": "O banco apresenta ROE de 18,0% e Índice de Basileia em 13,9%, porém registra uma liquidez imediata sobre a captação de 3,1%.",
     "evidencias": [
-     "N1",
-     "N2",
-     "N6"
+     "F6",
+     "F10",
+     "F12"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Apesar das notícias de fraude que apontam prejuízo de R$ 331 mil, os indicadores financeiros (ROE 18% e índice de Basileia 13,9%) não mostram deterioração ou provisões específicas para esse evento.",
+    "texto": "Enquanto o noticiário destaca um negócio bilionário com potencial de mudar a visão dos investidores, os dados apontam inadimplência em 13,8% e custo de captação 1,7 vezes acima da mediana dos pares.",
     "evidencias": [
-     "N2",
-     "F12",
-     "F6"
-    ]
-   },
-   {
-    "texto": "A notícia sobre a cobrança de taxa ambiental não tem correspondência nos fatos, que não apresentam despesas ou impactos relacionados.",
-    "evidencias": [
-     "N7"
+     "F1",
+     "F3",
+     "F11",
+     "N1"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da inadimplência nos próximos relatórios",
-   "Variação do custo de captação e sua relação com a margem líquida",
-   "Provisões para perdas operacionais decorrentes de fraudes",
-   "Impacto da taxa ambiental nas despesas operacionais"
+   "Comportamento da taxa de inadimplência nos próximos trimestres",
+   "Capacidade de recomposição da liquidez imediata frente às captações",
+   "Impacto do alto custo de captação sobre a manutenção do ROE"
   ],
   "metodo": "ia",
-  "chave": "c251192ef16b",
+  "chave": "39528cbd052c",
   "fatos": [
    {
     "id": "F1",
@@ -632,6 +790,30 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Porto Seguro (PSSA3): o negócio bilionário que pode mudar a visão dos investidores",
+    "data": "2026-12-04",
+    "fonte": "Acionista.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNl90TDA3ZWk4UDI0Q3JnUnVVQkV0RkUyREp5UjRQTVp5UTBZbk5rbFNOVTZadEYzOEYwNVQ0cDdiWU1aT2JUZ1lROTdLYjJLNzZFenBFUnBSY1Bya3lLRVVaVlBENlhycVdlREVSMy12UmxUa0xYNlVqekEtVS0yRlJIZnpaUENzUm55X1VNLWRNNFNFV0lWMm9PZDFZMHk4TlVQb1EzaDY?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Porto Seguro amplia práticas sustentáveis na rede de oficinas com foco em resíduos, energia renovável e rastreabilidade",
+    "data": "2026-12-03",
+    "fonte": "Sonho Seguro",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaGhvSG5xX2tHRFpuT2U1ZXAxSkV0ckgzVXU2YnMxbXFoSHZaaC1rSUowT2xTTHJVeTR0S2pudkprWGpxUjkzMWVNZHlVRDhmbFlyM3RfWTNDbVBnZ1J2OUhRRVRYYXc5dkllZ3JLLWFBa3ZNdHA5TFo1Q0NoaEZBajhLS2QybkhkR1FiUnl2RDkxc1I2Q2lhOE1SSWZZT29VOER4aWc2TGh6Wi1pWU1wUHZYTUd5aXhTNkpkUEsyYXhpUVVWNllkVVRLWjZXaHRvTEJIdTBUV2JKbU9yOWlndGRhQWVUWmRxWW15RkM0bw?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
+    "texto": "Porto Seguro conquista habilitação para receber recursos extras do Fundeb",
+    "data": "2026-12-03",
+    "fonte": "oXarope",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWERFOE5CVTFwSnNwYmtOWWdmanM2WGVVQ3hSNWxoNHcxOUdKXzJQa0dJWTZxZFB2OE1xaXQxVmlvYXJhTVJYMXl6Um5BNFlULWwzcUNOckNMZFRtTWxVVzRRZW42RXJzakYyb3VVS3ZaRURPZElUN0VDNVduaVB6QmpHUEhPNHRfWnphYTRKX0hQNWdHRmFleFkwekFkT2c?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
     "texto": "Operação contra fraude eletrônica prende três investigados em Porto Seguro",
     "data": "2026-12-02",
     "fonte": "Relata Bahia",
@@ -639,7 +821,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N2",
+    "id": "N5",
     "texto": "Três homens são presos em Porto Seguro durante operação contra fraude eletrônica que causou prejuízo de R$ 331 mil",
     "data": "2026-12-02",
     "fonte": "Bahia Sul News",
@@ -647,7 +829,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N3",
+    "id": "N6",
     "texto": "Operação Dominus: três homens são presos em Porto Seguro",
     "data": "2026-12-02",
     "fonte": "bahia.ba",
@@ -655,7 +837,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N4",
+    "id": "N7",
     "texto": "Três homens são presos em Porto Seguro por suspeita de fraude eletrônica de R$ 331 mil",
     "data": "2026-12-02",
     "fonte": "Rádio Costa Sul",
@@ -663,298 +845,78 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N5",
+    "id": "N8",
     "texto": "Três Homens São Presos Em Porto Seguro Durante A Operação Dominus",
     "data": "2026-12-02",
     "fonte": "Taktá No AR",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEJVYkVVb185d1lUNHRnRVpqMi1PZ2Y3MlBUSERuNEZlWG9yYWNuX3pNRWNjV0xoU1ZLUkNGR0Q2bW15WVI1Z2NTeXJBcXhjWEV3b1E4UjdzOUNYLVVabXFvcjZBcVpvamVfREZZMXY1MHViUndOQjI1Z19FbVRGSzNfZjJvaWVDYmdTZTEtRENIWDZ4eEFZNkhKbw?oc=5",
     "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N6",
-    "texto": "Três homens são presos durante operação contra fraude bancária em Porto Seguro",
-    "data": "2026-12-02",
-    "fonte": "Aratu On",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWm83TXFkZGZ3bEw0aG1EXzhKRzhtbnVFc204bmppU2lra2xXUGg0QnRLX1dPTG9IQUxRTk9qR1UxTTIwZHBPejBMb2hxMk4zM2NiLTNaVlN1RW1BZVFzVmp2VnlqNWpDUmQzcWYycTVaM1RFMWpZT2pzMWhoak9aMHR0VHRTaFVKNnB1aXk4a0tJd1hER2RDdzZPcVB4MHhQOHRIdEM4V2wzTlpZWTVHdlhn?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N7",
-    "texto": "Porto Seguro inicia cobrança de taxa ambiental",
-    "data": "2026-12-02",
-    "fonte": "Rádio Costa Sul",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVd3emZuZzZWODNmcUo4a2psNGNEbFktZWdobHhveUM0NWVjWDhRNmh5NnNwLVMwb1lDNzEzcGxtSUxCVDd5ejRyclgzaF93eEFhSmpUWUtQdWNKTGZBNldGRl9BOEs4S3UwTkwya1djWUdvUk41NkZmMTRfVno2eFRJYTR5ejdYWkR3Qmg0LUZlSDJ1dVBRZ29lS1YzQV9vYWQ0?oc=5",
-    "tipo": "Outro assunto"
-   },
-   {
-    "id": "N8",
-    "texto": "Polícia Civil deflagra Operação Dominus em Porto Seguro contra suspeitos de desviar R$ 331 mil por meio de fraude bancária",
-    "data": "2026-12-02",
-    "fonte": "Bahia Sul News",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaUNzTVVGRFVHUlM5bV9vVGxpREFCcTI3QnRucFFZZUJyT1BpaG9qWHcxSGdwcmtIeFdmaUdReTl3cHJ3UDlNQ1F6NlB6T2xTdEk1Z2Q4ZF9jQktZRlhveDhySHZsZWFRQ1dHdkw5Ri1IVXd4SEF5b1ZWTzIzanhZTGdTRGx3SkR6MGJreTNnRV9YUmFIV3MtYjV2TDhrTjZHdXZIU2JSXzRPNWhVZlhuakx4bGdDeFdidFpjdEFGQ0tSa0Y4d0VNWk1tTGNPcHRMdmprV1JLTU5VY1plTWd0M3BYVVhieTRET1g5WHFKeV9EN3kzc1QzRmw4aG04U2QzQVdVOVFENkdpNUI4OGJRVnRXUk9fWTd1SEkwVk5Ud2VaaUk?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   }
-  ],
-  "anomes": 202606
- },
- "C0080941": {
-  "resumo": "O Banco Genial apresenta indicadores de risco relevantes, como índice de Basileia abaixo do mínimo regulatório, capital próprio muito reduzido e rentabilidade negativa. Ao mesmo tempo, as notícias divulgam atividades de intermediação e destaque em FIIs que não condizem com a deterioração dos principais indicadores financeiros.",
-  "pontos": [
-   {
-    "texto": "O Índice de Basileia está em 7,8%, bem abaixo do mínimo exigido de 10,5%, sinalizando fragilidade de capital.",
-    "evidencias": [
-     "F1",
-     "F6"
-    ]
-   },
-   {
-    "texto": "O patrimônio líquido representa apenas 2,6% do ativo e o Índice de Basileia caiu 4,3 pontos percentuais nos últimos 12 meses, indicando deterioração da solvência.",
-    "evidencias": [
-     "F5",
-     "F4"
-    ]
-   },
-   {
-    "texto": "O ROE acumulado em 12 meses é de -35,3%, refletindo prejuízos significativos e incapacidade de gerar retorno aos acionistas.",
-    "evidencias": [
-     "F2",
-     "F12"
-    ]
-   },
-   {
-    "texto": "A captação cresceu 29,3% enquanto a carteira de crédito recuou 41,6%, gerando um descompasso entre recursos captados e empréstimos concedidos.",
-    "evidencias": [
-     "F3",
-     "F7",
-     "F8"
-    ]
-   },
-   {
-    "texto": "A inadimplência está em 7,0% e a liquidez imediata cobre apenas 22,6% da captação, expondo vulnerabilidade a saques e perdas de crédito.",
-    "evidencias": [
-     "F11",
-     "F10"
-    ]
-   },
-   {
-    "texto": "As notícias destacam a intermediação de R$ 92 milhões em títulos do Master e a promoção de 18 FIIs, sugerindo atividade de mercado e confiança institucional.",
-    "evidencias": [
-     "N1",
-     "N2",
-     "N3",
-     "N4",
-     "N5",
-     "N6",
-     "N7",
-     "N8"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Enquanto as notícias celebram a intermediação de grandes volumes e o destaque em FIIs, os indicadores mostram queda de 41,6% na carteira de crédito e ROE negativo, indicando que a performance operacional não se traduz em saúde financeira.",
-    "evidencias": [
-     "N1",
-     "F8",
-     "F12"
-    ]
-   },
-   {
-    "texto": "A divulgação de operações de Master para previdências municipais sugere confiança de investidores institucionais, porém o Índice de Basileia está 2,7 pontos percentuais abaixo do mínimo, o que pode limitar a capacidade de suportar esses negócios.",
-    "evidencias": [
-     "N2",
-     "F1"
-    ]
-   },
-   {
-    "texto": "A ênfase nas oportunidades de FIIs contrasta com a baixa liquidez imediata (22,6% da captação), o que pode dificultar a honrar resgates de investidores em cenários de pressão.",
-    "evidencias": [
-     "N1",
-     "F10"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Evolução do Índice de Basileia nos próximos relatórios trimestrais",
-   "Variação do patrimônio líquido em relação ao ativo",
-   "Recuperação ou aprofundamento do ROE",
-   "Tendência da carteira de crédito versus captação"
-  ],
-  "metodo": "ia",
-  "chave": "e0ed713a4c55",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Basileia de 7,8%, abaixo do mínimo de 10,5%"
-   },
-   {
-    "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -35,3%)"
-   },
-   {
-    "id": "F3",
-    "texto": "Captação cresceu 71,0 p.p. a mais que a carteira de crédito em 12 meses"
-   },
-   {
-    "id": "F4",
-    "texto": "Basileia caiu 4,3 p.p. em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "Patrimônio líquido de apenas 2,6% do ativo"
-   },
-   {
-    "id": "F6",
-    "texto": "Índice de Basileia: 7,8% (balanço de jun/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 29,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: -41,6% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Custo de captação em 12 meses: 7,8% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 22,6% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 7,0% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "ROE em 12 meses: -35,3% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Genial aponta 18 FIIs em destaque para dezembro após recuperação do IFIX",
-    "data": "2026-12-02",
-    "fonte": "melhorinvestimento.net",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcERYRGFkd01nOHh6YjV1R25TSElKTEp5dlpCRDk5cDY4TWVqcm9CQjY2cXlIZ3BnT19tX1pPSEJPMXd4VkFiRzFvNy10WXRlMEVnLTN2NDZtVGRWcWltMlFhS3hsMENxVDI0a1A0emdsZzJlWVRBMWw3bklibDhFTUoxd2VMck0xZHB1OEw0bnppYjhPaUhrTQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N2",
-    "texto": "Banco Genial intermediou R$ 92,25 milhões em títulos do Master para previdências municipais",
-    "data": "2026-11-25",
-    "fonte": "BPMoney",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcGM0M0l0bjBybTBqNHhoamVCanpPN1pIbGdDcllkVVRUc0w3VTVwSVlMRTJNSDdWVjlJWktQNVZwRmV2dGtsdVJ0RDc3eG1sWl9YcFVyODhsWkt0alBpS0JTaWdJN2V1dnZNYnJHNGJNZGMwWFVBQmJGSU56WXlfa2x3NEdOZXdIZzlDVUs2ejlrdw?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N3",
-    "texto": "Genial intermediou R$ 92 milhões do Master a previdências, mostram mensagens da PF",
-    "data": "2026-11-25",
-    "fonte": "Painel Político",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDFhSlBpMGVybjFWOHE4SEtEN2w3eXUtb0pBaTdGTjB1X21iNFBpdTZVY3plUVlkN1FMcGRQdW8tZVNXRDdrXy1SVUNOM25FdTA2ZnVsMGdPYURfZUN4SlhGalpYTENkRllMLWFqUllNV21ld0Z4NDRBRnRNRU90Vnd2UWxvMzBJbGhISDVjMXVoaG5PSWZ6TEx3M3o2a015VVZVWTdqLUpSb0E?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N4",
-    "texto": "Banco Genial intermediou R$ 92,25 milhões em títulos do Banco Master",
-    "data": "2026-11-25",
-    "fonte": "BM&C",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmxiNGowSmxRWEItb0xfWHV4QWJhMXRtWlpWR0dsMlltTTRTQ2RGSkFhM295a05XZE1BNl9EMWNMYWxLMkE2b1VHb1NhX0czRmRuM1Uybk9JWG4xQ0JUNjZJMDJaMFZ0eGtxOFd0c3VSVG96TFlWUnp2Q29rZlMtYlpJQnltSy1FTFE4R3hPb2NDSmlzSXZNeENrRXNmUXNUb2NxU3VB?oc=5",
-    "tipo": "Venda de carteiras ou ativos para gerar caixa"
-   },
-   {
-    "id": "N5",
-    "texto": "Banco Genial, citado na Carbono Oculto, intermediou investimentos de previdências municipais no Master",
-    "data": "2026-11-25",
-    "fonte": "O Potiguar",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazRBUkN6ODA0U0N0NmRVZklKbVZRSHN6VjVXZEFITHZZcTFIWEpCVlpxMHhPbkJHWC13NzhZNlREby1vemJENjZ2dmlkd19lbkV5bHRidDJlRl82Z0hmWTBTUmVkWFdscFFRTTVra2g4Qk5lbF9lRmpXWjhxcElPLVRadGwyNFZIRzJiaHhCRXVmc0ZpaW8tdk1iR0VRNzFhR2tLc2hyYV9QV2lFeXlELWZGR3BES2g4bzQzdlVPYnRRQ0pQWVVHSg?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N6",
-    "texto": "Banco Genial repassou R$ 92 milhões do Master a previdências, apontam mensagens",
-    "data": "2026-11-25",
-    "fonte": "Rádio Metrópole",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUWNpT2dlMUExUzE5Q2k4TnBacDVlVU9OX21rNU9LTHFEZ3N6UFNpNkExS01lWGhMRDl2Tlp0REpVUktXZUFoY1NpWTB1SDVXTFRheWdkZVExc0RzS21lUzBmVWdrXzJwbFpMaVpPNjctaEZkcHUySHZUNFZyU0padFFMM3hDRTZnaHh3UkFlX1pRcjdQRzVkUmdPaGxtQmpVQldUOFJ5MzRqTU9nTklMS1o5ZjZlSXc4TEs5YTBGcHFJZXhDR3Y3emFaakxtVXc?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N7",
-    "texto": "Boletim UOL em 8: a alta do dólar e os papéis do Master no Genial",
-    "data": "2026-11-25",
-    "fonte": "UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaUQwb0IyMEoyWVRhMGFybkEyVzZMc2tJOEdiUHB1WUtRbDJpUTNaOHpBWVdDRmh0MFhMSnRjeEltZVkyUzVhNTMxbUttQUZQbGU1OVA1cGpVeTg1MVBMS3lFcWpTdWNJcTh0dHRvRzRkU0dVTkI2azJuUnZEMGx6Q2piWEdjOFpQSmpWdmlDUTdyaTVuYlpBdVV0UVpqT0NBcm9ncUFscGFDTXM2aEdaY3NmdFpfajRaSGxrVHJ1dFBnTzJIdDZzVm9WbndyQQ?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N8",
-    "texto": "Mensagens apontam que Banco Genial vendia papéis do Master a institutos de previdência",
-    "data": "2026-11-25",
-    "fonte": "Bnews",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNejdBR3NfZXhOWVg4XzFDeVg4MURROS0wNlJKa2JPTjBtbG1JdWQzaTRta0szX3k2alF0OWt2cjRKOVdseTZDejRhblJ1SFlwZjRlYVh0cGJsNDBnMk5mTkpEb2g3M2haT29MZ09kUzd6cFd0TFh2RUVzMEdSajRYbEZ2WUtqTHRZc3VXY2YyOEpLYmV5UTQteGdZVXU2TEd6cW1XVks2NnNYbWxwU2dmUVJlSDdMcDdIZXR2VVhxMmNmVHkzNmJrQ0VxVnBsbk3SAdQBQVVfeXFMUF95dktPWFJ2d0VRT01sZWx6WUNaMVhsaXYyM2xGNFN6OHZNZ09RVF9GZXVYZkVkY1Nlc2hobTFtVGYtY2NSNFoxV3JXTDJTV2xpSkhMMlE4UElmdlllOWtXc0J2Z3Q5dDdXbXVLcXJuSVZibUxaWlh2TGV5TzFlZDYzODJJODY5c0pqS3RGWnJkakxVSzVrc0ptTmFWZWxTVm90QnVibjZ1dFhDRnVVdXZ3VFVsNjN0REhkQlIzUVRMcTFPUXNVbE1JRVZITlk1Nk1aZGg?oc=5",
-    "tipo": "Venda de carteiras ou ativos para gerar caixa"
    }
   ],
   "anomes": 202606
  },
  "C0084693": {
-  "resumo": "O Nubank aparece no radar por indicadores de risco como alto custo de captação, inadimplência elevada e liquidez imediata muito baixa, apesar de um ROE excepcional. As notícias trazem tanto questões regulatórias quanto lançamentos de produtos que não se alinham com a fragilidade de liquidez.",
+  "resumo": "O Nubank entra no radar devido a indicadores de atenção operacional, como taxa de inadimplência acima dos pares e nível reduzido de liquidez imediata, em contraste com alta rentabilidade e forte expansão. O noticiário recente foca em disputas concorrenciais no Cade e ações de patrocínio, deixando de fora os pontos de atenção estatística do balanço.",
   "pontos": [
    {
-    "texto": "O custo de captação está em 11,8% ao ano, 1,3 vezes a mediana dos pares, pressionando a margem de lucro.",
-    "evidencias": [
-     "F2",
-     "F9"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata corresponde a apenas 1,1% da captação, muito abaixo dos concorrentes, o que pode gerar vulnerabilidade a saques inesperados.",
-    "evidencias": [
-     "F3",
-     "F10"
-    ]
-   },
-   {
-    "texto": "A inadimplência da carteira é de 9,5%, 3,5 vezes a mediana dos pares, indicando risco de crédito significativo.",
+    "texto": "A inadimplência da carteira de crédito atingiu 9,5%, nível 3,5 vezes superior à mediana dos bancos pares.",
     "evidencias": [
      "F4",
      "F11"
     ]
    },
    {
-    "texto": "O índice de Basileia de 15,5% demonstra que, embora acima do mínimo regulatório, o banco tem pouca margem de segurança frente aos demais riscos identificados.",
+    "texto": "A liquidez imediata representa apenas 1,1% da captação total, situando-se bem abaixo dos concorrentes.",
     "evidencias": [
-     "F6"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "A promoção da \"Caixinha Turbo\" com rendimento acima da média (N7) contrasta com a liquidez imediata de apenas 1,1% da captação (F3,F10), sugerindo que o produto pode ser insustentável diante da fragilidade de liquidez.",
-    "evidencias": [
-     "N7",
      "F3",
      "F10"
     ]
    },
    {
-    "texto": "A recomendação de condenação por discriminação (N1) não tem correspondência nos fatos apresentados, que não apontam problemas regulatórios ou de compliance, gerando uma lacuna entre risco regulatório e indicadores financeiros.",
+    "texto": "A estrutura de funding apresenta custo de 11,8% ao ano (1,3x a mediana) e 81,5% concentrado em depósitos a prazo.",
     "evidencias": [
-     "N1"
+     "F2",
+     "F5",
+     "F9"
+    ]
+   },
+   {
+    "texto": "O banco registra ativos de difícil avaliação em 32,9% do balanço, ao mesmo tempo em que apresenta ROE expressivo de 51,3% e Basileia em 15,5%.",
+    "evidencias": [
+     "F1",
+     "F6",
+     "F12"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "As notícias destacam denúncias de barreiras criadas por grandes bancos para conter o Nubank, mas os números mostram que o banco segue crescendo a carteira de crédito em 27,3% em 12 meses com ROE de 51,3%.",
+    "evidencias": [
+     "F8",
+     "F12",
+     "N1",
+     "N3",
+     "N6"
+    ]
+   },
+   {
+    "texto": "A exposição pública recente foca em eventos de entretenimento e litígios concorrenciais, sem mencionar o avanço da inadimplência para 9,5% e a liquidez imediata reduzida de 1,1%.",
+    "evidencias": [
+     "F3",
+     "F4",
+     "N4",
+     "N7"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da liquidez imediata sobre a captação",
-   "Variação do custo de captação em relação à mediana dos pares",
-   "Tendência da inadimplência da carteira de crédito",
-   "Desdobramentos da decisão do Cade sobre a suposta discriminação"
+   "Comportamento da inadimplência de curto e longo prazo na carteira de crédito",
+   "Evolução do índice de liquidez imediata em relação ao crescimento dos depósitos a prazo",
+   "Impactos regulatórios e financeiros da decisão final do Cade sobre a operação de cartões"
   ],
   "metodo": "ia",
-  "chave": "4a45e3845a2d",
+  "chave": "a6163b853b2d",
   "fatos": [
    {
     "id": "F1",
@@ -1008,67 +970,67 @@
   "noticias": [
    {
     "id": "N1",
-    "texto": "Área técnica do Cade recomenda condenação de bancos por discriminação ao Nubank",
-    "data": "2026-12-03",
-    "fonte": "Valor Econômico",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2dTWkpXUjRIdGhvN1U4aXRPWHhiYUVQQjFfTU0zNTkzVXhFMnIwMGZVWm1Pc3J2M0s3eU1NLUlTUUV4LV9GMG8zT1hOS3BEZVNTQkZYRjRGSkdyUWJGdWhlRWxLS3NhZUZVSjVYdGtnS0xZNV9MMTREMV92NmJVc1N3cFNkSUxoS0Y0VDhhR3lWYmt2ZnhfNzJkcHRiM3d4MzdzeEF1S0ZScExDNEhST1NlaGJacmRPSEdzSDJ6NGxfbVpxUk5DZWw5TdIB2gFBVV95cUxOajRtd1BWTWxKLVFpNmFVV3c3akpKbE11TUQ4bWg5ZGowbXVndkFrZlhXYUlSUmNsNnE2MHg4eDd0Y1lrdUtYQ2wzLS1veVFjS0c5bFRDR2JnZFJzOFljWDViNjNwc3VEYjFTeDVwQjlSUVlhTUNub1JPX2dUVVN5ZE1NQUFqM05PQUd3Zm1hTjYyVnMyOGNfZ3dFNFA2aHl1Y2xPWWlMbTJuc2lqTGlGNWdIQjY2TUJYWlU1SmxQVHZLdzhfZ25KckkzQVU4Z1B1dmtiMFFIajVWZw?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
+    "texto": "Superintendência do Cade aponta quatro bancos por barreiras ao Nubank",
+    "data": "2026-12-04",
+    "fonte": "Jornal Metropolitan",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuRUxTLUlSX1hWWDNWQ21WZk91NDhUdGlQdVM3VDIwWTB5Q1hEUnl5aVRhLUlBLWdMQTJzSlpyTDAwSnNhM1FNQl9CTXhzNWpQdy1hZDlCX1RVWUZXWGFNVGkzeS1kUVBYZHh1WVNSUldDMUwxMGdqalVCUnJOV0k?oc=5",
+    "tipo": "Multa, processo ou sanção de regulador"
    },
    {
     "id": "N2",
-    "texto": "Pré-venda da residência de Sandy e Junior no Nubank Parque está aberta",
-    "data": "2026-12-02",
-    "fonte": "Rato de Show",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVlhbWpIUGhnb3Azd0FfNVllOVRLM3V3aGt4QjV0NExJV3U0bjQ1RnhwRmpzcGZ1T3VBUEY3S0xmMkdNX09DSTF1RVNSLV9DeDVrYW83TmVsV0NEaHliNkZnN2JhRm56YXVIUVJfc3htbUE5eFBOcHIzTGFmTl9FOW9HMTl2WldMbnlvRmpPRjlEZ3cxaUd4bkZBbXdNQ3JxYlE?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+    "texto": "Cade recomenda condenação de 4 bancos por prejudicar Nubank",
+    "data": "2026-12-04",
+    "fonte": "Poder360",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzF0QlBaaDl5b3V2ZmpnUEVqOGdoRXhOam5HSkxyQWpFTGhCQmRYSTEyMDZqbnlDQTdJelFyLW90NkZFTl9JYzdWTlNjVnBna1dqVXozUXVRMFJlaGQ0ZmdSQmE0empobW9hd0hsaXlvTlVadXBfMm9TZWpUWVZvcHJrUGtDalVWTk1VUy0zRC1tazl6N0c4VDc1dkZoVFA5SUtfYnl3?oc=5",
+    "tipo": "Multa, processo ou sanção de regulador"
    },
    {
     "id": "N3",
-    "texto": "Canva Pro grátis por 6 meses a clientes elegíveis do Nubank",
-    "data": "2026-12-02",
-    "fonte": "Let's Money",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkR2FsbnJjTU5FUk1IT0cyNWhqMG10QlRXOVFTUlk5ZXhGTFdqTkZkczhUNTdYemlsVDlESVZ0aHRWYkFqZDlzZ19kcGVtcl9LV2Q3dHpLa0JvOGplb1gydUtzUmM3N29GUmZUQ0pCOFFQcWNMUHA3enhaeDY?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+    "texto": "Cade Recomenda Penalização de Quatro Bancos por Práticas Anticompetitivas Atingindo Nubank no Setor de Cartões de Crédito",
+    "data": "2026-12-04",
+    "fonte": "Repórter Maceió",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGhCbEtpOFNZb3FrdWQ3XzB3WFFXZEp5ZGw1VXhrREZPMEFJV0ZibVNEdC1HcUNUemlpQzEtelJ4RUZGUmNxMU1YY1NUU0I4UE9yREdkT3IxNlVNYkVHZ3RicGtobHlKeUZkanQ5S2p0OW9JakUxZVJmSVMzUjlOVHlRZ3hHaXNlc3NuRXZHVGlQc2VQeThwZWMzTThiZmtzZDVzbzhJYmNrc1RGYXJZcmZfMnAxbmR3U3YtaEVneW5UMkhWN3BDTjQ3TkViTlVhVlNSZGwyRG10Zk9DQUIwbmcxS0t1UVU?oc=5",
+    "tipo": "Multa, processo ou sanção de regulador"
    },
    {
     "id": "N4",
-    "texto": "Nu Empresas, do Nubank, chega a 7 milhões de clientes PJ",
-    "data": "2026-12-02",
-    "fonte": "Let's Money",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkdzNGVHSVRIUXd6bFM2XzAxSUVVVDdSSXJ2eGJiWWpQdXJ3bVU1MHl2VTkzdExMXzZkOXFaSU9RV2pSTVhlLUlicm1qV3YyTzhtR1ItUmxZNG9PZHZvUFcxd2twMmZzMHl5U2IyTFQydVJrNTRYV0ZTUDlnOEFfSUdxSnBGSTlo?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+    "texto": "Nubank discriminado? Entenda a resolução do Cade que pode punir Banco do Brasil, Bradesco, Caixa e Santander",
+    "data": "2026-12-03",
+    "fonte": "Money Times",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcjA0QTJFSEZROUtranRKbUJyalFXbFl5TDZyOVIzVHduMHk1MHhiZjR5R1FCS1VZMFNTOWVMRlJtSzd1ZlIxdUFkcDJtRi1MVW5tTW9hV0xnS0gtaFJ2R2F5dVBLbXNKNXdWX21kZUM1alpTaHlIUlNDdjdFRF9wSUF5dHNlYjlWcmRrdUJKVnBZQUJVQXAxVGVhQzlNY2lKSEVodDl6M0gxeVpKZ2hGVmNidU11SEIyak5MYnBucDdlM3J4OGNJTk1tMmd0X2JxS2c?oc=5",
+    "tipo": "Multa, processo ou sanção de regulador"
    },
    {
     "id": "N5",
-    "texto": "ZAGH11 vende imóveis alugados ao Nubank por R$ 33,67 milhões",
-    "data": "2026-12-02",
-    "fonte": "Fiis",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcHE1NFF6eHJGUFBWNW9wbmROckc1bU92ODhXZktER1l6OUF6Y0x6MG9uUVdVOWxLNG80cXFqbjRTeUN4M1NCazZzQW1BUGRtbFZOcGJnNnhPeDN3UFNYTHVFR29XY19yYWp4TkRPYVJPLUZraWdCUVlWVnRBcTZ4MnhlMA?oc=5",
-    "tipo": "Venda de carteiras ou ativos para gerar caixa"
+    "texto": "Cade recomenda condenação de quatro bancos por prejudicar o Nubank",
+    "data": "2026-12-03",
+    "fonte": "Extra online",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWU9KU3M1SzBnYkZSVlY3REhpcnYzZnNjWkFoTVdMaHIxY20xREpoT3VIRTk1dGVIeENhM2swVEFfSmZNWGVtbjFDdWo0MmExQ29td1k3bjlUZlZ2VEZZTldmajVseHBzM2Q0MmllWG5tZzJNdHBaX2lfeEFnUThFaEpOdFZqdWFsYVFTX2dCV0ZseDNnb3E1TG4wWXVQankxSWpZUFNjeU56Y3I0bDVkWVlmZXpGM3BhanI40gHKAUFVX3lxTFB6b0l4cmZ2ejlQYnpRdU1mVnhOeWdPZUYzMXNFQXhTSHRmU2NGcmdkUUtvTTJPRTRiU19TVW5xc1UtX3JEMmNzcVNQQzRFdlZUOEpXVTA1b2JMMU91dEVQbUg3Ukpia0h3cEVrRFdzbHBuM19DdVcxTWpkMjdCREZ0N2V1N1A3cUoybHVzNzFSeFE2SzJic3ZtUW9MY29fSDE4SWhsc0ZvTjJ4SzdWVDR4U3VpRzlKeDBHbzRSRGduS1pmUGdQVWVwZ0E?oc=5",
+    "tipo": "Multa, processo ou sanção de regulador"
    },
    {
     "id": "N6",
-    "texto": "Fundo imobiliário amplia participação em prédio do Nubank (ROXO34); IFIX interrompe sequência de altas",
-    "data": "2026-12-02",
-    "fonte": "Money Times",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWUNsVWxlVkdSYWxIUHZLRW1PdkY4a0lpZlNTZjhRdlVMbEtkTVM1THltbkcyVkQ2TkJUc0lXem9rcUZfZWtyTGdTMzdhSXVrT2RPOUlmRTNvQTFwQTJDVnI0VjFaRWkyNkhnX3ZtUG1weWVNWTJxN2d1NUxld0lTX25laGtWWE1ORUdZQ3N6cFlGNERvaDNSUlJUR2JmYVRLWDU5aUhRRzZjNjJ1c01QWlBSd0VlQVpZaS1jb05CS3JZVm8xTERPR1J4UVRVQldx?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+    "texto": "Cade recomenda condenação de BB, Bradesco, Santander e Caixa por prejudicar Nubank",
+    "data": "2026-12-03",
+    "fonte": "O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNHc2Q2ZEeXVLSTRRbTI3X0RRaFlndFpYUUNISTdhZWZtRXpnVVd1MXRaSGtrUDR2eG53OFBWcjlybUdVU3hHSnJEcVUxUExBVmlNdnI1NWR6dGxidnhpT3U0YnUtY2FRWUpyQWRnUUxfZXhoVGhXZTZSeFNGUW1jQ2c4cjdXTXdaWVNkaWV3UXpyS0FWWDM1QnhWcXN5QUZ3ZUtBNlMzaWNSQS1zZDVHT203czkwTXcyMWpTekhUQTdVdldxeXIyRHdjQjkwSWk1cFNJWElB0gHkAUFVX3lxTE1pQXRJUmZoVEIzcGxDYWdJWmliNEU5aFlWNy1RUVAzY1drQjBPOEwxbl9zTHNZdUpPb2pxTGpucXVwb21tS3FKazhnR25MLWFYZlJ5ckx1QmsyNGo3Ry11SWYtRjdhMThSV3JYazFsY3BDSWo0TzdKRkNyVVNlVFpKcURvYnpVOF9xSno0Z2hNeUpTNjg2T1FtcXNxUWRxaUkwSVd5aldtWHlzM0JaOXVzWUk4RTBxcWhVa1d6SHJaTkdQdTNsX01MY0dqejRNai0ycGtQYXlxQlkzd0Y4S2dIZW1RXw?oc=5",
+    "tipo": "Multa, processo ou sanção de regulador"
    },
    {
     "id": "N7",
-    "texto": "Caixinha Turbo do Nubank promete rendimento acima da média na reta final de 2026",
-    "data": "2026-12-01",
-    "fonte": "gamepad.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GbjZOZklqRWZjSmJaSjNlRC1TcXl3M1N1MGRfUndWcGpCc2ZfbWozQ0RQbFpYcG4yOWdLWG05Q3ZmV3MyVlE?oc=5",
+    "texto": "Nubank Parque alcança 5 milhões de torcedores no Brasileirão após 12 anos",
+    "data": "2026-12-03",
+    "fonte": "Terra",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVFFuQ3c4RUpQSzBVdm4xMHFKdFg0Q1NtOTZsV0xWQVNTejNSNm5PTXVoSEV6YmZRdE8xcnZRdnVneVE3TlVsMkluRHJiYm9RejhNc01OV2YyUDd4MXo1a29kWGxDX0ZibTB2UTZFajJiTUJoT2g2QWRTdXIwZ2kxVjNJZ043QWxXSEV4WUFJLTdWRnVkUHpLYmRIZkZwUm1EMnJKbHltZGRqaXJiOWt2SmcwWUxyRDZuSWJyc25KUEdnYlVaU1QwMzlSYV9tTnFvWk5BUU9EMk1fR3RmSDFNa3lpT2kyS05SSVB4NUtlZVAySkdRZ0E?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
     "id": "N8",
-    "texto": "Nubank é condenado após alerta de golpe no Pix fazer trabalhador perder cliente",
-    "data": "2026-12-01",
-    "fonte": "Estadão MT",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0hFdG9CR0FCYWpTcy1DdGt3aW01dXdNN21qUkxoZWdyRUptVHFORTdSMWxTdGtOQ3VvaDdSNHEyVVQzMnIwTmpRdVIzQUhRT0d2Y2FweVBpMnZreHZWYko4NDBtc05iTURmYURyYmFWbEd2UE1Qd19JcEZOR0FtZ2t0akstNW4yS1NscUVNLWNMSmxhR1ZxYzVReU1sM0xuNW5lM1ZEN2dnZUZlWTBmd0ZSUVVPd1ZNcXJoWXB0Q19Udk50bHpSMWdXOTJJaU0?oc=5",
-    "tipo": "Prejuízo ou resultado ruim"
+    "texto": "Capital Inicial lança site para o fã criar o setlist ideal para o Nubank Parque",
+    "data": "2026-12-03",
+    "fonte": "Brasil Fora da Caverna",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1BlRl9UN2NQOUxLRWZXMXRNNFJlNnB1eUdpQXVRQlhmaXkwa2k5WmttSk5KeXpHSGdrenVJc2JDWUdXN0lWMmlxcWJYZnN5X2dBbWVlbldzbWdkSFBpZjAyempmNHdKSHQtWjB5dklPUTJkeF9MTXBQR2VFM0VfSkgyRWwzNjV6bTlPUHJXYkM2UkFkbUpDb3ZSNmM2Y2wta2Y2anJjYjJSd3NERVBnVEt1dkdxQQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202606
@@ -1417,69 +1379,53 @@
   "anomes": 202606
  },
  "C0084820": {
-  "resumo": "O Mercado Pago aparece no radar devido ao rápido crescimento de captação e crédito aliado a indicadores de risco como alta inadimplência, baixa proporção de patrimônio líquido e liquidez limitada. As notícias ressaltam expansão internacional, mas não abordam esses pontos críticos, gerando divergências entre a percepção de oportunidade e os sinais de vulnerabilidade.",
+  "resumo": "O Mercado Pago apresenta forte ritmo de expansão em crédito e captação, mas entra no radar devido à inadimplência bastante elevada e à baixa liquidez imediata em relação aos depósitos. Além disso, a instituição opera com patrimônio líquido reduzido frente ao total de ativos e concentra parcela relevante do balanço em ativos alternativos. Enquanto o noticiário destaca a conquista de licença bancária no exterior, os indicadores operacionais locais exigem atenção prudencial.",
   "pontos": [
    {
-    "texto": "A captação cresceu 65,4% e a carteira de crédito 89,4% em 12 meses, indicando expansão agressiva que pressiona a estrutura de financiamento.",
-    "evidencias": [
-     "F1",
-     "F7",
-     "F8"
-    ]
-   },
-   {
-    "texto": "68,2% do ativo está em títulos, crédito e cartão, ativos de difícil avaliação, enquanto o patrimônio líquido representa apenas 5,6% do ativo, sinalizando fragilidade de capital.",
-    "evidencias": [
-     "F2",
-     "F4"
-    ]
-   },
-   {
-    "texto": "A inadimplência de 17,6% é 7,9 vezes a mediana dos pares, apontando deterioração da qualidade de crédito.",
+    "texto": "A carteira de crédito registrou expansão de 89,4% em 12 meses, acompanhada por uma inadimplência de 17,6%, patamar 7,9 vezes superior à mediana observada no setor.",
     "evidencias": [
      "F3",
+     "F8",
      "F11"
     ]
    },
    {
-    "texto": "A liquidez imediata sobre a captação é de apenas 1,1% e o custo de captação está em 12,4%, refletindo pressão sobre o caixa e custos elevados de financiamento.",
+    "texto": "Grande parte do balanço (68,2%) é composta por ativos fora dos padrões tradicionais de caixa, títulos ou crédito, fatia que avançou 17,3 pontos percentuais, somada a uma relação de patrimônio líquido de apenas 5,6% do ativo total.",
     "evidencias": [
-     "F9",
-     "F10"
+     "F2",
+     "F4",
+     "F5"
     ]
    },
    {
-    "texto": "O Índice de Basileia de 13,8% está acima do mínimo regulatório, mas pode ser insuficiente diante da baixa alavancagem de capital próprio.",
+    "texto": "A liquidez imediata sobre a captação situa-se em 1,1%, em um cenário de avanço de 65,4% na captação a um custo médio anual de 12,4%.",
     "evidencias": [
-     "F6"
+     "F1",
+     "F7",
+     "F9",
+     "F10"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Notícias N4 (Santander e ICO) e N8 (stablecoin B3) não têm relação com o Mercado Pago, não havendo suporte factual nos dados apresentados.",
+    "texto": "Enquanto as notícias enfatizam a maturidade institucional e a expansão com a obtenção de licença para operar como banco na Argentina visando novos mercados, os dados do balanço revelam desafios domésticos com inadimplência em 17,6% e liquidez imediata de 1,1%.",
     "evidencias": [
-     "N4",
-     "N8"
-    ]
-   },
-   {
-    "texto": "As manchetes sobre a licença bancária na Argentina (N1,N2,N3,N5,N6) sugerem expansão positiva, porém contrastam com a alta inadimplência e a baixa proporção de patrimônio líquido, que indicam vulnerabilidade interna.",
-    "evidencias": [
-     "N1",
      "F3",
-     "F4"
+     "F10",
+     "F11",
+     "N2",
+     "N7"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da razão de patrimônio líquido sobre o ativo",
-   "Variação da inadimplência e da provisão para perdas",
-   "Cobertura de liquidez imediata e custo de captação",
-   "Impacto das operações na Argentina sobre a qualidade de crédito"
+   "Comportamento da inadimplência e eventual necessidade de aumento de provisões diante do avanço da carteira de crédito.",
+   "Níveis de liquidez imediata sobre as captações e evolução da proporção de ativos de difícil avaliação no balanço.",
+   "Reflexos das novas operações e licenças bancárias sobre os índices de capitalização e Basileia."
   ],
   "metodo": "ia",
-  "chave": "c3ae52989e66",
+  "chave": "554c82ec3a92",
   "fatos": [
    {
     "id": "F1",
@@ -1533,6 +1479,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Banco do Brasil lança conta global em 13 moedas com tecnologia da Wise",
+    "data": "2026-12-03",
+    "fonte": "Business Moment",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xYzdnT2pGejJzX3dzSGZYdjdGWmFoQ1gyY2pkM253QjRKVEsyOXNDdnh6LWE4R3Zfc3dVUExoNlRSWTFSU2RVVHJ6aUZLX0xSM283RmRmYUtEa1l4SnhsWXlVbFVUZ0xkQVd0X1FlQWFyVWJ6ZGh1WkRNWGFyQdIBfkFVX3lxTE8xYzdnT2pGejJzX3dzSGZYdjdGWmFoQ1gyY2pkM253QjRKVEsyOXNDdnh6LWE4R3Zfc3dVUExoNlRSWTFSU2RVVHJ6aUZLX0xSM283RmRmYUtEa1l4SnhsWXlVbFVUZ0xkQVd0X1FlQWFyVWJ6ZGh1WkRNWGFyQQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
     "texto": "Mercado Pago obtém licença para operar como banco na Argentina",
     "data": "2026-12-02",
     "fonte": "Investidor10",
@@ -1540,7 +1494,15 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N3",
+    "texto": "Mercado Pago recebe licença bancária na Argentina; entenda o que muda",
+    "data": "2026-12-02",
+    "fonte": "Business Moment",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFJZelN0MHhQWTFDeGJBYlRyUEJHQ1RxYmFYdWZnWUV5SGxKQ2NXeThqSjJvd284M2Nvb0kxb3BTOWU4cWRpMGJyam9Xb1lUb1h1TFRITzlFS3B2QXhVa2F1NUdSNG5ZWHdLaUhwdVhwSUt0bDFiemF4TGVBRHdLb1Rkakx3ZkhiS29PcEw2SDA4NVAyN0FXVlU0c283M0p60gGoAUFVX3lxTE1fUW9RUHg2UGxjeHFkWWtHbnJCRl9XSk04b0Fra3RlYU5VbFpQQkxSWllCU0pMSW56UDZGcHdTTU9mdUc3VVZEenZuNVY1TU8xQ3V2cmpTQW1mejBkUDdmblpfQjloLVMybmVaNE02c29md2N3R3Btem5iRHJHTkpWUXZTQ2FpM0hWSnh6SGlYOXJMWW5kWTdxNkpFUmVKOHFtZmM0QWl4TQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
     "texto": "Mercado Pago recebe aval do BC argentino para atuar como banco no país vizinho",
     "data": "2026-12-02",
     "fonte": "BPMoney",
@@ -1548,7 +1510,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N5",
     "texto": "Mercado Pago conquista autorização para operar como banco na Argentina; veja o que muda",
     "data": "2026-12-02",
     "fonte": "Money Times",
@@ -1556,7 +1518,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N6",
     "texto": "Santander e ICO, da Espanha, fecham linha de até US$ 350 mi",
     "data": "2026-12-02",
     "fonte": "Let's Money",
@@ -1564,7 +1526,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N7",
     "texto": "Mercado Pago obtém licença de banco na Argentina e mira salários e aposentadorias",
     "data": "2026-12-02",
     "fonte": "Exame",
@@ -1572,28 +1534,12 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N8",
     "texto": "Mercado Pago obtém aprovação para licença bancária na Argentina",
     "data": "2026-12-02",
     "fonte": "Bloomberg Línea Brasil",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVTB6YUplZm8wOVpWSXVOci0xZjFxTGE5NGZ3dS1jaEtmajlJRXFlTUpFRF9RRWJGWVVXLW5YcGc2RDhwNjJidEwwZXd2WHdwZXlEUXlCdmctXzJEclkwOFVVM2NHaHVNRzRNVjBCbnVIRl9XalBqQVd4TTkzb3JPMk4wVTZxdWhSVS0xNFBvQS1mMTUwY3VuOHV2d3BiUlZQc3BtSVRRelRmeDE5RkHSAcIBQVVfeXFMTnpUZ1g5c1FIZnlneTBOeENqTjNOMWFUaXo0VW10TTFTbTh5bGdPMVlPZW5RNDYxWXRlaGVOcUw5ckJmVFlUOFRYNHJZMHdIbFJqOUwtbWR0RF9KLTN3Vk9iTm1ta3hsblQxNkFwc0lHblRvTGpCa0pPM1Z5emlGSUt3bXE1SGtxMGJfUDRCc0dQRG4wN3htM0dqT3lWRHJRa1pFWWJ1YURvUFphdWVBUjh3QThxTFQyeGhneF9reE4zN1E?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Parceria entre IFC e Mercado Livre direciona US$ 735 milhões para crédito a pequenos negócios na Amazônia",
-    "data": "2026-11-30",
-    "fonte": "Brasil Inovador",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjl4RUFCRF81d01QQkk2QVhVTUlCUG9hczJmNVo1YVAyd0UxTVZ5M0QyRy15UFhuSGRwVFNVczhHQkRRWXRpaklvcExxdU1yU3ZrcGMwVEpsNzVjeU5GdnBsNzNpRmt0Z2Vuc1NZNzBhdDNrcUhuX3dVSzZxY0tVZXV2UW1Nbno4UGw3TkxXOGV2QVU1M182WWZpMXZ1dlhZelNBamZNUHpuWm95R3I3LU1Xa0lKdWpiUU92ZVBYYWEwQ21aRVJhcjYwLWpmRjQ2?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "B3 cria stablecoin em reais: o que muda no mercado cripto",
-    "data": "2026-11-27",
-    "fonte": "BlockTrends",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uam8wLVJON3J1QXhrQkl5Si1GOGpnS3lHYS1sZWdfNWRGcnJENnBwMlpRSG9oRU1OellybFZaQ1Q5TEEzaDdCQWg4Q1FSWG1JUFhtc0FXWjBNMmlCTGIyTzlKTlZieTNvMFFvYmVGdHF1SHlDMjBF?oc=5",
-    "tipo": "Outro assunto"
    }
   ],
   "anomes": 202606
@@ -1701,6 +1647,174 @@
    }
   ],
   "noticias": [],
+  "anomes": 202606
+ },
+ "C0084882": {
+  "resumo": "O banco QI chama a atenção por apresentar alta rentabilidade e um crescimento na captação de recursos muito superior ao da sua carteira de crédito. Essa combinação de indicadores é atípica no sistema financeiro e coincide com um período de expansão institucional via aquisições no mercado. É recomendável acompanhar como esses recursos serão direcionados nos próximos períodos.",
+  "pontos": [
+   {
+    "texto": "A captação de recursos cresceu 74,6%, enquanto a carteira de crédito avançou 13,9%, gerando um descompasso de 60,7 pontos percentuais entre a captação e o crédito concedido.",
+    "evidencias": [
+     "F1",
+     "F2",
+     "F5",
+     "F6"
+    ]
+   },
+   {
+    "texto": "A instituição apresenta métricas financeiras sólidas, como ROE de 39,0%, Índice de Basileia em 23,9% e inadimplência controlada em 1,0%.",
+    "evidencias": [
+     "F4",
+     "F9",
+     "F10"
+    ]
+   },
+   {
+    "texto": "Notícias confirmam uma estratégia de expansão dos negócios por meio de aquisições, como a compra da Finaxis para ampliar a atuação em fundos e administração fiduciária.",
+    "evidencias": [
+     "N3",
+     "N5",
+     "N6",
+     "N8"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "O banco registra um perfil atípico no sistema com custo de captação zerado (0,0%) e altíssima liquidez imediata (93,9%), o que destoa de uma estratégia intensa de aquisições e expansão corporativa.",
+    "evidencias": [
+     "F3",
+     "F7",
+     "F8",
+     "N3",
+     "N6"
+    ]
+   },
+   {
+    "texto": "Apesar do forte destaque na mídia sobre crescimento expressivo e ampliações de negócios, a expansão da carteira de crédito direta permanece moderada em 13,9%.",
+    "evidencias": [
+     "F6",
+     "N3",
+     "N5",
+     "N7"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "Processo de aprovação pelo Banco Central e integração da Finaxis às operações do grupo",
+   "Comportamento do custo de captação e da liquidez imediata nos próximos balanços",
+   "Evolução do crescimento da carteira de crédito em relação aos recursos captados"
+  ],
+  "metodo": "ia",
+  "chave": "c4deb4d8211c",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 74,6% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Captação cresceu 60,7 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F3",
+    "texto": "Combinação de indicadores atípica em relação a todo o sistema"
+   },
+   {
+    "id": "F4",
+    "texto": "Índice de Basileia: 23,9% (balanço de jun/2026)"
+   },
+   {
+    "id": "F5",
+    "texto": "Crescimento da captação em 12 meses: 74,6% (balanço de jun/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 13,9% (balanço de jun/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Custo de captação em 12 meses: 0,0% (balanço de jun/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Liquidez imediata sobre a captação: 93,9% (balanço de jun/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 1,0% (balanço de jun/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "ROE em 12 meses: 39,0% (balanço de jun/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Do retrato ao filme inteiro: a estratégia da QI Tech para proteger empresas contra fraudes",
+    "data": "2026-12-03",
+    "fonte": "NeoFeed",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTllLbExkc3JZYzBxTV9IcVFDN19qRnpKbjhXaXZKTVlaUEQtRHdPOUZ3alEzdGVtSzJqNVlmRWZDRHNHdHQ5cW9iWXpYdnJzU2lhNHd3V0U4Q3dMM2pEY2xMM2JNamVDRWtuOHVaOFA1aHNKMHJQS1FuTC1HbXVyZG11SnFlX0Vadkl3SUQ1TzN4QTMyNW0tbmxDdFB4YlNfcFZZM3ljZTBxaktBWkVVUTNlT283c242ZWk4NnFrS2xwckUycVNLb2hfeWZraF91X2YzRDh5YndOVGlFNlVDRGhucnVxUQ?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N2",
+    "texto": "Barrar fraudes sem barrar clientes legítimos: a aposta 360º de Risk Solutions da QI Tech",
+    "data": "2026-12-03",
+    "fonte": "Brazil Journal",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWxrZVRhU0J2dHp4VWE1ZFp3dnkyTXRzdjQxb0NNZUIxNGJOUXJqRXBDMTVfcWNGYld1ems0aW9mblF0QUlZS2tBdnY1cHNZeVBRcDlEcF9WeGFOR2tVYy1RV2ladU5pLWplM24yZmhUNENMbXFKMjdzYTFtbFl0VXROMUpxd3EwYVFROGxFX2NBZW4yV1VOMmFZTDZTYU1pZzFpMHpmLUFOYUJkLTMzN01hSHJzVTVQeVVv?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N3",
+    "texto": "QI Tech anuncia aquisição da Finaxis CTVM e projeta carteira superior a R$ 219 bilhões em administração fiduciária",
+    "data": "2026-12-03",
+    "fonte": "Brasil Inovador",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNallnZ3VVNnpXbXFOb2VPLXZrZ0RyaFlNY19PdVc0eDBlMzhCWGFXcTN1QVZxdHdzUUF5UE1PNXJtVU5rbm9vVnIxSTZqRHB4azZtZ1oxa3E2bzVjNlJQSjBqOHBUM3VzbUVxX3VFRllFMF9yRWlxWEcwMHFma2JMS3hLVzF6b2I2dzlkQi1BY29JcGJYWHlWMnZlbjNaWTBnUjBKTE1od3p2TGM2cWROYTZHcEhhSDJ5bUg3RkxlSVVrTGpZcDVXcEhUNDg3b0RZNkNibF9qR3BPWHNF?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N4",
+    "texto": "Mattos Filho assessora venda do controle da Finaxis à QI Tech",
+    "data": "2026-12-02",
+    "fonte": "Migalhas",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTRkU2NqRUE3UWJCeFYzWHFfUUR5TVVyX1o2eFc1MXJ0cjgwZ25yWEZVYmswbERmZ3o0ZFRCWXJ2QUtZRHh5emRtbE5yMUYzTTNuQ0RQMkJ3RUFZUzk1UEpnSlpiRGp5RjJTNzB1WWYtSkJjVUdVQWp0X0JES2lUOE10NWl1VG9vR0YtZ2V3V1I2RG1idDRKa3F2N19fNjhGRlRRTjdoVQ?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N5",
+    "texto": "QI Tech Expande Operações com Aquisição da Finaxis, Reforçando Presença em Fundos de Investimento e Aguardando Aval do Banco Central para Nova Compra",
+    "data": "2026-12-02",
+    "fonte": "Repórter Maceió",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb1pTRjUwYjV5c3dNTWc5cTlpbUVFUlQyUjhGWDk3ck5RUGFUeVlxUTZYUm1IVGdVLWNiOTNRNFl4UW83U3lPZWx5UWs4d2l4Z0Z0TXVqZUhScm80Z28yamFHRlh3R0Y2aEtKMEdkb1kzTnM3Ul9ET04yWXFmY1FoYnNmN04tM0VackhHcE9WMFBRVWRWSkdFWWU2VkxLV3hpcEFJeV9jSjhZelRRbWFvbEJsZlA4UTZsYWdDTWxJN1IxNWprS1JfT051Y3ZEeTA0a2lqaGVmNkxOYklkZmtoeFV5U1FmTnhXUThYMjBSei1QUEdQckp5by1mT2Rjemt5YUxrYVdFdnVVLTA?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N6",
+    "texto": "QI Tech compra Finaxis, amplia negócios em fundos e espera aval do BC para Z1",
+    "data": "2026-12-02",
+    "fonte": "Finsiders Brasil",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTNXTVktTDVPOEtxRzhXQ1d5ZEF6T1NFVHZ5YWw0Z2FCNjRUYnlxTHdqVVk3ZWdRU20xMU1BOTNqSEx6cmZ4ZURzbWRMb2FDRXViRDJWSWxtQWVEOWtXSldpeHdxWEV0VDN3aEJYQkZ0X2ZSYU52RG01bEZMc3VRLXVvMFVhVnl5WnlZbmltTk9Xdk1QSEpDclVVeGN1dW9CT1EzZVg5TF9rZWQyRWt5d2Fsa0RtQ0lWRjdhd3FSMA?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N7",
+    "texto": "Por que a QI Tech comprou a Finaxis — e o que os clientes chineses têm a ver com isso",
+    "data": "2026-12-02",
+    "fonte": "Exame",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUZwb2taV214Y25xVnhTSGZlN3didUFaZ3NkNC00SDNoMW5wNTgzNzh4eXNyVHk2bDk3MW56THdUSXpmNHE4cW54YzFvV1p3X09MSlFYeDJKZktEVWZUbGVkZFhXM0JxQTM0VTJXY0FJMUVRWk5HOFMwd0tfZlFZVkx1Z3g0MjNnYzNUaDQzVGRQc0RfN0wtVkRsWHZ4QktJYWFKZEwzYnQycmczT3RLYg?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N8",
+    "texto": "QI Tech compra Finaxis e terá mais R$ 30 bi administrados",
+    "data": "2026-12-02",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQnhjLWtjN3RKczJuMEVoVjZxRXlPTlNndG0tZnBNcTB5aXBpWGJtOFNBUUdYelRyRm9lc282Qkw2dENHXzQ1Q3NiWDJuU2MxS1l1bFFaMHpSQUVqaFFEbG1mR1J2bkRNajFXbUh3Rm1WUE14OElKWGduTEpBM2ctUkI4b1MyU3pXLUc5RTZCeTEwNjg?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   }
+  ],
   "anomes": 202606
  },
  "03320525": {
@@ -2508,186 +2622,6 @@
   ],
   "anomes": 202606
  },
- "C0088022": {
-  "resumo": "O PicPay aparece no radar devido a indicadores de risco como alta inadimplência, liquidez imediata muito baixa e crescimento acelerado da carteira de crédito. Ao mesmo tempo, as notícias focam em lançamentos de cartões para adolescentes, o que não reflete as fragilidades apontadas pelos dados.",
-  "pontos": [
-   {
-    "texto": "Inadimplência de 9,1% é quase cinco vezes a mediana dos pares, sinalizando risco de crédito elevado.",
-    "evidencias": [
-     "F1"
-    ]
-   },
-   {
-    "texto": "Liquidez imediata representa apenas 1,9% da captação, muito abaixo dos concorrentes, indicando vulnerabilidade de curto prazo.",
-    "evidencias": [
-     "F2"
-    ]
-   },
-   {
-    "texto": "Crescimento da carteira de crédito em 12 meses foi de 98,2%, muito superior ao crescimento da captação (43,9%), gerando desequilíbrio de funding.",
-    "evidencias": [
-     "F6",
-     "F7"
-    ]
-   },
-   {
-    "texto": "Custo de captação de 12,7% eleva a pressão sobre a margem de lucro.",
-    "evidencias": [
-     "F8"
-    ]
-   },
-   {
-    "texto": "Índice de Basileia de 15,9% ainda está acima do mínimo regulatório, mas pode ser insuficiente frente ao alto risco de crédito.",
-    "evidencias": [
-     "F5"
-    ]
-   },
-   {
-    "texto": "ROE de 23,4% indica boa rentabilidade, mas pode estar sendo impulsionado por risco excessivo.",
-    "evidencias": [
-     "F11"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Enquanto os indicadores mostram alta inadimplência e liquidez crítica, o banco anuncia cartões de crédito para adolescentes, o que contrasta com a necessidade de contenção de risco.",
-    "evidencias": [
-     "F1",
-     "F2",
-     "F4",
-     "N1"
-    ]
-   },
-   {
-    "texto": "As campanhas de bônus de pontos não abordam a fragilidade de funding evidenciada por 93,7% da captação vindo de CDBs de prazo, limitando flexibilidade.",
-    "evidencias": [
-     "F3",
-     "N4"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Evolução da inadimplência nos próximos relatórios trimestrais",
-   "Variação da liquidez imediata e da composição da captação",
-   "Impacto dos novos cartões de adolescentes no volume de crédito e na taxa de inadimplência"
-  ],
-  "metodo": "ia",
-  "chave": "2cf4a82f00b4",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Inadimplência de 9,1% da carteira, 4,1x a mediana dos pares"
-   },
-   {
-    "id": "F2",
-    "texto": "Liquidez imediata de 1,9% da captação, bem abaixo dos pares"
-   },
-   {
-    "id": "F3",
-    "texto": "93,7% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F4",
-    "texto": "Inadimplência subiu 5,6 p.p. em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "Índice de Basileia: 15,9% (balanço de jun/2026)"
-   },
-   {
-    "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: 43,9% (balanço de jun/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 98,2% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Custo de captação em 12 meses: 12,7% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 1,9% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 9,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "ROE em 12 meses: 23,4% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "PicPay lança cartão de crédito para adolescentes de 16 e 17 anos com limite de até R$ 5 mil",
-    "data": "2026-12-02",
-    "fonte": "gamepad.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DSmQ1SVAzVi1hVFFER2Y4Qm1SMnhfV1Q1UlI1eExmM01QY2Y5MnBwOExzOXkzQU9teHEwYW1FdXdNUkYyS0E?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N2",
-    "texto": "PicPay lança cartão de crédito para adolescentes de 16 e 17 anos",
-    "data": "2026-12-02",
-    "fonte": "Melhores Cartões",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlZoNkNrSnQxOENNUlhIRDhuTlRuYnJxc1RybkR3YXRoUUZxREVNTkhVOUxLcmpoT2F3bEhsd2tOTy10NVRiSmdLTUlnaWpLWFNvMVdyUjM4ZjBxbEloMmUtaWxkZGhEcjNkbmpEQjBDb1dUQU9IeFdFeU5tUVQzR0JHSFFMVEtrTGI3V3QtZw?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N3",
-    "texto": "PicPay lança cartão de crédito para adolescentes a partir dos 16 anos com limite atrelado à reserva",
-    "data": "2026-12-02",
-    "fonte": "gamepad.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5QVHVCSEhIcGpoSWdWMVlHU0VldVAtNzRNR05haVJHYmthczg4YmIxX2dzSE1xSjN4TkxKWUNYWkdhSHZ2R3c?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N4",
-    "texto": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
-    "data": "2026-12-02",
-    "fonte": "Passageiro de Primeira",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObDBzci1YN0NET3c3VkRzRU9fOWN2d1F5T3NTa2hnQ0ZlRWxOU0ZiUWxaSlFTaGl5V1g1aUhlU2tjSHNHeG5lMkhFVE95andsaHY2REt1SXQwdzM1N1BlZjNQZUsxNk5iNENMMFRzWWVRQm91WFItVXBZT1lPYjV4Y3dUSUp0N3ViYzZvbg?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N5",
-    "texto": "PicPay lança cartão de crédito para jovens a partir dos 16 anos com limite de até R$ 5 mil",
-    "data": "2026-12-02",
-    "fonte": "Times Brasil | CNBC",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObTJtRDFKN2Q1X214QTd0dFNYRm9ma0poMDJzekVlLXJ6NWxvOG5BTkY0dFkzNTJCRTVORWMyRGtPMUh0bm9CSGpaVE1SMGV4c1lfTjF1aW12RUxCWDA3ZTlzVzlIXzhFazVNZmRfRHZuVUxhUXZEV3p6TWNNR2pjQW83X2IzODhmVGdQRDVQX2xkOTdWTmotUW5ibWE0V3kxU25ZU2U0Rk8yc3IzUzNjOFZPbTltaExaNW9NWWlRYUt4eTVDZmo2aFc0NkUxbnNRUTNF?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "PicPay lança cartão de crédito para adolescentes e vincula limite a dinheiro guardado",
-    "data": "2026-12-02",
-    "fonte": "Money Report",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSFpDQkFmQlhvSHY5dHBoTWdrTldmUmxXU3BWUVQ4MHlKa1lQUUhnRFBrbVB0dm1EVUYzZkxVaHZQcko2OUk4SUlzcHhGcDdIMlRvanhLTmxrNXNYVDlTSXBIc2ZTQ3NXbThZUnlsMGJvTC1HVUo4aW5qdHZaNk5aOE1RMGk0dUtCNWpzdVdCSWstUnhSQ0dtcWJQbjlEWkVRcmNzTDZtVEl1QkNIbzBBaUYtYnVLWFQxTVNDLUk2dGx1eDZD?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Latam Pass oferece 25% de bônus na transferência de pontos do PicPay",
-    "data": "2026-12-02",
-    "fonte": "Melhores Cartões",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53djF1Z2hNd0FJU1hiNFNCTWdEa3Bhd2Nkb0thOGVIb0cxOFlsS2JrZzJ3NjROajVKeE9OSjdrTW4xQ3NUOXBic1JhQUpGNkFTMkh2Vm11ZHBlbUdlU28yVnZiU1RDbWM0S284YS0zYlNfTkJId1ZrczN4VGk?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "PicPay lança cartão de crédito para adolescentes a partir dos 16 anos",
-    "data": "2026-12-02",
-    "fonte": "Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREI2bS1lLVFsemZkcW5RbzFKQ1RmSnJBaWJSUFhlMENreGhPUDZpU2ZOdW9DNlR2WG9lVm00Zlh3WWltRm80czFTUmFWUDh2ci1EV0xadHpEbjlNcWhMODVCVnhSZEhIVFZBenc5RG0xblY0RmhZblNuWUhGSFVJUGJPUzZKbTJhQ1ppNXBUcHNiM1FicUU4RHlGRVpvUEE1NzloTW5mYW9mc1hiM2xiX1VONVAzaXdCUWJvRnRuc2RCSThVS3A1Z0dQai1kdE15?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   }
-  ],
-  "anomes": 202606
- },
  "C0086608": {
   "resumo": "O ASA está no radar por apresentar rentabilidade negativa, indicadores de Basileia próximos ao limite mínimo e crescimento desproporcional da carteira de crédito, além de sinais de inconsistência nos números. As notícias recentes não explicam nem justificam esses desequilíbrios.",
   "pontos": [
@@ -2933,6 +2867,186 @@
     "fonte": "ativovirtual.com.br",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS29MQ09sZXFVNkhMVXRwRkQ3WVV0emx0Qm9CclBDMnBabTNSVk5HeEYzSDg0LWs4bUQ2ZlRtT01OV3N1U185UjBmQUlsSWNXb3pmM0ZvWFBOazZDUWlDSWk3VHR0WFlZY3R6bEdXaXlNUkJjNl9uM0g0dWMtTHYwcHZNRFF4emRUOG45VXIybk9TU0ZsZW82a1lQSkFNQndNOWk1YXlkV0g3R3F6WWxuUzNxcnV2bHFuRHc?oc=5",
     "tipo": "Atraso em pagamentos, resgates ou CDBs"
+   }
+  ],
+  "anomes": 202606
+ },
+ "C0088022": {
+  "resumo": "O PicPay aparece no radar devido a indicadores de risco como alta inadimplência, liquidez imediata muito baixa e crescimento acelerado da carteira de crédito. Ao mesmo tempo, as notícias focam em lançamentos de cartões para adolescentes, o que não reflete as fragilidades apontadas pelos dados.",
+  "pontos": [
+   {
+    "texto": "Inadimplência de 9,1% é quase cinco vezes a mediana dos pares, sinalizando risco de crédito elevado.",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "Liquidez imediata representa apenas 1,9% da captação, muito abaixo dos concorrentes, indicando vulnerabilidade de curto prazo.",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Crescimento da carteira de crédito em 12 meses foi de 98,2%, muito superior ao crescimento da captação (43,9%), gerando desequilíbrio de funding.",
+    "evidencias": [
+     "F6",
+     "F7"
+    ]
+   },
+   {
+    "texto": "Custo de captação de 12,7% eleva a pressão sobre a margem de lucro.",
+    "evidencias": [
+     "F8"
+    ]
+   },
+   {
+    "texto": "Índice de Basileia de 15,9% ainda está acima do mínimo regulatório, mas pode ser insuficiente frente ao alto risco de crédito.",
+    "evidencias": [
+     "F5"
+    ]
+   },
+   {
+    "texto": "ROE de 23,4% indica boa rentabilidade, mas pode estar sendo impulsionado por risco excessivo.",
+    "evidencias": [
+     "F11"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "Enquanto os indicadores mostram alta inadimplência e liquidez crítica, o banco anuncia cartões de crédito para adolescentes, o que contrasta com a necessidade de contenção de risco.",
+    "evidencias": [
+     "F1",
+     "F2",
+     "F4",
+     "N1"
+    ]
+   },
+   {
+    "texto": "As campanhas de bônus de pontos não abordam a fragilidade de funding evidenciada por 93,7% da captação vindo de CDBs de prazo, limitando flexibilidade.",
+    "evidencias": [
+     "F3",
+     "N4"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "Evolução da inadimplência nos próximos relatórios trimestrais",
+   "Variação da liquidez imediata e da composição da captação",
+   "Impacto dos novos cartões de adolescentes no volume de crédito e na taxa de inadimplência"
+  ],
+  "metodo": "ia",
+  "chave": "2cf4a82f00b4",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Inadimplência de 9,1% da carteira, 4,1x a mediana dos pares"
+   },
+   {
+    "id": "F2",
+    "texto": "Liquidez imediata de 1,9% da captação, bem abaixo dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "93,7% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F4",
+    "texto": "Inadimplência subiu 5,6 p.p. em 12 meses"
+   },
+   {
+    "id": "F5",
+    "texto": "Índice de Basileia: 15,9% (balanço de jun/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da captação em 12 meses: 43,9% (balanço de jun/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 98,2% (balanço de jun/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Custo de captação em 12 meses: 12,7% (balanço de jun/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Liquidez imediata sobre a captação: 1,9% (balanço de jun/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 9,1% (balanço de jun/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "ROE em 12 meses: 23,4% (balanço de jun/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "PicPay lança cartão de crédito para adolescentes de 16 e 17 anos com limite de até R$ 5 mil",
+    "data": "2026-12-02",
+    "fonte": "gamepad.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DSmQ1SVAzVi1hVFFER2Y4Qm1SMnhfV1Q1UlI1eExmM01QY2Y5MnBwOExzOXkzQU9teHEwYW1FdXdNUkYyS0E?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "PicPay lança cartão de crédito para adolescentes de 16 e 17 anos",
+    "data": "2026-12-02",
+    "fonte": "Melhores Cartões",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlZoNkNrSnQxOENNUlhIRDhuTlRuYnJxc1RybkR3YXRoUUZxREVNTkhVOUxLcmpoT2F3bEhsd2tOTy10NVRiSmdLTUlnaWpLWFNvMVdyUjM4ZjBxbEloMmUtaWxkZGhEcjNkbmpEQjBDb1dUQU9IeFdFeU5tUVQzR0JHSFFMVEtrTGI3V3QtZw?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
+    "texto": "PicPay lança cartão de crédito para adolescentes a partir dos 16 anos com limite atrelado à reserva",
+    "data": "2026-12-02",
+    "fonte": "gamepad.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5QVHVCSEhIcGpoSWdWMVlHU0VldVAtNzRNR05haVJHYmthczg4YmIxX2dzSE1xSjN4TkxKWUNYWkdhSHZ2R3c?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
+    "texto": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
+    "data": "2026-12-02",
+    "fonte": "Passageiro de Primeira",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObDBzci1YN0NET3c3VkRzRU9fOWN2d1F5T3NTa2hnQ0ZlRWxOU0ZiUWxaSlFTaGl5V1g1aUhlU2tjSHNHeG5lMkhFVE95andsaHY2REt1SXQwdzM1N1BlZjNQZUsxNk5iNENMMFRzWWVRQm91WFItVXBZT1lPYjV4Y3dUSUp0N3ViYzZvbg?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N5",
+    "texto": "PicPay lança cartão de crédito para jovens a partir dos 16 anos com limite de até R$ 5 mil",
+    "data": "2026-12-02",
+    "fonte": "Times Brasil | CNBC",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObTJtRDFKN2Q1X214QTd0dFNYRm9ma0poMDJzekVlLXJ6NWxvOG5BTkY0dFkzNTJCRTVORWMyRGtPMUh0bm9CSGpaVE1SMGV4c1lfTjF1aW12RUxCWDA3ZTlzVzlIXzhFazVNZmRfRHZuVUxhUXZEV3p6TWNNR2pjQW83X2IzODhmVGdQRDVQX2xkOTdWTmotUW5ibWE0V3kxU25ZU2U0Rk8yc3IzUzNjOFZPbTltaExaNW9NWWlRYUt4eTVDZmo2aFc0NkUxbnNRUTNF?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N6",
+    "texto": "PicPay lança cartão de crédito para adolescentes e vincula limite a dinheiro guardado",
+    "data": "2026-12-02",
+    "fonte": "Money Report",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSFpDQkFmQlhvSHY5dHBoTWdrTldmUmxXU3BWUVQ4MHlKa1lQUUhnRFBrbVB0dm1EVUYzZkxVaHZQcko2OUk4SUlzcHhGcDdIMlRvanhLTmxrNXNYVDlTSXBIc2ZTQ3NXbThZUnlsMGJvTC1HVUo4aW5qdHZaNk5aOE1RMGk0dUtCNWpzdVdCSWstUnhSQ0dtcWJQbjlEWkVRcmNzTDZtVEl1QkNIbzBBaUYtYnVLWFQxTVNDLUk2dGx1eDZD?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N7",
+    "texto": "Latam Pass oferece 25% de bônus na transferência de pontos do PicPay",
+    "data": "2026-12-02",
+    "fonte": "Melhores Cartões",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53djF1Z2hNd0FJU1hiNFNCTWdEa3Bhd2Nkb0thOGVIb0cxOFlsS2JrZzJ3NjROajVKeE9OSjdrTW4xQ3NUOXBic1JhQUpGNkFTMkh2Vm11ZHBlbUdlU28yVnZiU1RDbWM0S284YS0zYlNfTkJId1ZrczN4VGk?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N8",
+    "texto": "PicPay lança cartão de crédito para adolescentes a partir dos 16 anos",
+    "data": "2026-12-02",
+    "fonte": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREI2bS1lLVFsemZkcW5RbzFKQ1RmSnJBaWJSUFhlMENreGhPUDZpU2ZOdW9DNlR2WG9lVm00Zlh3WWltRm80czFTUmFWUDh2ci1EV0xadHpEbjlNcWhMODVCVnhSZEhIVFZBenc5RG0xblY0RmhZblNuWUhGSFVJUGJPUzZKbTJhQ1ppNXBUcHNiM1FicUU4RHlGRVpvUEE1NzloTW5mYW9mc1hiM2xiX1VONVAzaXdCUWJvRnRuc2RCSThVS3A1Z0dQai1kdE15?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202606

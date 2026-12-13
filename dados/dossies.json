@@ -1,137 +1,136 @@
 {
  "C0081799": {
-  "resumo": "O Banco Digimais entrou no radar de risco em razão do índice de Basileia negativo (-4,6%), muito abaixo do piso regulatório de 10,5%, aliado a um expressivo prejuízo com ROE de -118,0%. A instituição também enfrenta deterioração na qualidade do crédito, com inadimplência em 10,3%, e custo de captação acima da mediana do setor. Em paralelo, notícias apontam aportes bilionários de acionistas para tentar recompor o caixa em meio a questionamentos de auditoria sobre a continuidade das operações.",
+  "resumo": "O Banco Digimais apresenta severa deterioração patrimonial e operacional, evidenciada por índice de Basileia e patrimônio líquido negativos, além de inadimplência muito acima da média de mercado. As notícias indicam aportes bilionários recentes para tentar recompor o caixa e salvar a instituição, ao mesmo tempo em que auditorias questionam sua continuidade. O cenário exige monitoramento estrito da efetivação e do impacto dessas capitalizações sobre a solvência regulatória.",
   "pontos": [
    {
-    "texto": "O índice de Basileia atingiu -4,6%, após recuar 23,2 p.p. em 12 meses, descumprindo o requerimento mínimo prudencial de 10,5%.",
+    "texto": "A instituição opera em situação de desenquadramento regulatório crítico, com índice de Basileia negativo em -11,6% e patrimônio líquido negativo em -3,6% do ativo.",
     "evidencias": [
      "F1",
-     "F4",
+     "F6",
+     "F8",
      "F9"
     ]
    },
    {
-    "texto": "A instituição acumulou forte prejuízo no período de 12 meses, com ROE de -118,0% e patrimônio líquido reduzido a 3,4% do ativo total.",
+    "texto": "A rentabilidade foi severamente impactada no período de 12 meses, registrando prejuízo expressivo com ROE de -2337,3%.",
     "evidencias": [
-     "F2",
-     "F7",
+     "F3",
      "F15"
     ]
    },
    {
-    "texto": "A inadimplência da carteira alcançou 10,3% (avanço de 5,5 p.p. em 12 meses), nível 3,3 vezes superior à mediana dos pares.",
+    "texto": "A carteira de crédito apresenta risco elevado com taxa de inadimplência de 34,6%, correspondendo a 11,0 vezes a mediana dos pares.",
     "evidencias": [
-     "F5",
-     "F8",
+     "F4",
      "F14"
     ]
    },
    {
-    "texto": "A captação é amplamente dependente de depósitos a prazo (99,8% via CDB) e apresenta custo de 16,5% ao ano, equivalente a 1,3 vez a mediana do mercado.",
+    "texto": "O custo de captação alcançou 16,6% ao ano, sendo 1,3 vez a mediana dos pares, concentrado quase que totalmente (99,8%) em depósitos a prazo.",
     "evidencias": [
-     "F3",
-     "F6",
+     "F5",
+     "F7",
      "F12"
     ]
    },
    {
-    "texto": "Notícias relatam cenário de crise e dúvidas de relatórios de auditoria quanto à sobrevivência do banco, motivando aportes bilionários para suporte de caixa.",
+    "texto": "Uma parcela significativa do balanço (34,9% do ativo) está alocada fora de caixa, títulos públicos, crédito e cartões, envolvendo ativos de mais difícil precificação.",
     "evidencias": [
-     "N4",
-     "N5",
-     "N6",
-     "N7"
+     "F2"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Notícias informam aportes de capital da ordem de R$ 1,7 bilhão para reforço institucional, mas os dados contábeis de balanço ainda exibem patrimônio correspondente a apenas 3,4% do ativo e Basileia negativo de -4,6%, indicando que eventuais recursos ainda não foram integralizados nos números reportados ou foram absorvidos pelas perdas.",
+    "texto": "Enquanto notícias relatam injeção de capital de R$ 1,714 bilhão por Edir Macedo para estancar a crise, os dados regulatórios registram Basileia de -11,6% e patrimônio líquido negativo, acompanhados de ressalvas de auditoria quanto à continuidade da instituição.",
     "evidencias": [
      "F1",
-     "F7",
-     "F9",
+     "F8",
      "N3",
      "N5",
+     "N6",
+     "N7",
      "N8"
     ]
    },
    {
-    "texto": "Mesmo diante do desenquadramento de capital (Basileia em -4,6%) e da retração de 5,6% na carteira de crédito, o volume total de captação do banco continuou a registrar crescimento positivo de 9,3% em 12 meses.",
+    "texto": "Apesar do índice de inadimplência atingir 34,6% e da queima de capital, a carteira de crédito continuou em expansão, crescendo 10,9% em 12 meses.",
     "evidencias": [
-     "F1",
-     "F10",
-     "F11"
+     "F4",
+     "F6",
+     "F11",
+     "F14"
     ]
    }
   ],
   "acompanhar": [
-   "Homologação e impacto efetivo dos aportes noticiados no índice de Basileia e no patrimônio líquido nos balanços seguintes",
-   "Comportamento da inadimplência e das despesas com captação via CDBs",
-   "Posicionamento do Banco Central e notas explicativas dos auditores independentes acerca da continuidade operacional"
+   "Homologação e reflexo contábil do aporte de R$ 1,714 bilhão no patrimônio líquido e no índice de Basileia.",
+   "Evolução das provisões para devedores duvidosos frente à taxa de inadimplência de 34,6%.",
+   "Estabilidade da base de depósitos a prazo (CDB) e impacto do custo de captação de 16,6% na liquidez imediata.",
+   "Posicionamento do Banco Central e dos auditores independentes sobre a continuidade operacional."
   ],
   "metodo": "ia",
-  "chave": "415c8907bae1",
+  "chave": "9e11f262c54f",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Basileia de -4,6%, abaixo do mínimo de 10,5%"
+    "texto": "Basileia de -11,6%, abaixo do mínimo de 10,5%"
    },
    {
     "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -118,0%)"
+    "texto": "34,9% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
    },
    {
     "id": "F3",
-    "texto": "Custo de captação de 16,5% ao ano, 1,3x a mediana dos pares"
+    "texto": "Prejuízo em 12 meses (ROE de -2337,3%)"
    },
    {
     "id": "F4",
-    "texto": "Basileia caiu 23,2 p.p. em 12 meses"
+    "texto": "Inadimplência de 34,6% da carteira, 11,0x a mediana dos pares"
    },
    {
     "id": "F5",
-    "texto": "Inadimplência de 10,3% da carteira, 3,3x a mediana dos pares"
+    "texto": "Custo de captação de 16,6% ao ano, 1,3x a mediana dos pares"
    },
    {
     "id": "F6",
-    "texto": "99,8% da captação vem de depósitos a prazo (CDB)"
+    "texto": "Basileia caiu 23,6 p.p. em 12 meses"
    },
    {
     "id": "F7",
-    "texto": "Patrimônio líquido de apenas 3,4% do ativo"
+    "texto": "99,8% da captação vem de depósitos a prazo (CDB)"
    },
    {
     "id": "F8",
-    "texto": "Inadimplência subiu 5,5 p.p. em 12 meses"
+    "texto": "Patrimônio líquido de apenas -3,6% do ativo"
    },
    {
     "id": "F9",
-    "texto": "Índice de Basileia: -4,6% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: -11,6% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Crescimento da captação em 12 meses: 9,3% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 6,4% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "Crescimento da carteira de crédito em 12 meses: -5,6% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 10,9% (balanço de set/2026)"
    },
    {
     "id": "F12",
-    "texto": "Custo de captação em 12 meses: 16,5% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 16,6% (balanço de set/2026)"
    },
    {
     "id": "F13",
-    "texto": "Liquidez imediata sobre a captação: 22,4% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 19,9% (balanço de set/2026)"
    },
    {
     "id": "F14",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 10,3% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 34,6% (balanço de set/2026)"
    },
    {
     "id": "F15",
-    "texto": "ROE em 12 meses: -118,0% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: -2337,3% (balanço de set/2026)"
    }
   ],
   "noticias": [
@@ -200,38 +199,183 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
- "C0080941": {
-  "resumo": "O Banco Genial entrou no radar devido a fragilidades operacionais e de capital, incluindo um Índice de Basileia abaixo do piso exigido e prejuízos no acumulado de 12 meses. O cenário é agravado por punições recentes impostas pelo Banco Central e por uma retração expressiva em sua carteira de crédito.",
+ "C0083539": {
+  "resumo": "O Banco Afinz chama a atenção por operar com capital próximo do limite prudencial, registrando Basileia de 11,2% e forte prejuízo com ROE de -68,0%. A instituição também apresenta um nível elevado de inadimplência, atingindo 36,0% da carteira, somado a uma baixa liquidez imediata de 0,2%. Além disso, houve retração no crédito ao mesmo tempo em que a captação via depósitos a prazo continuou a crescer.",
   "pontos": [
    {
-    "texto": "O Índice de Basileia caiu 4,3 p.p. em 12 meses e atingiu 7,8%, ficando abaixo do limite mínimo regulatório de 10,5%.",
+    "texto": "O índice de Basileia caiu 2,4 p.p. em 12 meses, ficando em 11,2%, a menos de 1 p.p. do limite regulatório mínimo de 10,5%.",
     "evidencias": [
      "F1",
-     "F4",
-     "F6"
+     "F6",
+     "F9"
     ]
    },
    {
-    "texto": "O banco apresentou rentabilidade negativa com ROE de -35,3% nos últimos 12 meses, somado a um Patrimônio Líquido de apenas 2,6% do ativo e inadimplência de 7,0%.",
+    "texto": "A instituição acumulou prejuízo relevante no período, com ROE de -68,0% nos últimos 12 meses.",
     "evidencias": [
      "F2",
+     "F15"
+    ]
+   },
+   {
+    "texto": "A carteira vencida há mais de 15 dias atingiu 36,0%, nível 11,2 vezes superior à mediana observada nos pares de mercado.",
+    "evidencias": [
+     "F3",
+     "F14"
+    ]
+   },
+   {
+    "texto": "A captação cresceu 30,2% enquanto a carteira de crédito recuou 14,4%, gerando uma discrepância de 44,6 p.p. no ritmo de crescimento.",
+    "evidencias": [
+     "F4",
+     "F10",
+     "F11"
+    ]
+   },
+   {
+    "texto": "O custo de captação é de 16,2% ao ano (1,3 vez a mediana dos pares) e 99,4% dos recursos vêm de depósitos a prazo (CDB), com liquidez imediata em apenas 0,2%.",
+    "evidencias": [
      "F5",
+     "F7",
+     "F8",
+     "F12",
+     "F13"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "Embora o setor busque alternativas tecnológicas e o uso de IA para recuperação de créditos no fim de ano, os dados do banco mostram inadimplência severa de 36,0% e encolhimento de 14,4% da sua carteira de crédito.",
+    "evidencias": [
+     "F3",
+     "F11",
+     "F14",
+     "N1"
+    ]
+   },
+   {
+    "texto": "O banco aumentou sua captação em 30,2% a um custo elevado de 16,2% ao ano, mesmo sem destinar esses recursos para a expansão da carteira de crédito, que caiu 14,4%.",
+    "evidencias": [
+     "F4",
+     "F5",
+     "F10",
      "F11",
      "F12"
     ]
+   }
+  ],
+  "acompanhar": [
+   "Evolução do Índice de Basileia e eventual necessidade de aporte para não romper o mínimo de 10,5%",
+   "Capacidade de redução da inadimplência de 36,0% e seu impacto nas perdas e no ROE",
+   "Gestão do colchão de liquidez imediata frente ao alto volume de depósitos a prazo"
+  ],
+  "metodo": "ia",
+  "chave": "013ab2a37b07",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Basileia de 11,2%, a menos de 1 p.p. do mínimo de 10,5%"
    },
    {
-    "texto": "A captação cresceu 29,3% enquanto a carteira de crédito encolheu 41,6% em 12 meses, gerando uma diferença de ritmo de 71,0 p.p. entre ambos.",
+    "id": "F2",
+    "texto": "Prejuízo em 12 meses (ROE de -68,0%)"
+   },
+   {
+    "id": "F3",
+    "texto": "Inadimplência de 36,0% da carteira, 11,2x a mediana dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "Captação cresceu 44,6 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F5",
+    "texto": "Custo de captação de 16,2% ao ano, 1,3x a mediana dos pares"
+   },
+   {
+    "id": "F6",
+    "texto": "Basileia caiu 2,4 p.p. em 12 meses"
+   },
+   {
+    "id": "F7",
+    "texto": "Liquidez imediata de 0,2% da captação, bem abaixo dos pares"
+   },
+   {
+    "id": "F8",
+    "texto": "99,4% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F9",
+    "texto": "Índice de Basileia: 11,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Crescimento da captação em 12 meses: 30,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Crescimento da carteira de crédito em 12 meses: -14,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "Custo de captação em 12 meses: 16,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F13",
+    "texto": "Liquidez imediata sobre a captação: 0,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F14",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 36,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F15",
+    "texto": "ROE em 12 meses: -68,0% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Chega o 13º e os bancos usam IA para negociar suas dívidas",
+    "data": "2026-11-18",
+    "fonte": "bra1.com.br",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaE1ldmFCWXRJRjJOdzlGSFFXdjhWckRZRzBXRk1jZzk1OUd4MjdjVXZWR2dERFE2WDJnZ3JhMkxGWEZrcC05TGxUS215RlZKQUFYNnp4M3F6XzFPSmtkNl9oaHc1ZDJ2S2FtcWdaaXdzb3FQT21hdXYxdkUyWkdLZjlYcjJnNlB3ZmtQaVdEZzRidUs1alZGZlJpREluZmM?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0080941": {
+  "resumo": "O Banco Genial entra no radar de risco devido ao Índice de Basileia em 8,7%, situando-se abaixo do mínimo regulatório de 10,5%, acompanhado de prejuízo expressivo com ROE negativo de 21,5%. A instituição também enfrenta encolhimento de mais de um terço de sua carteira de crédito e penalidades recentes aplicadas pelo Banco Central sobre sua gestão.",
+  "pontos": [
+   {
+    "texto": "O índice de capitalização atingiu 8,7%, ficando abaixo do piso regulatório de 10,5%, após registrar queda de 3,9 pontos percentuais em 12 meses.",
     "evidencias": [
+     "F1",
      "F3",
-     "F7",
-     "F8"
+     "F5"
     ]
    },
    {
-    "texto": "O Banco Central aplicou multa de R$ 21,6 milhões à instituição e inabilitou o seu CEO por 4 anos.",
+    "texto": "A instituição reportou prejuízo com retorno sobre o patrimônio (ROE) de -21,5% em 12 meses e base patrimonial reduzida a 4,0% do total de ativos.",
+    "evidencias": [
+     "F2",
+     "F4",
+     "F11"
+    ]
+   },
+   {
+    "texto": "A carteira de crédito registrou forte contração de 35,9% no período, com inadimplência acima de 15 dias em 6,8% e liquidez imediata sobre a captação em 3,1%.",
+    "evidencias": [
+     "F7",
+     "F9",
+     "F10"
+    ]
+   },
+   {
+    "texto": "No campo regulatório e de governança, o Banco Central multou a instituição em R$ 21,6 milhões e inabilitou seu CEO por 4 anos.",
     "evidencias": [
      "N2"
     ]
@@ -239,69 +383,66 @@
   ],
   "contradicoes": [
    {
-    "texto": "Notícias divulgam que o banco estaria se expandindo ('indo às compras' no setor imobiliário), ao mesmo tempo em que os dados oficiais mostram contração de 41,6% na carteira de crédito e Basileia abaixo do mínimo legal.",
+    "texto": "Notícias indicam apetite de expansão e compras no mercado imobiliário, postura que destoa do aperto de capital (Basileia abaixo do mínimo), do prejuízo apurado e da expressiva retração de 35,9% na carteira de crédito.",
     "evidencias": [
      "F1",
-     "F8",
+     "F2",
+     "F7",
      "N3"
     ]
    }
   ],
   "acompanhar": [
-   "Planos de recomposição do Índice de Basileia ao patamar exigido pelo regulador",
-   "Evolução dos indicadores de rentabilidade (ROE) e da carteira de crédito",
-   "Impactos administrativos e de governança decorrentes da penalidade imposta pelo Banco Central"
+   "A recomposição do Índice de Basileia para enquadramento aos limites mínimos exigidos pelo regulador.",
+   "Os desdobramentos operacionais e de governança após as sanções e inabilitação de executivo pelo Banco Central.",
+   "A evolução da liquidez imediata e a capacidade de reversão do prejuízo operacional nos próximos balanços."
   ],
   "metodo": "ia",
-  "chave": "460d9422f6cd",
+  "chave": "e83ff1af98c9",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Basileia de 7,8%, abaixo do mínimo de 10,5%"
+    "texto": "Basileia de 8,7%, abaixo do mínimo de 10,5%"
    },
    {
     "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -35,3%)"
+    "texto": "Prejuízo em 12 meses (ROE de -21,5%)"
    },
    {
     "id": "F3",
-    "texto": "Captação cresceu 71,0 p.p. a mais que a carteira de crédito em 12 meses"
+    "texto": "Basileia caiu 3,9 p.p. em 12 meses"
    },
    {
     "id": "F4",
-    "texto": "Basileia caiu 4,3 p.p. em 12 meses"
+    "texto": "Patrimônio líquido de apenas 4,0% do ativo"
    },
    {
     "id": "F5",
-    "texto": "Patrimônio líquido de apenas 2,6% do ativo"
+    "texto": "Índice de Basileia: 8,7% (balanço de set/2026)"
    },
    {
     "id": "F6",
-    "texto": "Índice de Basileia: 7,8% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 2,9% (balanço de set/2026)"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 29,3% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: -35,9% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: -41,6% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 9,6% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Custo de captação em 12 meses: 7,8% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 3,1% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 22,6% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 6,8% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 7,0% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "ROE em 12 meses: -35,3% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: -21,5% (balanço de set/2026)"
    }
   ],
   "noticias": [
@@ -370,378 +511,13 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
- "C0080367": {
-  "resumo": "O Banco Master entra no radar de risco devido ao custo de captação significativamente acima dos pares, liquidez imediata reduzida e forte presença de ativos de difícil avaliação. Além disso, a rápida expansão da carteira de crédito veio acompanhada de aumento na inadimplência e da omissão do Índice de Basileia no período recente. Esse quadro estatístico sensível soma-se ao noticiário recente sobre investigações no STF e perdas reportadas por entidades parceiras.",
+ "C0084820": {
+  "resumo": "O Mercado Pago entrou no radar devido ao ritmo acelerado de expansão no crédito e captação, acompanhado de uma taxa de inadimplência de 20,2%, bastante acima dos pares. Adicionalmente, chamam a atenção a baixa liquidez imediata em relação à captação (0,6%) e a alta concentração de ativos fora das linhas tradicionais de crédito, caixa e títulos (68,9%).",
   "pontos": [
    {
-    "texto": "O banco apresenta um custo de captação elevado de 25,7% ao ano (2,7 vezes a mediana do mercado) e alta dependência de depósitos a prazo (88,4%), ao mesmo tempo em que mantém liquidez imediata de apenas 0,6% da captação.",
-    "evidencias": [
-     "F1",
-     "F4",
-     "F5",
-     "F10",
-     "F11"
-    ]
-   },
-   {
-    "texto": "A carteira de crédito expandiu 55,6% em 12 meses, enquanto a inadimplência aumentou 5,5 pontos percentuais no mesmo período, atingindo 6,8%.",
-    "evidencias": [
-     "F7",
-     "F9",
-     "F12"
-    ]
-   },
-   {
-    "texto": "Uma parcela expressiva dos ativos (40,2%) está alocada fora de caixa, títulos públicos, crédito e cartão, coincidindo com a não divulgação do Índice de Basileia no trimestre.",
-    "evidencias": [
-     "F2",
-     "F3"
-    ]
-   },
-   {
-    "texto": "A instituição é alvo de investigações sob análise no Supremo Tribunal Federal e é citada em notícias envolvendo apurações sobre rombos e perdas financeiras em aplicações.",
-    "evidencias": [
-     "N1",
-     "N2",
-     "N3",
-     "N4",
-     "N5",
-     "N8"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Enquanto os balanços registram crescimento expressivo de captação (34,9%) e crédito (55,6%) com ROE de 11,5%, o noticiário aponta perdas bilionárias e investigações judiciais ligadas à instituição.",
-    "evidencias": [
-     "F8",
-     "F9",
-     "F13",
-     "N1",
-     "N2",
-     "N3"
-    ]
-   },
-   {
-    "texto": "Apesar do resultado positivo reportado no ROE, o banco interrompeu a divulgação do seu Índice de Basileia, indicador essencial de solvência.",
-    "evidencias": [
-     "F3",
-     "F13"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Volta da divulgação do Índice de Basileia para verificação da real solvência da instituição (F3).",
-   "Comportamento da liquidez imediata e do custo de captação diante da alta concentração em CDBs (F1, F4, F5).",
-   "Trajetória da inadimplência e reavaliação dos ativos de difícil mensuração (F2, F7, F12).",
-   "Desdobramentos jurídicos e seus eventuais impactos sobre a capacidade de captação e estabilidade do banco (N2, N3, N8)."
-  ],
-  "metodo": "ia",
-  "chave": "7ad9901409fd",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Custo de captação de 25,7% ao ano, 2,7x a mediana dos pares"
-   },
-   {
-    "id": "F2",
-    "texto": "40,2% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
-   },
-   {
-    "id": "F3",
-    "texto": "Índice de Basileia não divulgado neste trimestre (era divulgado antes)"
-   },
-   {
-    "id": "F4",
-    "texto": "Liquidez imediata de 0,6% da captação, bem abaixo dos pares"
-   },
-   {
-    "id": "F5",
-    "texto": "88,4% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F6",
-    "texto": "Essa fatia subiu 6,7 p.p. em 12 meses"
-   },
-   {
-    "id": "F7",
-    "texto": "Inadimplência subiu 5,5 p.p. em 12 meses"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da captação em 12 meses: 34,9% (balanço de jun/2025)"
-   },
-   {
-    "id": "F9",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 55,6% (balanço de jun/2025)"
-   },
-   {
-    "id": "F10",
-    "texto": "Custo de captação em 12 meses: 25,7% (balanço de jun/2025)"
-   },
-   {
-    "id": "F11",
-    "texto": "Liquidez imediata sobre a captação: 0,6% (balanço de jun/2025)"
-   },
-   {
-    "id": "F12",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 6,8% (balanço de jun/2025)"
-   },
-   {
-    "id": "F13",
-    "texto": "ROE em 12 meses: 11,5% (balanço de jun/2025)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Rombo no Iprev: R$ 97 milhões aplicados no Banco Master poderiam chegar a R$ 5,78 bilhões em 35 anos",
-    "data": "2026-12-12",
-    "fonte": "082noticias.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnhEcnZPV1NGM1VqR3p3Qm5hTGd2ZkhNREpfNFo5WmtZSUVMVE9aSXR6cWZOYVE4enZqZlJBMFllaG5mVmcwSUFDcFc2TU51aGRkcWsyWlp0TkE3TEU2dzNxR19vTmZtMTJ1M3luS0hNZmx2amx1Q0JGMEExc295QXBSclpLanNTVEZpa3AyNWdmdFU0Y2VuTDNhQmlTMWgxNkY2MnlsbzFfcG42X2VsQjhTTzIwVHkteE03cHRoSVdsOU9LVGpnSHVn?oc=5",
-    "tipo": "Problema de liquidez, saques ou corrida"
-   },
-   {
-    "id": "N2",
-    "texto": "BRB tem venda ou federalização aprovada pela CLDF para sanar perdas bilionárias com o Banco Master",
-    "data": "2026-12-12",
-    "fonte": "Brasil Inovador",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FERURYWWRaY3QzWGM5Um51UTZiVDhnZTB0eDJUTDhBZWhWaGZRWHhoNkFyVmcwYlNJdzNidHdfcWFOQVQtMlVVMkJSMlVUS0EzVl9Gbnp6THRQekVIN0tlTGlZbDRmT0d4N1QydVc4d3VjSkl6WWhYX1oteGkzaTdEVjFOaW8zc01IWE9EVDJXTW5jSW9CWlhKSnpfNlJ4YlhjSHJVdmtBNG9zdzJFalRYS0h4TWZia2FoVHVGM0xzZjVBbFV1MA?oc=5",
-    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
-   },
-   {
-    "id": "N3",
-    "texto": "Fachin: “Não havia outro caminho senão devolver investigação do Master a Mendonça”",
-    "data": "2026-12-12",
-    "fonte": "Times Brasil | CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbjJUWDhhSG9RSlUxTHpSWUQyMFRXb3NiZUp6cXBaQjJ1NlZ4ZjM3UUx0X0RkZUo2Q3Z4N0xLOVgybzJhWkc3TXRUam8zbjdzdHpseTFGVmhfMlZEWXBCeDJfVnYxTzFLclVLaEtCYnV3NGY0NEtwdTh5ZnpLY3kteVp2TEVNV2lpNTd0dHFCaWRsVld3ZmJPYms4QklWTHdaemc?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N4",
-    "texto": "Fachin devolve A André Mendonça investigações sobre Banco Master",
-    "data": "2026-12-12",
-    "fonte": "G1",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOS1pekZybTAxS1dfaWdkRjlkRUs3eXJEM05ud3dteG1RUHBBRVFYWXl2bHI5aVNtMHRxYmpITUtQV1ZfSWlTLUhJMGphemlRRmhfd1lhR0ZPLVdQU0VyQUxoV05jN2MwZnk1bnItdnRwRGttNFdoLXRTNTZ1czZBTXlQclgzcmM2UnhYV0dWY0RNYTNiOXMtZ3k5ZHFHaFZsTmdubVZWUkZ5cDVqbmtRVmtSYVY0V05zeC1EdGJCeklLUzZadEhNdHcya2stUdIBzgFBVV95cUxPOS1pekZybTAxS1dfaWdkRjlkRUs3eXJEM05ud3dteG1RUHBBRVFYWXl2bHI5aVNtMHRxYmpITUtQV1ZfSWlTLUhJMGphemlRRmhfd1lhR0ZPLVdQU0VyQUxoV05jN2MwZnk1bnItdnRwRGttNFdoLXRTNTZ1czZBTXlQclgzcmM2UnhYV0dWY0RNYTNiOXMtZ3k5ZHFHaFZsTmdubVZWUkZ5cDVqbmtRVmtSYVY0V05zeC1EdGJCeklLUzZadEhNdHcya2stUQ?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N5",
-    "texto": "STF adia julgamento sobre prisão de ex-sócio de Vorcaro no Banco Master",
-    "data": "2026-12-12",
-    "fonte": "Diário do Poder",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2ZMYU9PMGNpcFZyMGtpZU5zUXhRbkw5NGk0ZU5FQ3lucTlteDNWU19iVTkxcmI0ZEVyeFotT0o4d2RwNkg5SHNhUU5vMU5GaUdqRXNmbEdPSjBXWWQ4MVAtZ2ZiYnJ4YVg2VnVQem95b1Y4WUpzLWNuZnpuTGRaLUVHQ1dQWDZpbWdxU0pFUjRKLUMtejB0SWdjNlBZbnRmc2U1T3hxZ24xcDBOOFVpbkpJVHRzeGE5QUV6etIBwgFBVV95cUxPdEdST1dVQXFtWGlNTG9aS0dXOTRVU1kwRDk2TC1Bc2lucThIWXpwVW1xWkNLQUh6RGVyV2R2ZnN1THpsWm53cF9BcEdYNkVIblpISEwzdFJDM2pReDhUMDhPYXJIX21rSnY1N1JnUEdLOVRMSlh6ekQ4cmtZdnNFajQ3czhfOEo0bFNyNENfOUVncVNneDhiaHM1V3FGOTUxRENINDVrWDM1cUpsdFF2Tk1KelFtWVRDUy1mMXQ0TmYwUQ?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N6",
-    "texto": "Ex-sócio de Vorcaro é internado em Brasília após mal-estar",
-    "data": "2026-12-11",
-    "fonte": "UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFBFS0dSdGdpOE9lVk5jaU5oS0lLNXpxWnNBTnJsemJvdk5US2RhZFNSTWZKVXhTcmkyY241U0U0aHVGeEJzNUF6a0J0cE5tSTBPSDRWcXNqS1E3bF9oU3BzZm1lRnl3R1VOSWJSaFNmMlhTdk02amdwTHZVbW5lV1k3RWtYUE9nY0JQZ1Z1aEtTNlFtWHdSanNMM1ZTWG5JZTQ1V2hNUFNza19KQ1NBYzl1NGNJNEIwRFdMM2wxMUhYd0Q3QllaN3JmZHFCTWs?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N7",
-    "texto": "Devolução de inquérito a Mendonça causa tensão no STF",
-    "data": "2026-12-11",
-    "fonte": "Jurinews",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaG94dC14WER3dUpKYlg4cE9ZbTRHanMweGdFampFUzVBM08za0U2X0lkT3VESVRPTmZwRWFVYUtkY3hzUXNvSUtXaldWTGRvb0VTTW9uM3l1ME5BaGRpWE9rcWFJQjRmbE5nWHROY0dLaW4tdF9EdV8tb1l4QVROaGxPYWZzdDRuYkFnVm5sNE1nOXRNMmFWY3Z5S0RjQ0k?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N8",
-    "texto": "Devolução do caso Master a Mendonça atrasa análise da prisão de Augusto Lima e cria impasse sobre competência",
-    "data": "2026-12-11",
-    "fonte": "Valor Econômico",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRGIyU2I1TlNERXBzSFhkdVBwcE5xeWMyaGxUT2NJblZ1LXJGaGp5V0JLcnoxZjVWZ01WLWdlTjIwd3VRamkzaVdaQU94ZEpvZTF4NnM1VUZKMHJYYk1fcWlBQ3VFNktaQTJqblJqMndoS2pvekxiVkRpSExlanlIYTNGUVRVSTh6X3ZqN0JoMW12U01ZdVB1dl9nVC03cGl6V1d3SndFYk1vQkR0QlhocmVCelZrT1ktNFhNVmZ2azlvMXJIU295TmhBdHFGZEZCbmtqbWdSVzlVUFBvRmxqeElHQXlzZ3RGNk04bUhvMnBhT3hSTURYN0wyUdIBigJBVV95cUxORUNHS3VIc2x5SkFNQkhRNkJBRlNvQzBXRG5IY0Z4SXdMNUx5d1ZnM1NCWEZPckt3NEFVdU0yT1hRTklLcjBES3VScDhPbDJNb1hLZVo3UVRNRHhpcEpOSWY2Wnp3eVBqdTdicjJRNHgtaGY0cmVxRzdfY002eXFpZm5oUzJPUDRxSTFUeld0TFJSbFJfU3hVcl9rYXAwX2dLSWxsTkY1Q01KR05fY3pNeDlQbFJDS1I0QVU4U3ZRbGo2WUlJZDNoeHFYQS1xckE2QUdJNUlqdWd5cmdneWZicXNfYjNrSHcxV0ZMZ0UxRTZYa1MxY3VyWmhZTEgxLTY5SHIwcVZnZnVEdw?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   }
-  ],
-  "anomes": 202506
- },
- "C0080642": {
-  "resumo": "A instituição chama a atenção do monitoramento devido ao elevado nível de inadimplência e ao custo de captação substancialmente acima da média de mercado. O ritmo de captação de recursos cresceu muito mais rápido do que a carteira de crédito, enquanto a liquidez imediata permanece em patamar reduzido. Ao mesmo tempo, a rentabilidade segue em patamar positivo e o índice de capitalização atende aos parâmetros regulatórios.",
-  "pontos": [
-   {
-    "texto": "A inadimplência atingiu 13,8% da carteira (4,5 vezes a mediana dos pares), registrando alta de 3,8 pontos percentuais em 12 meses.",
-    "evidencias": [
-     "F3",
-     "F5",
-     "F11"
-    ]
-   },
-   {
-    "texto": "O custo de captação atingiu 21,8% ao ano, situando-se 1,7 vezes acima da mediana dos pares comparáveis.",
-    "evidencias": [
-     "F1",
-     "F9"
-    ]
-   },
-   {
-    "texto": "A captação avançou 73,7% em 12 meses, crescendo 55,8 pontos percentuais acima da expansão da carteira de crédito (17,8%), com liquidez imediata sobre a captação em 3,1%.",
-    "evidencias": [
-     "F2",
-     "F4",
-     "F7",
-     "F8",
-     "F10"
-    ]
-   },
-   {
-    "texto": "Apesar das pressões de risco de crédito e captação, o banco apresentou ROE de 18,0% e Índice de Basileia de 13,9%.",
-    "evidencias": [
-     "F6",
-     "F12"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "O fluxo de notícias destaca forte geração e distribuição de proventos com aprovação de quase R$ 340 milhões em JCP aos acionistas, sem menção aos indicadores de alerta operacional como a inadimplência de 13,8% e a liquidez imediata sobre a captação de 3,1%.",
-    "evidencias": [
-     "F3",
-     "F10",
-     "F11",
-     "N2",
-     "N3",
-     "N5",
-     "N7"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Evolução da taxa de inadimplência e das perdas esperadas na carteira de crédito",
-   "Capacidade de sustentação da liquidez imediata frente ao forte ritmo de captação",
-   "Comportamento do custo de captação e impacto na rentabilidade operacional futura"
-  ],
-  "metodo": "ia",
-  "chave": "d2f0272293bc",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Custo de captação de 21,8% ao ano, 1,7x a mediana dos pares"
-   },
-   {
-    "id": "F2",
-    "texto": "Captação cresceu 73,7% em 12 meses"
-   },
-   {
-    "id": "F3",
-    "texto": "Inadimplência de 13,8% da carteira, 4,5x a mediana dos pares"
-   },
-   {
-    "id": "F4",
-    "texto": "Captação cresceu 55,8 p.p. a mais que a carteira de crédito em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "Inadimplência subiu 3,8 p.p. em 12 meses"
-   },
-   {
-    "id": "F6",
-    "texto": "Índice de Basileia: 13,9% (balanço de jun/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 73,7% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 17,8% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Custo de captação em 12 meses: 21,8% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 3,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 13,8% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "ROE em 12 meses: 18,0% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "PSSA3 - Porto Seguro - Resultados, Dividendos, Cotação e Indicadores",
-    "data": "2026-12-12",
-    "fonte": "Investidor10",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adnBHT0VVXzhYamEwV1A3T3JmMVdlSXZhU3NQWkJ0d2lJS2JPbi0taHZ4U0gzRXhCLUoySU9oQmlJbG1NSmU4aWRaa3RHSkdaR3c?oc=5",
-    "tipo": "Outro assunto"
-   },
-   {
-    "id": "N2",
-    "texto": "Porto (PSSA3) aprova pagamento de R$ 339,9 mi em JCP; veja como receber",
-    "data": "2026-12-11",
-    "fonte": "Investidor10",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOamFwcENNZFh2OXZFUU1PazFTZzlYdjhueVVuM0pYTXhrQVE1YnpmWkhPTzBrRjBwODAtQ3JZQ1NQaTk3Nm01Qmd0d25wUkVoaVRKYkd4bWthRzBLVGJEVlFGS0lTVU9ialNmdVR2Zm5rR2xfTjhUaVo0QWZ1WmZ3a2pPZDhwSXNJNTY0WnNfZVpRNkpMakRKamtacjBNQVZrTFZkcU5fVmZ4bFFEWW95WDlick9UYjjSAbcBQVVfeXFMTmphcHBDTWRYdjl2RVFNT2sxU2c5WHY4bnlVbjNKWE14a0FRNWJ6ZlpIT08wa0YwcDgwLUNyWUNTUGk5NzZtNUJndHducFJFaGlUSmJHeG1rYUcwS1RiRFZRRktJU1VPYmpTZnVUdmZua0dsX044VGlaNEFmdVpmd2tqT2Q4cElzSTU2NFpzX2VaUTZKTGpESmprWnIwTUFWa0xWZHFOX1ZmeGxRRFlveVg5YnJPVGI4?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N3",
-    "texto": "Porto Seguro anuncia pagamento de JCP de quase R$ 340 milhões aos acionistas",
-    "data": "2026-12-11",
-    "fonte": "Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYU9XZk1mcjVOd25lQS1hUGRGVTRWY0lJYTNreFUzSlZCTThzRVh0M3BGY3Y2SVlLQzBRMWVYWi1tdGJGelM0QmNfQUVIR1ktelpieGZ0TG10NWFWb3c5RHBRTWNnODRIV1BsLTFHUnlzWWJZYTZadU9majQ4WU9yZWRTdkJ5aVJEQWZ4TXNXdDJ4bGF1a0JHV281dDBicXB3NjNhYW56ZGNMUmVGRXJJa2tTR3J3NFZLYkVDTDBRLXBpQk9kYVNqUUVMVjN1T3NPUDBWbGhOTDVBZw?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N4",
-    "texto": "Porto Seguro aprova novo JCP de R$ 339,946 milhões",
-    "data": "2026-12-11",
-    "fonte": "ativovirtual.com.br",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOG1Hc2tfNWl4bXFrd1NlZTEwUmVMaUhCbk5LdXNpdTZtTE9LQ1ZBcVZ5N2ktemtyQU1rTFA2NldoVzRNSWg3OURqbWg1Tjh2a1Z2Ml9iY0JrTllka1k3dmREV0J2UnE3Y29kenFqNXdtYWI1c1lTZnBoU2VfWmx5N2ZqRmJUQVlOUEVMQl9iZlJwMnRUckZxc0kxLW8?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N5",
-    "texto": "Porto (PSSA3) pagará R$ 339,9 milhões em JCP; veja quem tem direito",
-    "data": "2026-12-11",
-    "fonte": "Money Times",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnhxdkFBa3UzaUVrVUVWTDJ5SU9KYXVRUWRNOV9NYVc2M3dOcGtUNHdiRENfQkVIVWJaSm03UFB2MTBwdlBIcmRZMV9XVmk1RDJqLWRtNHFXVmk4SDN5RXhFTDdxcEs4R2lqSVVseDlUZzVTcGNDZGtWZXdOZzJHODlEcmhaclh0b244Z0JDNVVyV2wtQ1BDbw?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Porto Seguro (PSSA3) aprova JCP de R$ 0,5308 por ação; data com em 16/12",
-    "data": "2026-12-11",
-    "fonte": "Visno Invest",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ2pwLTU3NXlGYXJrMHlnUDUtZHVHUjZZQVYzcktPYWFmRF9tRzJsSVp4TmdRYS1lQzdMa3lJb3FJNmtBOUxWSnYxZEhQblY4ejFtRmEwUl9CSktNU01kdlFnQlBqOF9JS0dFWndNZnhsYVV1T0haMS1PcFpBVG94c0J3NHZ1bTl5eDFTYmFvdDBXTV9pU2Z4OElnRU5GSGUwWUdBYnNVbmI?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Porto Seguro aprova JCP de R$339,95 mi relativos ao 4º tri",
-    "data": "2026-12-11",
-    "fonte": "TradingView",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QT0xjM2hYRW40YS1qYkIzdzk5Q1VYRGpaUG1nc21uMTVaSlJhb05jTVd6MVR4N3NfaHBQblhvcEcxbEhmeUwta19za0dZR3BlM3NaUFlvYzY5Q0JHeWJPbHMtdnhIMlFrdC1LcmhHaU92SnRuNXhJ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Parceria entre Porto Serviço e Housi leva serviços a 800 mil moradores",
-    "data": "2026-12-11",
-    "fonte": "CQCS",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjZjZGhjTmdFUzVCcHZDbVJtakZjbzdpbnFFRFRQaDRjaEU0Z1BrdkxIRGFoSGZBalgzMnBST1VLXzZvTkI4OFBVWmhsYnl4RVZ5T3E0T0pBaXNDdVEwdllCY0pNbDlZZDJlOFBGVlVTeDZBSHN1Z21NWGU3eTBMNlF0U0JBX0laaDZBZGo0Y2Z0cmhJclhCcWR4VjE0Vk0y?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   }
-  ],
-  "anomes": 202606
- },
- "C0083539": {
-  "resumo": "O Banco Afinz chama a atenção do mercado por apresentar índice de capitalização abaixo do exigido pelos reguladores e inadimplência muito acima da média. Além disso, a instituição enfrenta rentabilidade negativa expressiva e baixos níveis de liquidez imediata.",
-  "pontos": [
-   {
-    "texto": "O Índice de Basileia está em 8,7%, valor inferior ao mínimo exigido de 10,5%, enquanto o patrimônio líquido equivale a apenas 3,0% do ativo.",
+    "texto": "A instituição apresentou forte expansão anual, com aumento de 69,7% na carteira de crédito e de 66,7% na captação.",
     "evidencias": [
      "F1",
      "F7",
@@ -749,143 +525,28 @@
     ]
    },
    {
-    "texto": "A carteira apresenta inadimplência expressiva de 37,7%, equivalente a 11,6 vezes a mediana dos pares, contribuindo para um prejuízo com ROE de -58,2%.",
+    "texto": "A inadimplência acima de 15 dias alcançou 20,2% da carteira, patamar equivalente a 8,2 vezes a mediana do grupo de pares.",
     "evidencias": [
-     "F2",
      "F3",
-     "F13",
-     "F14"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata é de apenas 1,2% da captação, e quase a totalidade dos recursos (99,2%) vem de CDBs a um custo de 16,4% ao ano.",
-    "evidencias": [
-     "F4",
-     "F5",
-     "F6",
-     "F11",
-     "F12"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Enquanto notícias indicam um esforço geral dos bancos para renegociar dívidas no fim de ano usando tecnologia, a inadimplência do banco permanece em patamar crítico de 37,7%, refletindo prejuízos acentuados no balanço.",
-    "evidencias": [
-     "N1",
-     "F2",
-     "F3",
-     "F13",
-     "F14"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Medidas para elevação do Índice de Basileia ao limite exigido",
-   "Evolução da inadimplência e efetividade na recuperação de crédito",
-   "Comportamento da liquidez imediata e custo das captações em CDB"
-  ],
-  "metodo": "ia",
-  "chave": "62d8e46c0102",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Basileia de 8,7%, abaixo do mínimo de 10,5%"
-   },
-   {
-    "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -58,2%)"
-   },
-   {
-    "id": "F3",
-    "texto": "Inadimplência de 37,7% da carteira, 11,6x a mediana dos pares"
-   },
-   {
-    "id": "F4",
-    "texto": "Custo de captação de 16,4% ao ano, 1,3x a mediana dos pares"
-   },
-   {
-    "id": "F5",
-    "texto": "Liquidez imediata de 1,2% da captação, bem abaixo dos pares"
-   },
-   {
-    "id": "F6",
-    "texto": "99,2% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F7",
-    "texto": "Patrimônio líquido de apenas 3,0% do ativo"
-   },
-   {
-    "id": "F8",
-    "texto": "Índice de Basileia: 8,7% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Crescimento da captação em 12 meses: 26,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 12,0% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Custo de captação em 12 meses: 16,4% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "Liquidez imediata sobre a captação: 1,2% (balanço de jun/2026)"
-   },
-   {
-    "id": "F13",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 37,7% (balanço de jun/2026)"
-   },
-   {
-    "id": "F14",
-    "texto": "ROE em 12 meses: -58,2% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Chega o 13º e os bancos usam IA para negociar suas dívidas",
-    "data": "2026-11-18",
-    "fonte": "bra1.com.br",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaE1ldmFCWXRJRjJOdzlGSFFXdjhWckRZRzBXRk1jZzk1OUd4MjdjVXZWR2dERFE2WDJnZ3JhMkxGWEZrcC05TGxUS215RlZKQUFYNnp4M3F6XzFPSmtkNl9oaHc1ZDJ2S2FtcWdaaXdzb3FQT21hdXYxdkUyWkdLZjlYcjJnNlB3ZmtQaVdEZzRidUs1alZGZlJpREluZmM?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   }
-  ],
-  "anomes": 202606
- },
- "C0084820": {
-  "resumo": "O Mercado Pago chama a atenção devido ao crescimento acelerado da carteira de crédito e das captações, em paralelo a uma inadimplência de 17,6%, bem superior à média do mercado. Além disso, a instituição opera com reduzida liquidez imediata e uma proporção relevante do ativo alocada fora de instrumentos tradicionais. O índice de patrimônio líquido sobre o ativo permanece relativamente baixo, exigindo atenção quanto à capacidade de absorção de perdas.",
-  "pontos": [
-   {
-    "texto": "A carteira de crédito expandiu 89,4% em 12 meses, enquanto a captação cresceu 65,4%, movimento acompanhado por uma taxa de inadimplência de 17,6%, correspondente a 7,9 vezes a mediana observada nos pares.",
-    "evidencias": [
-     "F1",
-     "F3",
-     "F7",
-     "F8",
      "F11"
     ]
    },
    {
-    "texto": "A liquidez imediata representa apenas 1,1% sobre o total de captação, e o patrimônio líquido responde por 5,6% do ativo total, indicando margens operacionais mais justas para absorver choques.",
+    "texto": "A liquidez imediata sobre a captação encontra-se em 0,6%, enquanto o patrimônio líquido representa 5,5% do ativo total.",
     "evidencias": [
      "F4",
      "F10"
     ]
    },
    {
-    "texto": "Cerca de 68,2% do total do ativo encontra-se classificado fora de caixas, títulos, crédito e cartão, tendo essa parcela avançado 17,3 pontos percentuais em 12 meses.",
+    "texto": "Uma fatia de 68,9% do ativo está classificada fora de caixa, títulos, crédito e cartão, tendo avançado 8,3 p.p. em 12 meses.",
     "evidencias": [
      "F2",
      "F5"
     ]
    },
    {
-    "texto": "O Índice de Basileia situa-se em 13,8% com ROE de 8,4% e custo de captação de 12,4% no balanço de jun/2026.",
+    "texto": "O índice de Basileia foi reportado em 14,1%, com custo de captação em 12,2% e retorno sobre o patrimônio (ROE) de 10,6%.",
     "evidencias": [
      "F6",
      "F9",
@@ -895,69 +556,70 @@
   ],
   "contradicoes": [
    {
-    "texto": "As notícias recentes sobre a entidade limitam-se a demandas pontuais de atendimento e litígios cíveis de pequena monta, sem refletir a dimensão dos riscos prudenciais associados ao rápido crescimento do crédito e à elevada inadimplência apontados pelos dados regulatórios.",
+    "texto": "Enquanto os dados contábeis apontam sinais expressivos de risco de crédito (inadimplência de 20,2%) e aperto de liquidez imediata (0,6%), o noticiário recente sobre a instituição não aborda sua dinâmica financeira, restringindo-se a uma condenação judicial pontual de R$ 15 mil.",
     "evidencias": [
      "F3",
-     "F8",
+     "F10",
+     "F11",
      "N6"
     ]
    }
   ],
   "acompanhar": [
-   "Comportamento da inadimplência de curto e longo prazo após a forte expansão da carteira de crédito.",
-   "Evolução da métrica de liquidez imediata em relação ao volume de depósitos e captações.",
-   "Detalhamento e recuperação dos ativos que estão fora das categorias convencionais de crédito, títulos e caixa."
+   "Comportamento da inadimplência da carteira de crédito e provisões necessárias nos próximos trimestres",
+   "Evolução dos indicadores de liquidez imediata frente ao ritmo de crescimento das captações",
+   "Detalhamento e desempenho dos ativos alocados fora das classes convencionais (caixa, títulos, crédito e cartão)"
   ],
   "metodo": "ia",
-  "chave": "5f17a27e9cd6",
+  "chave": "882b6819f976",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Captação cresceu 65,4% em 12 meses"
+    "texto": "Captação cresceu 66,7% em 12 meses"
    },
    {
     "id": "F2",
-    "texto": "68,2% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
+    "texto": "68,9% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
    },
    {
     "id": "F3",
-    "texto": "Inadimplência de 17,6% da carteira, 7,9x a mediana dos pares"
+    "texto": "Inadimplência de 20,2% da carteira, 8,2x a mediana dos pares"
    },
    {
     "id": "F4",
-    "texto": "Patrimônio líquido de apenas 5,6% do ativo"
+    "texto": "Patrimônio líquido de apenas 5,5% do ativo"
    },
    {
     "id": "F5",
-    "texto": "Essa fatia subiu 17,3 p.p. em 12 meses"
+    "texto": "Essa fatia subiu 8,3 p.p. em 12 meses"
    },
    {
     "id": "F6",
-    "texto": "Índice de Basileia: 13,8% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 14,1% (balanço de set/2026)"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 65,4% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 66,7% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 89,4% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 69,7% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Custo de captação em 12 meses: 12,4% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 12,2% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 1,1% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 0,6% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 17,6% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 20,2% (balanço de set/2026)"
    },
    {
     "id": "F12",
-    "texto": "ROE em 12 meses: 8,4% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: 10,6% (balanço de set/2026)"
    }
   ],
   "noticias": [
@@ -1026,304 +688,134 @@
     "tipo": "Outro assunto"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
- "C0084693": {
-  "resumo": "O Nubank entrou no radar devido a métricas de risco de crédito e liquidez que operam em patamares sensíveis, com inadimplência em 9,5% e liquidez imediata de apenas 1,1% da captação. Ao mesmo tempo, a instituição apresenta forte rentabilidade, com ROE de 51,3% e índice de Basileia em 15,5%. O contraste entre a narrativa pública de expansão lucrativa e esses indicadores prudenciais requer atenção estatística.",
+ "71297899": {
+  "resumo": "O Sicoob Credicopa entrou no radar em razão de um prejuízo expressivo nos últimos 12 meses, com ROE de -41,9%, e uma taxa de inadimplência de 13,0%, bem acima da mediana do setor. Esse cenário é agravado pela perda de 8,5 pontos percentuais no Índice de Basileia, que se aproximou do limite prudencial regulatório, contrastando com a rápida expansão de sua captação de recursos.",
   "pontos": [
    {
-    "texto": "A inadimplência de 9,5% da carteira de crédito está 3,5 vezes acima da mediana do setor, enquanto o crédito continua crescendo em ritmo acelerado de 27,3% em 12 meses.",
-    "evidencias": [
-     "F4",
-     "F8",
-     "F11"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata é de apenas 1,1% sobre o total captado, em um cenário em que 81,5% dos recursos vêm de depósitos a prazo (CDB) e o custo de captação alcança 11,8% ao ano (1,3x a mediana dos pares).",
+    "texto": "A instituição apresentou resultado negativo relevante, acumulando um ROE de -41,9% no período de 12 meses.",
     "evidencias": [
      "F2",
+     "F14"
+    ]
+   },
+   {
+    "texto": "A carteira de crédito mostra deterioração, com inadimplência acima de 15 dias em 13,0%, nível 4,0 vezes maior que a mediana dos pares.",
+    "evidencias": [
      "F3",
-     "F5",
-     "F9",
-     "F10"
+     "F13"
     ]
    },
    {
-    "texto": "Cerca de 32,9% do ativo total está alocado fora de caixa, títulos públicos/privados, crédito e cartão, enquadrando-se em categorias de mais difícil avaliação.",
+    "texto": "A solvência foi pressionada, com queda de 8,5 p.p. no Índice de Basileia em 12 meses, recuando para 12,6% e se aproximando da exigência regulatória mínima de 10,5%.",
     "evidencias": [
-     "F1"
-    ]
-   },
-   {
-    "texto": "O banco mantém suporte patrimonial robusto, com índice de Basileia de 15,5% e ROE expressivo de 51,3% em 12 meses.",
-    "evidencias": [
+     "F4",
      "F6",
+     "F8"
+    ]
+   },
+   {
+    "texto": "A captação cresceu 58,2%, superando a expansão do crédito em 31,5 p.p., sendo 71,3% via depósitos a prazo e com custo médio de captação de 15,0%, enquanto a liquidez imediata ficou em 6,4%.",
+    "evidencias": [
+     "F1",
+     "F5",
+     "F7",
+     "F9",
+     "F10",
+     "F11",
      "F12"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Enquanto o noticiário enfatiza lucros recordes de mais de US$ 1 bilhão e um programa volumoso de recompra de ações de US$ 2 bilhões, os balanços registram inadimplência elevada de 9,5% e uma folga de liquidez imediata bastante estreita de 1,1%.",
-    "evidencias": [
-     "F3",
-     "F4",
-     "N3",
-     "N6"
-    ]
-   },
-   {
-    "texto": "Planos agressivos de expansão global para mais de 100 países e foco em novos mercados contrastam com o custo de captação do banco situando-se 1,3 vezes acima dos pares concorrentes.",
+    "texto": "As notícias destacam premiações de melhor empresa para trabalhar, fortalecimento regional e ações promocionais de cotas de capital, sem mencionar o prejuízo financeiro e a inadimplência quatro vezes superior à dos concorrentes.",
     "evidencias": [
      "F2",
+     "F3",
+     "N1",
+     "N2",
      "N7"
     ]
    }
   ],
   "acompanhar": [
-   "Comportamento da inadimplência e das provisões frente ao crescimento da carteira de crédito",
-   "Evolução dos níveis de liquidez imediata em relação às obrigações de captação",
-   "Impacto do custo de captação elevado na manutenção do retorno sobre o patrimônio (ROE)"
+   "Evolução do Índice de Basileia para verificar se haverá estabilização ou aproximação adicional do piso de 10,5%.",
+   "Comportamento da inadimplência e o impacto das perdas de crédito nos resultados operacionais.",
+   "Sustentabilidade da margem financeira diante de um custo de captação de 15,0% ao ano associado a depósitos a prazo."
   ],
   "metodo": "ia",
-  "chave": "4f389933078d",
+  "chave": "7e4d5c1019fc",
   "fatos": [
    {
     "id": "F1",
-    "texto": "32,9% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
+    "texto": "Captação cresceu 58,2% em 12 meses"
    },
    {
     "id": "F2",
-    "texto": "Custo de captação de 11,8% ao ano, 1,3x a mediana dos pares"
+    "texto": "Prejuízo em 12 meses (ROE de -41,9%)"
    },
    {
     "id": "F3",
-    "texto": "Liquidez imediata de 1,1% da captação, bem abaixo dos pares"
+    "texto": "Inadimplência de 13,0% da carteira, 4,0x a mediana dos pares"
    },
    {
     "id": "F4",
-    "texto": "Inadimplência de 9,5% da carteira, 3,5x a mediana dos pares"
+    "texto": "Basileia de 12,6%, perto do mínimo de 10,5%"
    },
    {
     "id": "F5",
-    "texto": "81,5% da captação vem de depósitos a prazo (CDB)"
+    "texto": "Captação cresceu 31,5 p.p. a mais que a carteira de crédito em 12 meses"
    },
    {
     "id": "F6",
-    "texto": "Índice de Basileia: 15,5% (balanço de jun/2026)"
+    "texto": "Basileia caiu 8,5 p.p. em 12 meses"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 30,1% (balanço de jun/2026)"
+    "texto": "71,3% da captação vem de depósitos a prazo (CDB)"
    },
    {
     "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 27,3% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 12,6% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Custo de captação em 12 meses: 11,8% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 58,2% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 1,1% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 26,7% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 9,5% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 15,0% (balanço de set/2026)"
    },
    {
     "id": "F12",
-    "texto": "ROE em 12 meses: 51,3% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "David Vélez, do Nubank, Diz Que IA Vai Ameaçar Grandes Bancos dos EUA",
-    "data": "2026-12-12",
-    "fonte": "Forbes Brasil",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXpyR1lYX1dCQkR0My1mcHJ3UTQxaHVGUnk5THlPV1pHVE9SZXZmcG5wZlBfaTJuOG9faWY5RXMxZWplUmhueGZIX09OSEQ0bkJ1d2hGdjBoMEZJbkN2VnI0UEJkazNLWEJBOHVQYUJpUXF1MDI4d1p6Y1dVajBBbGI5NGxBQUthQTFjZ2JGLVRCRlZwM2g5TzNLMVlhRkw2X1FKY0hGaWJkQ255RTBxbQ?oc=5",
-    "tipo": "Outro assunto"
-   },
-   {
-    "id": "N2",
-    "texto": "De futebol a tênis: Nubank Parque amplia negócios e recebe Carlos Alcaraz em evento inédito",
-    "data": "2026-12-11",
-    "fonte": "Exame",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMUdwMDZxM3NaMF9KYTBFN3dpTWh6SGNoQnpKYTh6WHYxUE9zX3VmZzUzcEJLQ0Vua2RnNXBOaDEweG9RaWR1bDRpSmdPQlhsQTBmODFCSnY5dkNpVHNkWEFEZU56VjNtRVJoVVZVX0xwX05JR3NndlhsZDdCSXVmY0IzdWg5ckc5T05rY0wxdlBMVTdrcFRyaVVhMEhIQ2pjcnYyaVZFY0x2cjVReXUyQ1JFUWFsUFJL?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N3",
-    "texto": "Nubank registra lucro de US$ 1,09 bilhão no 3° tri, avanço de 31%",
-    "data": "2026-12-11",
-    "fonte": "CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXZwN3VTS2tMeHdkdnB1Qk1HRmNxakZVN1FLTXhHdW8tTjZ6UC1mdTIzdURTYjRhd0tsQmNGVW1Qd2E1WnAyY0RqU1Utb1NoaFdNalJKa0JxWXA2cURrZ0U4dW9RQzBMVE1jR2IwcUdCYVlaUkk0LWx0Y1l2N2tndzhsTTAzRHUxRkUwMFp4V0l2ZDRoNGd1MDBVMndDRnNmQzRRRGx1QkRLdUxSQURqZC1SM24?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N4",
-    "texto": "Nubank e Itaú lideram preferência na troca de cartão, aponta pesquisa",
-    "data": "2026-12-11",
-    "fonte": "Propmark",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlhyUkhZUmI2NUNzQTVxMGlwX2JSQ1g5ampEN1AtTHo1cGZtaGducXZhOU1mYU8xb1FBb0h1N1Z0SEFxU0FZRUZVSHBNaXMzU2VsZ2FSdWZhSjhIaHRLWXhvNUNKQUdCcl9BelJfMXBYVExlV1dROEU4X0R2blhMVGxSUkpuaUpwYm4zMWFLRHNibjNQYlU1VjBpUTl2WGFpa19NZy1ZMjI?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N5",
-    "texto": "Nubank deve liberar ChatGPT e outras IAs nas contas em 2027",
-    "data": "2026-12-11",
-    "fonte": "TudoCelular.com",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnU5X2hrQjVlazNjakRsTjk2OGZ1dTc1Vkp1endPOVA5UUpVQmE4NG0xYTRuVmdnUnZyQkotem5JMm52MjVQVmdDSmttZ0ZseHVQdU9tbVBHUFVpcGZ6em5SSVItRWFpajlRZzYwZU5CLVFUMmJuVmRlVUN6N2RuellSWmxUNHh2U3NUVmFFclVQcThieVR3UQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Nubank anuncia recompra de ações de US$ 2 bi e mira lucro maior",
-    "data": "2026-12-10",
-    "fonte": "TV Sim Brasil",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPekZvM2djMlRmYmlLVTBDZ1JNbzN0ZDJ6WW8tdk5aUUt6eHpSYlRxcjRQZjVnQThXeEhTb2dhYTNxMl9PMl95Z3RESjZ5NTFLMVdSamlXOVZFQm9lM1ZmMG15NktNV3Bpb1hPVFBtRW5CYlpYanlBQnBtWkNQMGlxQVZwc2RKQXBUaGhJLUJQSUZ1bDNXMmw5S0k0TFNkS3d5Vm11amg2SkkxN2c3?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Nubank mira mais de 100 países com aposta em moedas digitais - Portal IN",
-    "data": "2026-12-10",
-    "fonte": "Portal IN - Pompeu Vasconcelos",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeldHTzlMekljSk1vVzNpZnBHTl93MVh0OXpuLVg3cmRBR29EcllqZkdySFVMcllJNERSY1ZFN0lhMzA5ZXFWNHBWTlVSdUhuSWh6YVBPNVlWSzNkTDFtN0FRbHhjZXNfY1p2dDQtUnpHR01QajY5OHkwRGNTUWZCc3lfMC0xSTc5SFZTTHJscXROdDA5Mzh4ajJBUFJNOUU?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Área técnica do Cade pede punição de quatro bancos após denúncia do Nubank",
-    "data": "2026-12-09",
-    "fonte": "Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONzJaQTRTTFZsZEZuUVNMMEpXUnVIWGNvclFEZE5Ma3hHV2lSMDdwdXg5S08xVmFIMVU1V2JEN1pxaXp4NjR4QW9JZm45MVhWSk1CN0M2RE1vWFJvVUEtZVVvcHBVSDdPdFhKaHhic2ljZk9hQUU4T09VSzdwVGRmX0JNMUZrUkx0NE5LaTR5WmozQWVGUG5ZejFHUlkzd1RPLTQ4V2JCQWE3UExVTEIzOG9jVkFTNHJROTNhd0FtOXpPZzRBSVFWVg?oc=5",
-    "tipo": "Multa, processo ou sanção de regulador"
-   }
-  ],
-  "anomes": 202606
- },
- "71297899": {
-  "resumo": "O Sicoob Credicopa entrou no radar devido a um prejuízo expressivo nos últimos 12 meses, acompanhado por um aumento expressivo da inadimplência e queda no Índice de Basileia. Ao mesmo tempo, a captação de recursos avançou em ritmo muito superior ao da carteira de crédito, elevando despesas financeiras. Em contrapartida, as notícias públicas destacam premiações de ambiente de trabalho e ações promocionais com cooperados.",
-  "pontos": [
-   {
-    "texto": "A cooperativa registrou resultado negativo relevante, com ROE de -48,1% no período de 12 meses.",
-    "evidencias": [
-     "F2",
-     "F13"
-    ]
-   },
-   {
-    "texto": "A inadimplência atingiu 12,6% da carteira de crédito, nível 3,9 vezes superior à mediana observada entre seus pares.",
-    "evidencias": [
-     "F5",
-     "F12"
-    ]
-   },
-   {
-    "texto": "O Índice de Basileia recuou 9,1 pontos percentuais em 12 meses, situando-se em 13,0%.",
-    "evidencias": [
-     "F4",
-     "F7"
-    ]
-   },
-   {
-    "texto": "Houve um descompasso no balanço, com a captação crescendo 58,3% (32,3 pontos percentuais acima da carteira de crédito, que subiu 26,0%), concentrada em depósitos a prazo a um custo de 14,3% e liquidez imediata de 5,9%.",
-    "evidencias": [
-     "F1",
-     "F3",
-     "F6",
-     "F8",
-     "F9",
-     "F10",
-     "F11"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Enquanto a cobertura de imprensa foca exclusivamente em premiações de recursos humanos (GPTW) e promoções para estimular o capital dos cooperados, os dados contábeis mostram um quadro de prejuízo acentuado e forte pressão na inadimplência.",
-    "evidencias": [
-     "F2",
-     "F5",
-     "N1",
-     "N2",
-     "N3",
-     "N4",
-     "N5",
-     "N6",
-     "N7",
-     "N8"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "A evolução do Índice de Basileia e eventual necessidade de recomposição de capital.",
-   "O comportamento da inadimplência da carteira de crédito e as despesas com provisões.",
-   "A gestão da liquidez imediata frente ao custo elevado e crescimento dos depósitos a prazo."
-  ],
-  "metodo": "ia",
-  "chave": "608e02326601",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Captação cresceu 58,3% em 12 meses"
-   },
-   {
-    "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -48,1%)"
-   },
-   {
-    "id": "F3",
-    "texto": "Captação cresceu 32,3 p.p. a mais que a carteira de crédito em 12 meses"
-   },
-   {
-    "id": "F4",
-    "texto": "Basileia caiu 9,1 p.p. em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "Inadimplência de 12,6% da carteira, 3,9x a mediana dos pares"
-   },
-   {
-    "id": "F6",
-    "texto": "71,9% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F7",
-    "texto": "Índice de Basileia: 13,0% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da captação em 12 meses: 58,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 26,0% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Custo de captação em 12 meses: 14,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Liquidez imediata sobre a captação: 5,9% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 12,6% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 6,4% (balanço de set/2026)"
    },
    {
     "id": "F13",
-    "texto": "ROE em 12 meses: -48,1% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 13,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F14",
+    "texto": "ROE em 12 meses: -41,9% (balanço de set/2026)"
    }
   ],
   "noticias": [
    {
     "id": "N1",
+    "texto": "Mais de 30 anos de história: Sicoob Credicopa fortalece regiões inteiras",
+    "data": "2026-12-12",
+    "fonte": "Globo",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcUVyWmF6UnoxcGZIcU1SMTBtNDNrWlRfOUZ4RTE1eUFJdXo3cXpZajlacTdFdUpZMGhfUGk2WkZ2amFkbVhEM0ZwTGJBRmc2NDYwSmJDdVZFRUZyeFdhbUdlbTlRWjRuNUEyZXpmZkRKeFJub1Y5M1JnTjlZUUxNbmpPblhNMFlOQTBVd1QzdGM5TmxQY2ZCTlZkQTFlT2dQQXZkS2taa3ZnYlZRT3lVSFI4MkpWeGdCcVdteHFQQklELWc4d0pXN1RESEpyTXh1VTN2d3NoZEotT3RxdTYwTHp1Tl96S2VSYXRmSHdqWEl1TVJ4RG1uVnVXODJPMlgzTjFTUjRyONIBlgJBVV95cUxNeTVqZF9CcWNDZmozVVRWb1RTYTJGMlljVVlrblpxU1pjUzBRN3g1QjIteHpYRlB0NEpndlNJUVpNSWZ3Rzdodkhtb0JyaVFxbmZZTVNWVWtkWGZtcWhWZU5LdU9jLVBTbXo3RkhQZ3FRS2t3TF84ZEZBakFpOVMzeEtUTDVvYWREeHBtdWU1Z213T3FQRHd1dEl5TGVmRGgyVGpLSUlCSEFxTXhNdGsxM2d3RHhFdDNsRkttcEd5OE5GQ1hHdFpFQmF2UklEY2tXblU4S09nTkwwVldwZjNDdkU2Y2k4ZDZSVHBmOEhYa3lveGJNMm5Jb0hTYlRMd2pnLWhSTUJyUzJHdGdPdUg4Y25TbnNIdw?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional no prêmio Melhores Empresas para Trabalhar do GPTW",
     "data": "2026-12-08",
     "fonte": "Sou Patos",
@@ -1331,7 +823,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Great Place To Work – Sicoob Credicopa conquista 4º lugar em ranking nacional",
     "data": "2026-12-08",
     "fonte": "Patos Notícias",
@@ -1339,7 +831,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Sicoob Credicopa conquista 4º lugar nacional entre as melhores empresas para trabalhar",
     "data": "2026-12-08",
     "fonte": "Patos Hoje",
@@ -1347,7 +839,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Sicoob Credicopa é eleito uma das melhores empresas para trabalhar do Brasil e fica em 4º lugar em sua categoria",
     "data": "2026-12-08",
     "fonte": "JP Agora",
@@ -1355,7 +847,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional entre as melhores empresas para trabalhar, na categoria Cooperativas de Crédito de Médio e Grande Porte",
     "data": "2026-12-08",
     "fonte": "Patrocínio Online",
@@ -1363,7 +855,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Associados do Sicoob Credicopa faturam 1 milhão de pontos Coopera na promoção “Meu Capital Rende Prêmios”",
     "data": "2026-12-08",
     "fonte": "Patos 1",
@@ -1371,217 +863,821 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Associados Credicopa faturam 1 milhão de pontos Coopera na promoção “Meu Capital Rende Prêmios”",
     "data": "2026-12-04",
     "fonte": "Patos Hoje",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUGxJS0U0Rm9RYXFGSEdoNFdmX1h0S2swRVpVMEZ1LXRrUXI0SWtfX0xZQU5zYmg4S1l6Q25CQURvX3F1NEdYRTRiYmt5MVoxU2VOYWhETzZuaG1XTVpvc3VlcUZlT2hneHNzM2NZdXVrbWU2RjJoT1FpdGtQNHB2a3ZwaW5HRWhVN2x4R2dLaFVoU3JVV2xTY0swRzF4X3lYamdGVGx4elY2bkZRT0NhX3hhMUh3Zk05UjRqQlF1MmRlUWFkTEZwa2pHTkhubk1McGxpTA?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Associados do Sicoob Credicopa ganham 1 milhão de pontos em promoção",
-    "data": "2026-12-04",
-    "fonte": "P.O Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sN01CQ3BLNF9GenhKdFVGVjdFS29pWmowUXhRamVta3c5ZzJqa1NqYXpCbHJuS0lTamlpWFYxVThKWHZERU1vSm9uS2p6QVE?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
- "C0084686": {
-  "resumo": "A Stone está no radar do mercado devido ao elevado custo de captação e à queda recente no índice de Basileia, somados à rápida expansão do crédito. Embora os balanços mostrem um retorno sobre o patrimônio (ROE) expressivo, notícias indicam incerteza quanto ao futuro da empresa. Além disso, há divergências claras entre os dados oficiais de inadimplência e os relatos da mídia.",
+ "C0080381": {
+  "resumo": "O Banco Paulista aparece no radar devido ao resultado operacional pressionado, com prejuízo expressivo e retorno sobre o patrimônio de -47,1%. A instituição opera com capitalização próxima ao limite mínimo prudencial e apresenta inadimplência muito acima da média dos pares. Além disso, a estrutura de captação é concentrada em depósitos a prazo com custo elevado.",
   "pontos": [
    {
-    "texto": "O custo de captação atingiu 18,7% ao ano (1,8x a mediana dos pares) e o índice de Basileia caiu 5,3 p.p. para 12,7%, ficando mais próximo do limite mínimo de 10,5%.",
+    "texto": "O Índice de Basileia está em 11,2%, situando-se a menos de 1 ponto percentual do limite mínimo regulatório de 10,5%, em um contexto em que o patrimônio líquido equivale a apenas 5,0% do ativo total.",
     "evidencias": [
      "F1",
-     "F3",
-     "F4",
-     "F8"
-    ]
-   },
-   {
-    "texto": "Houve uma forte expansão de 108,1% na carteira de crédito em 12 meses, ao mesmo tempo em que 86,5% dos ativos estão fora de caixa, títulos, crédito e cartão, sendo de difícil avaliação.",
-    "evidencias": [
-     "F2",
-     "F7"
-    ]
-   },
-   {
-    "texto": "Reportagens apontam que a instituição revê suas projeções e assume um tom de cautela quanto aos seus resultados futuros.",
-    "evidencias": [
-     "N6",
-     "N7"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Notícias relatam avanço dos calotes e aumento da inadimplência na Stone, mas os números oficiais mostram inadimplência acima de 15 dias em apenas 0,2%.",
-    "evidencias": [
-     "F10",
-     "N4",
-     "N6"
-    ]
-   },
-   {
-    "texto": "Veículos de imprensa citam queda de receita e dificuldades operacionais, contrariando o indicador financeiro de ROE de 40,0% e o crescimento da carteira de crédito.",
-    "evidencias": [
-     "F7",
-     "F11",
-     "N6"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Comportamento do índice de Basileia e do custo de captação no próximo trimestre.",
-   "Evolução da taxa de inadimplência oficial em relação às projeções de mercado."
-  ],
-  "metodo": "ia",
-  "chave": "1b4e7e5d9cfb",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Custo de captação de 18,7% ao ano, 1,8x a mediana dos pares"
-   },
-   {
-    "id": "F2",
-    "texto": "86,5% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
-   },
-   {
-    "id": "F3",
-    "texto": "Basileia de 12,7%, perto do mínimo de 10,5%"
-   },
-   {
-    "id": "F4",
-    "texto": "Basileia caiu 5,3 p.p. em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "Índice de Basileia: 12,7% (balanço de jun/2026)"
-   },
-   {
-    "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: 23,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 108,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Custo de captação em 12 meses: 18,7% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 10,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,2% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "ROE em 12 meses: 40,0% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Trabalhadores do grupo Stone aprovam ACT 2026/2027",
-    "data": "2026-12-09",
-    "fonte": "SINDPD",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNlEzV0JxMkE5MTVmSTNZOGk4VjlnWDluRWpuRFdrQVlBNS1OZ0R1MWUwQ1pFb09ZSnhJVS02dzBiQy1zOXZRM0xJX2RBcENSZU8tRThZblQ0aUxrQXNRc2lZTWhyeWp1MHJwVXlSeVVDUENZNDZiMjZDdE1rYVRMb0pB?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N2",
-    "texto": "Linvo, de Florianópolis, vence categoria Maior Crescimento Revelação no Stone Partner Program 2026",
-    "data": "2026-12-09",
-    "fonte": "Deolhonailha",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlV6aUdad2Jycy01c2Y3TnBjeGRidC1oUTcxTDd2VkQ3OGk5ZWpUSnN6WDRDa0NtTk12end5dzl0TEdRQnJIZ0NiTVhxbjJ5aFNmZk5IV3AxSDZUTE5XanRYVXFORFhlaENBY29ZN1E3U09ibnFmTDJTakFZNG9DaDNJdWtOc2tvcGQ0Sl9BR01zU1MyeGRwQ29Wcy1qVXZPRjFJT05pLWkydTVLc0FSUzQzQkRHV2UzTlhMY0I2MnBiQWJDVmQ4TGdR?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N3",
-    "texto": "Lucro das Fintechs e Bancos Digitais no 3T26 Atinge R$ 9,16 Bilhões, Mas Crescimento Enfrenta Desafios e Atrasos nos Pagamentos.",
-    "data": "2026-11-30",
-    "fonte": "Repórter Maceió",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMVd5b3ExNEFHbFBSaGRnNVZJTk1QOU53VW9hdHJLZjVESm0tOEE2UE5BRV9pdllnQV9HOEloM1F1U3VvbXBicDd1c1hHVG50b2o0QldZZElfaEtzWkotWHVBS3VFa2ZOTENQZ2VoSzVqQm9HellFUXlsaWM4X1FQRG1XR0tEZjc0RjJuMkk1QWo0Rm02allnX3pMZ0l2Si1vMk5sZ3EzbnNsM08wRHpOZG1LdFBwZWtUeWRaSXoybG1QTDFJZGpRdjJoVldwdVlxNHNuVlJaSlk4X3VIb1hjUFJYYW56UTVlemNZ?oc=5",
-    "tipo": "Atraso em pagamentos, resgates ou CDBs"
-   },
-   {
-    "id": "N4",
-    "texto": "Fintechs lucram R$ 9,16 bi no 3T26, mas calote avança nos balanços",
-    "data": "2026-11-30",
-    "fonte": "Finsiders Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmRLNF9kMDNvclNteklsUjRkdE03cS12WWNfVGpuS3RDSUNwZjVVQkdZWk5UX29ULXNlYXphd3dVMHNmcmF4Q2gtUG5xaEJNdUJSbkprQ1dCSFlmbFpYZjFqRlhIUVJxZ0FINXRwQm96QzhDc04tRVJFenlvYk15SXltZWt5ZV9jOC1IVnhpWlFNdDZObDdyVWJNektfcHN2VVRPTXQ3VHBMZk5taV83UU9XaDJES1BKRlhj?oc=5",
-    "tipo": "Atraso em pagamentos, resgates ou CDBs"
-   },
-   {
-    "id": "N5",
-    "texto": "Visa amplia testes de comércio agêntico com adquirentes e lojistas na América Latina - E-Commerce Brasil",
-    "data": "2026-11-20",
-    "fonte": "E-Commerce Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVkhSQmVjeW0yRkUwekVtbmxyZGdtZjN3ZDZqSWNKMEFaazVqZ1JFRjRSSzNBQTBsX3VyTXRiTFNFU196Xy1vZ2pFS2VGbFU2Zy1vNU9YNFpEOThhcUF2dHpHYlF1RGhpNE5zUTBlNjZIajliNjhEeWRHVXFzQ3Y5cGdiOVM4bEln?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Stone Revê Projeções e Admite Dificuldades em Meio a Aumento da Inadimplência e Queda de Receita; Mercado Fica Cauteloso com o Futuro da Empresa",
-    "data": "2026-11-19",
-    "fonte": "Repórter Maceió",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQY2FScndDUzAzaGRhRWVqMVhXQnAtOS1mYzFuTTJnZWNGMDdZMWZXSmlSWF9YckRPdU05czJ3ai10RldCWkhyVldWcUpQbnZ3Sk04aU9WUm5pUWc5czRDVkFjTlBhdmdwMHNqOHFmZGt3dE1KVEUzczktZ3Z1cUZHMUE0R0lYV3JCY2oxeEh1NnhqcUJySE1IdEp0WjdUZmhPR0JwTVk2UTNGNzFnaVpfTHNyZWlDcVlnY2VqdW9mMWhfdW55YWdpQ29MZnI0YnoxYng5QzBERnFIVEZoQ2wzejJNQnR2U04zM0VLdXRyREVUUDhWZVVuUklYbzdkdkxJMXByR1hXdkZDUQ?oc=5",
-    "tipo": "Prejuízo ou resultado ruim"
-   },
-   {
-    "id": "N7",
-    "texto": "Nem a Stone sabe o que esperar da Stone em 2027",
-    "data": "2026-11-19",
-    "fonte": "Finsiders Brasil",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGNsLW40V196SU1BUUlOTWp0UnEyRTVYOU9rWkxNMnk5eEROYVBBejZfZWhoWWUwZ1hrSnR2cURHSWYtVEpMQzZsOG9GMkJRQU9oZXdBSkIzWHRuSVBOYkNZRTFXMk12dmYtV2JUVmNELUlPQ1VTMFczX3NyZjBUSFZvSzFiZVNNMEpDMC1ya2FFZi1rdGxpVndrVmduQlMtdG1Qb2Z3?oc=5",
-    "tipo": "Outro assunto"
-   },
-   {
-    "id": "N8",
-    "texto": "Visa abre testes de compra por IA a Cielo, Stone e Rede",
-    "data": "2026-11-19",
-    "fonte": "Let's Money",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM3FER0JpLWZPR0RJU3hEYW1uVXJIa2s5ME56aC1tUVpzeTNRSV9PX0ZZUWhFdUZCNzZIWHpqdjFmVmJoa2k3TmNUOUZacXBvRUtId1ZxN1hhUXFjbzBsMjNWRVA2THNOX1Zvbnc4QzdQZXVJ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   }
-  ],
-  "anomes": 202606
- },
- "C0087298": {
-  "resumo": "O Banco Stellantis entrou no radar devido ao rápido crescimento de sua carteira de crédito e ativos, acompanhado por um custo de captação acima da média dos concorrentes e queda no índice de capitalização. Embora os indicadores de inadimplência permaneçam baixos e o retorno positivo, o ritmo forte de expansão consumiu capital regulatório. Ao mesmo tempo, notícias de mercado refletem um cenário desafiador para o grupo automotivo controlador.",
-  "pontos": [
-   {
-    "texto": "Houve forte expansão dos negócios em 12 meses, com avanço de 60,3% na carteira de crédito e 63,7% no ativo total.",
-    "evidencias": [
-     "F4",
-     "F7"
-    ]
-   },
-   {
-    "texto": "O ritmo acelerado foi financiado por uma captação que cresceu 67,7%, mas com custo elevado de 16,0% ao ano, correspondendo a 1,3x a mediana dos pares.",
-    "evidencias": [
-     "F1",
-     "F2",
      "F6",
      "F8"
     ]
    },
    {
-    "texto": "A capitalização foi impactada pela expansão, com recuo de 3,0 p.p. no Índice de Basileia em 12 meses, situando-se em 15,1%.",
+    "texto": "O banco registrou prejuízo relevante em 12 meses, com ROE negativo de -47,1%.",
+    "evidencias": [
+     "F2",
+     "F14"
+    ]
+   },
+   {
+    "texto": "A inadimplência da carteira atingiu 13,2%, nível 4,1 vezes superior à mediana dos pares, tendo subido 5,8 pontos percentuais em 12 meses.",
     "evidencias": [
      "F3",
+     "F7",
+     "F13"
+    ]
+   },
+   {
+    "texto": "A captação é altamente concentrada em depósitos a prazo (91,7% via CDB) e apresenta custo de 15,4% ao ano, equivalente a 1,3 vezes a mediana dos pares.",
+    "evidencias": [
+     "F4",
+     "F5",
+     "F11"
+    ]
+   },
+   {
+    "texto": "Apesar do aumento da inadimplência e das perdas no resultado, a captação cresceu 24,0% e a carteira de crédito expandiu 16,2% em 12 meses, mantendo liquidez imediata em 8,0% da captação.",
+    "evidencias": [
+     "F9",
+     "F10",
+     "F12"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "Enquanto os dados regulatórios apontam forte deterioração operacional, inadimplência de 13,2% e prejuízo relevante, a cobertura da imprensa no período não reporta a situação do Banco Paulista, limitando-se a notícias sobre outras instituições e temas de varejo.",
+    "evidencias": [
+     "F2",
+     "F3",
+     "N1",
+     "N2"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "Capacidade de manutenção do Índice de Basileia acima do patamar regulatório mínimo de 10,5%",
+   "Evolução da inadimplência acima de 15 dias e seu impacto sobre a necessidade de provisionamento",
+   "Comportamento do custo de captação via CDBs e dos índices de liquidez imediata"
+  ],
+  "metodo": "ia",
+  "chave": "ba9a0ef17852",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Basileia de 11,2%, a menos de 1 p.p. do mínimo de 10,5%"
+   },
+   {
+    "id": "F2",
+    "texto": "Prejuízo em 12 meses (ROE de -47,1%)"
+   },
+   {
+    "id": "F3",
+    "texto": "Inadimplência de 13,2% da carteira, 4,1x a mediana dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "Custo de captação de 15,4% ao ano, 1,3x a mediana dos pares"
+   },
+   {
+    "id": "F5",
+    "texto": "91,7% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F6",
+    "texto": "Patrimônio líquido de apenas 5,0% do ativo"
+   },
+   {
+    "id": "F7",
+    "texto": "Inadimplência subiu 5,8 p.p. em 12 meses"
+   },
+   {
+    "id": "F8",
+    "texto": "Índice de Basileia: 11,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Crescimento da captação em 12 meses: 24,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 16,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Custo de captação em 12 meses: 15,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "Liquidez imediata sobre a captação: 8,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F13",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 13,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F14",
+    "texto": "ROE em 12 meses: -47,1% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Exclusivo: BTG Pactual estaria negociando compra do BRB; dívida da instituição pode superar R$ 18 bilhões",
+    "data": "2026-11-23",
+    "fonte": "tmc.com.br",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLWdUWkc4LWVpUEFKQmUwNDMtcV85czB0Y3JpUnZkNjUzLWhMeHNNY0ZFTTlPZDdHLTdBNnBPNG1yU3pHQy1BSW4tQTktYmlTOVR2ZHE2WjViRy1FMTVGN1REX09yWTNnck5UVTZpR3lDemRqWDFrTVZ1OUJ2M2xwM2dGZzk4NmVOWjJ3QTQ2Y0dzTVJIUW1jMmhPRHJZSF9CQlRvZUhBV0VzWUZIZDh5ZEY5YUNNTDBsUkNxUmxjLTBKS3VHY19YRUZ3N3B2eHdaaFI4Wk5GZUpYaUE?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N2",
+    "texto": "Furto mirim de R$ 25 mil em Robux expõe brecha entre bancos, lojas e pais",
+    "data": "2026-11-15",
+    "fonte": "Rádio Geek",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pakNick1yYXFlWEpIVW1WLXZyUGJaeklMRHpvSU9vaDMycXdtTU1FbkhZWEs4ek9JWXdWbE5kMlZha0dPVVgxd2pNZDB5R3dySDduNDJHSWdEbG5HWkNKbnM0enJHWVA2Q3RZRGxBSU9qZw?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0084985": {
+  "resumo": "O banco Bullla entrou no radar por operar com o Índice de Basileia em 10,6%, muito próximo do limite regulatório mínimo de 10,5%, após forte queda em 12 meses. O cenário é agravado por uma expansão acelerada de 460,7% na carteira de crédito em conjunto com um salto na inadimplência, que alcançou 17,1%. Essa combinação de margens pressionadas, alto custo de captação e risco de crédito configura um perfil estatístico atípico no sistema financeiro.",
+  "pontos": [
+   {
+    "texto": "O Índice de Basileia atingiu 10,6%, ficando a menos de 1 ponto percentual do mínimo regulatório de 10,5%, após registrar queda de 6,6 pontos percentuais em 12 meses.",
+    "evidencias": [
+     "F1",
+     "F4",
+     "F8"
+    ]
+   },
+   {
+    "texto": "A carteira de crédito cresceu 460,7% em 12 meses, período em que a taxa de inadimplência subiu 6,8 pontos percentuais e chegou a 17,1%, patamar 5,3 vezes superior à mediana dos pares.",
+    "evidencias": [
+     "F2",
+     "F7",
+     "F10",
+     "F13"
+    ]
+   },
+   {
+    "texto": "A instituição apresenta custo de captação elevado de 16,3% ao ano (1,3 vez a mediana dos pares) enquanto a carteira rende apenas 0,3 vez a mediana, gerando uma combinação atípica frente ao restante do sistema.",
+    "evidencias": [
+     "F3",
+     "F5",
+     "F6",
+     "F11"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "Apesar do rendimento da carteira ser de apenas 0,3 vez a mediana dos pares, do alto custo de captação de 16,3% e da inadimplência elevada de 17,1%, o banco reportou um ROE positivo de 17,2% no mesmo período de 12 meses, sem notícias públicas disponíveis para contextualizar esse resultado.",
+    "evidencias": [
+     "F2",
+     "F3",
+     "F5",
+     "F14"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "Capacidade de reenquadramento ou recomposição do Índice de Basileia em relação ao piso regulatório de 10,5%.",
+   "Comportamento da inadimplência e das provisões para devedores duvidosos decorrentes da forte expansão da carteira de crédito.",
+   "Impacto do custo de captação de 16,3% sobre a rentabilidade líquida e sobre os níveis de liquidez imediata (atualmente em 22,0%)."
+  ],
+  "metodo": "ia",
+  "chave": "33295279bf8a",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Basileia de 10,6%, a menos de 1 p.p. do mínimo de 10,5%"
+   },
+   {
+    "id": "F2",
+    "texto": "Inadimplência de 17,1% da carteira, 5,3x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Custo de captação de 16,3% ao ano, 1,3x a mediana dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "Basileia caiu 6,6 p.p. em 12 meses"
+   },
+   {
+    "id": "F5",
+    "texto": "Carteira rende 0,3x a mediana dos pares"
+   },
+   {
+    "id": "F6",
+    "texto": "Combinação de indicadores atípica em relação a todo o sistema"
+   },
+   {
+    "id": "F7",
+    "texto": "Inadimplência subiu 6,8 p.p. em 12 meses"
+   },
+   {
+    "id": "F8",
+    "texto": "Índice de Basileia: 10,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Crescimento da captação em 12 meses: 64,7% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 460,7% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Custo de captação em 12 meses: 16,3% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "Liquidez imediata sobre a captação: 22,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F13",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 17,1% (balanço de set/2026)"
+   },
+   {
+    "id": "F14",
+    "texto": "ROE em 12 meses: 17,2% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [],
+  "anomes": 202609
+ },
+ "C0080642": {
+  "resumo": "A instituição entrou no radar devido à elevada taxa de inadimplência de 14,8%, que supera com folga a mediana dos pares e registrou aumento nos últimos 12 meses. Além disso, houve uma expansão acelerada da captação em descompasso com o crescimento do crédito, mantendo um índice de liquidez imediata reduzido. Em paralelo, a divulgação institucional mantém foco na remuneração de acionistas com forte distribuição de proventos.",
+  "pontos": [
+   {
+    "texto": "A inadimplência da carteira de crédito atingiu 14,8%, valor 4,7 vezes superior à mediana dos pares e com alta de 4,3 pontos percentuais em 12 meses.",
+    "evidencias": [
+     "F2",
+     "F4",
+     "F10"
+    ]
+   },
+   {
+    "texto": "O ritmo de captação subiu 98,1% em 12 meses, superando o crescimento da carteira de crédito (14,1%) por uma diferença de 84,0 pontos percentuais.",
+    "evidencias": [
+     "F1",
+     "F3",
+     "F6",
+     "F7"
+    ]
+   },
+   {
+    "texto": "A liquidez imediata sobre a captação situou-se em 1,5%, em um cenário onde o custo de captação registrado foi de 12,4%.",
+    "evidencias": [
+     "F8",
+     "F9"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "O noticiário dá amplo destaque à aprovação e ao anúncio de pagamento de quase R$ 340 milhões em proventos (JCP), contrastando com os indicadores prudenciais que revelam inadimplência expressiva de 14,8% e baixa liquidez imediata de 1,5%.",
+    "evidencias": [
+     "F2",
+     "F9",
+     "N2",
+     "N3",
+     "N4",
+     "N5",
+     "N7"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "Trajetória da inadimplência da carteira de crédito e necessidade de provisionamento adicional",
+   "Evolução da liquidez imediata frente ao elevado volume e custo de captação",
+   "Destinação dos recursos captados e convergência entre captação e concessão de crédito"
+  ],
+  "metodo": "ia",
+  "chave": "c468a1d0f6c4",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 98,1% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Inadimplência de 14,8% da carteira, 4,7x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Captação cresceu 84,0 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F4",
+    "texto": "Inadimplência subiu 4,3 p.p. em 12 meses"
+   },
+   {
+    "id": "F5",
+    "texto": "Índice de Basileia: 13,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da captação em 12 meses: 98,1% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 14,1% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Custo de captação em 12 meses: 12,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Liquidez imediata sobre a captação: 1,5% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 14,8% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "ROE em 12 meses: 16,2% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "PSSA3 - Porto Seguro - Resultados, Dividendos, Cotação e Indicadores",
+    "data": "2026-12-12",
+    "fonte": "Investidor10",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adnBHT0VVXzhYamEwV1A3T3JmMVdlSXZhU3NQWkJ0d2lJS2JPbi0taHZ4U0gzRXhCLUoySU9oQmlJbG1NSmU4aWRaa3RHSkdaR3c?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N2",
+    "texto": "Porto (PSSA3) aprova pagamento de R$ 339,9 mi em JCP; veja como receber",
+    "data": "2026-12-11",
+    "fonte": "Investidor10",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOamFwcENNZFh2OXZFUU1PazFTZzlYdjhueVVuM0pYTXhrQVE1YnpmWkhPTzBrRjBwODAtQ3JZQ1NQaTk3Nm01Qmd0d25wUkVoaVRKYkd4bWthRzBLVGJEVlFGS0lTVU9ialNmdVR2Zm5rR2xfTjhUaVo0QWZ1WmZ3a2pPZDhwSXNJNTY0WnNfZVpRNkpMakRKamtacjBNQVZrTFZkcU5fVmZ4bFFEWW95WDlick9UYjjSAbcBQVVfeXFMTmphcHBDTWRYdjl2RVFNT2sxU2c5WHY4bnlVbjNKWE14a0FRNWJ6ZlpIT08wa0YwcDgwLUNyWUNTUGk5NzZtNUJndHducFJFaGlUSmJHeG1rYUcwS1RiRFZRRktJU1VPYmpTZnVUdmZua0dsX044VGlaNEFmdVpmd2tqT2Q4cElzSTU2NFpzX2VaUTZKTGpESmprWnIwTUFWa0xWZHFOX1ZmeGxRRFlveVg5YnJPVGI4?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
+    "texto": "Porto Seguro anuncia pagamento de JCP de quase R$ 340 milhões aos acionistas",
+    "data": "2026-12-11",
+    "fonte": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYU9XZk1mcjVOd25lQS1hUGRGVTRWY0lJYTNreFUzSlZCTThzRVh0M3BGY3Y2SVlLQzBRMWVYWi1tdGJGelM0QmNfQUVIR1ktelpieGZ0TG10NWFWb3c5RHBRTWNnODRIV1BsLTFHUnlzWWJZYTZadU9majQ4WU9yZWRTdkJ5aVJEQWZ4TXNXdDJ4bGF1a0JHV281dDBicXB3NjNhYW56ZGNMUmVGRXJJa2tTR3J3NFZLYkVDTDBRLXBpQk9kYVNqUUVMVjN1T3NPUDBWbGhOTDVBZw?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
+    "texto": "Porto Seguro aprova novo JCP de R$ 339,946 milhões",
+    "data": "2026-12-11",
+    "fonte": "ativovirtual.com.br",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOG1Hc2tfNWl4bXFrd1NlZTEwUmVMaUhCbk5LdXNpdTZtTE9LQ1ZBcVZ5N2ktemtyQU1rTFA2NldoVzRNSWg3OURqbWg1Tjh2a1Z2Ml9iY0JrTllka1k3dmREV0J2UnE3Y29kenFqNXdtYWI1c1lTZnBoU2VfWmx5N2ZqRmJUQVlOUEVMQl9iZlJwMnRUckZxc0kxLW8?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N5",
+    "texto": "Porto (PSSA3) pagará R$ 339,9 milhões em JCP; veja quem tem direito",
+    "data": "2026-12-11",
+    "fonte": "Money Times",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnhxdkFBa3UzaUVrVUVWTDJ5SU9KYXVRUWRNOV9NYVc2M3dOcGtUNHdiRENfQkVIVWJaSm03UFB2MTBwdlBIcmRZMV9XVmk1RDJqLWRtNHFXVmk4SDN5RXhFTDdxcEs4R2lqSVVseDlUZzVTcGNDZGtWZXdOZzJHODlEcmhaclh0b244Z0JDNVVyV2wtQ1BDbw?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N6",
+    "texto": "Porto Seguro (PSSA3) aprova JCP de R$ 0,5308 por ação; data com em 16/12",
+    "data": "2026-12-11",
+    "fonte": "Visno Invest",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ2pwLTU3NXlGYXJrMHlnUDUtZHVHUjZZQVYzcktPYWFmRF9tRzJsSVp4TmdRYS1lQzdMa3lJb3FJNmtBOUxWSnYxZEhQblY4ejFtRmEwUl9CSktNU01kdlFnQlBqOF9JS0dFWndNZnhsYVV1T0haMS1PcFpBVG94c0J3NHZ1bTl5eDFTYmFvdDBXTV9pU2Z4OElnRU5GSGUwWUdBYnNVbmI?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N7",
+    "texto": "Porto Seguro aprova JCP de R$339,95 mi relativos ao 4º tri",
+    "data": "2026-12-11",
+    "fonte": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QT0xjM2hYRW40YS1qYkIzdzk5Q1VYRGpaUG1nc21uMTVaSlJhb05jTVd6MVR4N3NfaHBQblhvcEcxbEhmeUwta19za0dZR3BlM3NaUFlvYzY5Q0JHeWJPbHMtdnhIMlFrdC1LcmhHaU92SnRuNXhJ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N8",
+    "texto": "Parceria entre Porto Serviço e Housi leva serviços a 800 mil moradores",
+    "data": "2026-12-11",
+    "fonte": "CQCS",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjZjZGhjTmdFUzVCcHZDbVJtakZjbzdpbnFFRFRQaDRjaEU0Z1BrdkxIRGFoSGZBalgzMnBST1VLXzZvTkI4OFBVWmhsYnl4RVZ5T3E0T0pBaXNDdVEwdllCY0pNbDlZZDJlOFBGVlVTeDZBSHN1Z21NWGU3eTBMNlF0U0JBX0laaDZBZGo0Y2Z0cmhJclhCcWR4VjE0Vk0y?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0084693": {
+  "resumo": "O Nubank entra no radar devido à combinação de liquidez imediata reduzida e inadimplência acima da mediana do setor, a despeito da forte rentabilidade e do crescimento contínuo da carteira. Embora o banco reporte lucros expressivos e recompras bilionárias de ações, os indicadores prudenciais exigem atenção na gestão do risco de crédito e na estrutura de ativos.",
+  "pontos": [
+   {
+    "texto": "A liquidez imediata sobre a captação está em 1,4%, patamar sensivelmente inferior ao observado nos pares de mercado, com captação concentrada em depósitos a prazo (81,0%).",
+    "evidencias": [
+     "F2",
+     "F4",
+     "F9"
+    ]
+   },
+   {
+    "texto": "A inadimplência da carteira de crédito atingiu 10,0%, valor equivalente a 3,5 vezes a mediana dos concorrentes, em um período de expansão de 23,9% na concessão de crédito.",
+    "evidencias": [
+     "F3",
+     "F7",
+     "F10"
+    ]
+   },
+   {
+    "texto": "Uma fatia de 33,5% do ativo total está alocada fora dos instrumentos mais tradicionais e líquidos (como caixa, títulos e operações de crédito/cartão).",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "O banco mantém rentabilidade expressiva, com ROE de 49,9% em 12 meses e índice de Basileia de 15,7%.",
+    "evidencias": [
+     "F5",
+     "F11"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "As notícias destacam lucros recordes de US$ 1,09 bilhão e planos de recompra de US$ 2 bilhões em ações, enquanto os dados operacionais indicam liquidez imediata restrita de 1,4% e margens que caem de 22% para 12% em razão de perdas com crédito.",
+    "evidencias": [
+     "F2",
+     "F9",
+     "N4",
+     "N6",
+     "N8"
+    ]
+   },
+   {
+    "texto": "A narrativa de liderança em preferência e solidez para recomprar papéis contrasta com uma inadimplência de 10,0% que supera com folga os pares de mercado.",
+    "evidencias": [
+     "F3",
+     "F10",
+     "N1",
+     "N5"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "Comportamento da liquidez imediata frente aos vencimentos de depósitos a prazo e aos desembolsos para recompras de ações.",
+   "Evolução dos atrasos acima de 15 dias e seu impacto na composição das margens líquidas de crédito.",
+   "Composição e liquidez dos ativos classificados fora dos instrumentos bancários convencionais."
+  ],
+  "metodo": "ia",
+  "chave": "f80e2e559377",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "33,5% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
+   },
+   {
+    "id": "F2",
+    "texto": "Liquidez imediata de 1,4% da captação, bem abaixo dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Inadimplência de 10,0% da carteira, 3,5x a mediana dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "81,0% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F5",
+    "texto": "Índice de Basileia: 15,7% (balanço de set/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da captação em 12 meses: 25,7% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 23,9% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Custo de captação em 12 meses: 11,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Liquidez imediata sobre a captação: 1,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 10,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "ROE em 12 meses: 49,9% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Nubank Bought Back Stock “for the First Time” at About 15x Earnings. Management Thinks It’s Cheap",
+    "data": "2026-12-12",
+    "fonte": "TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGFRWGdxQmxtYTctb2E1YzJQN285UEtzRlVDLWpHSGhjenJ2TGJRa01UakNGMmxNVTFiQW5CbldLcHFoOGxKeEMyWG1BNXdmY25VWkhqZGN0NUR2SVZGZ0N0QzVrWFJmSnhtcldCUmlPanlBX3B5QUtVS1JrbTdmRV9aRTJZbmw2cGR5b3hmc3Zmb2gwcjFTbUNrcUdyZVJfQ0JMaVlFVGpxT3pWdVR6QTFZZFRGOS1kc2gxUlk5VQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "David Vélez, do Nubank, Diz Que IA Vai Ameaçar Grandes Bancos dos EUA",
+    "data": "2026-12-12",
+    "fonte": "Forbes Brasil",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXpyR1lYX1dCQkR0My1mcHJ3UTQxaHVGUnk5THlPV1pHVE9SZXZmcG5wZlBfaTJuOG9faWY5RXMxZWplUmhueGZIX09OSEQ0bkJ1d2hGdjBoMEZJbkN2VnI0UEJkazNLWEJBOHVQYUJpUXF1MDI4d1p6Y1dVajBBbGI5NGxBQUthQTFjZ2JGLVRCRlZwM2g5TzNLMVlhRkw2X1FKY0hGaWJkQ255RTBxbQ?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N3",
+    "texto": "De futebol a tênis: Nubank Parque amplia negócios e recebe Carlos Alcaraz em evento inédito",
+    "data": "2026-12-11",
+    "fonte": "Exame",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMUdwMDZxM3NaMF9KYTBFN3dpTWh6SGNoQnpKYTh6WHYxUE9zX3VmZzUzcEJLQ0Vua2RnNXBOaDEweG9RaWR1bDRpSmdPQlhsQTBmODFCSnY5dkNpVHNkWEFEZU56VjNtRVJoVVZVX0xwX05JR3NndlhsZDdCSXVmY0IzdWg5ckc5T05rY0wxdlBMVTdrcFRyaVVhMEhIQ2pjcnYyaVZFY0x2cjVReXUyQ1JFUWFsUFJL?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
+    "texto": "Nubank registra lucro de US$ 1,09 bilhão no 3° tri, avanço de 31%",
+    "data": "2026-12-11",
+    "fonte": "CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXZwN3VTS2tMeHdkdnB1Qk1HRmNxakZVN1FLTXhHdW8tTjZ6UC1mdTIzdURTYjRhd0tsQmNGVW1Qd2E1WnAyY0RqU1Utb1NoaFdNalJKa0JxWXA2cURrZ0U4dW9RQzBMVE1jR2IwcUdCYVlaUkk0LWx0Y1l2N2tndzhsTTAzRHUxRkUwMFp4V0l2ZDRoNGd1MDBVMndDRnNmQzRRRGx1QkRLdUxSQURqZC1SM24?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N5",
+    "texto": "Nubank e Itaú lideram preferência na troca de cartão, aponta pesquisa",
+    "data": "2026-12-11",
+    "fonte": "Propmark",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlhyUkhZUmI2NUNzQTVxMGlwX2JSQ1g5ampEN1AtTHo1cGZtaGducXZhOU1mYU8xb1FBb0h1N1Z0SEFxU0FZRUZVSHBNaXMzU2VsZ2FSdWZhSjhIaHRLWXhvNUNKQUdCcl9BelJfMXBYVExlV1dROEU4X0R2blhMVGxSUkpuaUpwYm4zMWFLRHNibjNQYlU1VjBpUTl2WGFpa19NZy1ZMjI?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N6",
+    "texto": "Nubank’s 22% Margin Falls to 12% After Losses: “a 10 Percentage Point Spread.” That’s the Credit Risk",
+    "data": "2026-12-11",
+    "fonte": "TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdUFraU0xb1NPMXJuM3c2cHlrZ1lzdE5LSy1VTHhrYk50UkV3aTlESVVmeGwtS2dqVXRuNU5ZaklVZFpMLUpYNl9GeXFxTXNYcXJIc0c2VXF4Z3dXR0p0Y2x4ek5oOGJLTERQYjZiaFE5MkRaNTRacDZjUG8wZDBET0hqYlBrM3JqNkR4c2dOaHdzelJCTnFSQVo0UUNNcERoRm5WWmx6T1hzYlJTb25pZGFCNXhjc0lMdDNsRVkzbw?oc=5",
+    "tipo": "Prejuízo ou resultado ruim"
+   },
+   {
+    "id": "N7",
+    "texto": "Nubank deve liberar ChatGPT e outras IAs nas contas em 2027",
+    "data": "2026-12-11",
+    "fonte": "TudoCelular.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnU5X2hrQjVlazNjakRsTjk2OGZ1dTc1Vkp1endPOVA5UUpVQmE4NG0xYTRuVmdnUnZyQkotem5JMm52MjVQVmdDSmttZ0ZseHVQdU9tbVBHUFVpcGZ6em5SSVItRWFpajlRZzYwZU5CLVFUMmJuVmRlVUN6N2RuellSWmxUNHh2U3NUVmFFclVQcThieVR3UQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N8",
+    "texto": "Nubank anuncia recompra de ações de US$ 2 bi e mira lucro maior",
+    "data": "2026-12-10",
+    "fonte": "TV Sim Brasil",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPekZvM2djMlRmYmlLVTBDZ1JNbzN0ZDJ6WW8tdk5aUUt6eHpSYlRxcjRQZjVnQThXeEhTb2dhYTNxMl9PMl95Z3RESjZ5NTFLMVdSamlXOVZFQm9lM1ZmMG15NktNV3Bpb1hPVFBtRW5CYlpYanlBQnBtWkNQMGlxQVZwc2RKQXBUaGhJLUJQSUZ1bDNXMmw5S0k0TFNkS3d5Vm11amg2SkkxN2c3?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0081452": {
+  "resumo": "O Scotiabank Brasil entrou no radar estatístico devido à forte expansão de seu balanço, impulsionada por uma captação que dobrou em 12 meses a um custo relevante em relação aos pares. Por outro lado, a instituição reporta capitalização e liquidez confortáveis, sem registros de inadimplência no período analisado.",
+  "pontos": [
+   {
+    "texto": "A captação de recursos registrou expansão de 103,7% em 12 meses, com custo de captação de 23,3% ao ano, representando 1,9 vez a mediana dos pares.",
+    "evidencias": [
+     "F1",
+     "F2",
+     "F7",
+     "F9"
+    ]
+   },
+   {
+    "texto": "O ritmo de captação avançou 34,3 pontos percentuais a mais que a carteira de crédito, contribuindo para o aumento de 67,5% no ativo total.",
+    "evidencias": [
+     "F3",
+     "F5",
+     "F8"
+    ]
+   },
+   {
+    "texto": "Os indicadores de solvência e liquidez permanecem elevados, com Índice de Basileia em 36,9%, liquidez imediata sobre a captação em 69,5%, inadimplência de 0,0% e ROE de 11,3%.",
+    "evidencias": [
+     "F6",
+     "F10",
+     "F11",
+     "F12"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "Há divergência interna no desempenho do crédito: enquanto a carteira cresceu 69,4%, a receita gerada pelas operações de crédito avançou apenas 34,7%.",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "A convergência entre o crescimento da carteira de crédito e as receitas operacionais correspondentes.",
+   "A trajetória do custo de captação e seus reflexos sobre o retorno sobre o patrimônio (ROE).",
+   "A manutenção dos patamares de liquidez imediata frente ao ritmo acelerado de crescimento dos passivos."
+  ],
+  "metodo": "ia",
+  "chave": "8642a7a87aa2",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 103,7% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Custo de captação de 23,3% ao ano, 1,9x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Captação cresceu 34,3 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F4",
+    "texto": "Carteira cresceu 69,4%, mas a receita de crédito só 34,7% — não condiz"
+   },
+   {
+    "id": "F5",
+    "texto": "Ativo total cresceu 67,5% em 12 meses"
+   },
+   {
+    "id": "F6",
+    "texto": "Índice de Basileia: 36,9% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da captação em 12 meses: 103,7% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 69,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Custo de captação em 12 meses: 23,3% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Liquidez imediata sobre a captação: 69,5% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "ROE em 12 meses: 11,3% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [],
+  "anomes": 202609
+ },
+ "C0085506": {
+  "resumo": "O Banco Qista entrou no radar devido à proximidade do seu Índice de Basileia em relação ao piso regulatório mínimo, após significativa deterioração anual. A instituição também enfrenta forte aumento da inadimplência, que supera com folga a mediana dos pares, somado à liquidez imediata zerada.",
+  "pontos": [
+   {
+    "texto": "O Índice de Basileia atingiu 10,6%, situando-se a menos de 1 ponto percentual do mínimo regulatório de 10,5%, após registrar uma queda de 5,4 pontos percentuais em 12 meses.",
+    "evidencias": [
+     "F1",
+     "F3",
+     "F7"
+    ]
+   },
+   {
+    "texto": "A taxa de inadimplência subiu 11,3 pontos percentuais em 12 meses, alcançando 16,6% da carteira de crédito, o que representa 5,2 vezes a mediana observada entre os pares.",
+    "evidencias": [
+     "F2",
+     "F6",
+     "F11"
+    ]
+   },
+   {
+    "texto": "A liquidez imediata sobre a captação está em 0,0%, enquanto 100,0% dos recursos captados têm origem exclusiva em depósitos a prazo (CDB).",
+    "evidencias": [
+     "F4",
+     "F5",
+     "F10"
+    ]
+   },
+   {
+    "texto": "A carteira de crédito recuou 3,4% em 12 meses, ao mesmo tempo em que a captação total avançou 4,6%.",
+    "evidencias": [
+     "F8",
+     "F9"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [
+   "Evolução do Índice de Basileia e eventual necessidade de recomposição de capital para evitar descumprimento regulatório",
+   "Comportamento da inadimplência acima de 15 dias e seus reflexos sobre o provisionamento e o resultado",
+   "Condições de liquidez e capacidade de honrar resgates diante da concentração total do funding em depósitos a prazo"
+  ],
+  "metodo": "ia",
+  "chave": "9f2a4d61155c",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Basileia de 10,6%, a menos de 1 p.p. do mínimo de 10,5%"
+   },
+   {
+    "id": "F2",
+    "texto": "Inadimplência de 16,6% da carteira, 5,2x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Basileia caiu 5,4 p.p. em 12 meses"
+   },
+   {
+    "id": "F4",
+    "texto": "Liquidez imediata de 0,0% da captação, bem abaixo dos pares"
+   },
+   {
+    "id": "F5",
+    "texto": "100,0% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F6",
+    "texto": "Inadimplência subiu 11,3 p.p. em 12 meses"
+   },
+   {
+    "id": "F7",
+    "texto": "Índice de Basileia: 10,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da captação em 12 meses: 4,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Crescimento da carteira de crédito em 12 meses: -3,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Liquidez imediata sobre a captação: 0,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 16,6% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [],
+  "anomes": 202609
+ },
+ "C0084480": {
+  "resumo": "O Banco BBC aparece no radar devido a uma folga de capital reduzida e baixa liquidez imediata, combinadas com forte crescimento de captação e crédito. A instituição opera com rentabilidade próxima de zero e custo de captação elevado. Além disso, as notícias monitoradas referem-se à empresa de mídia homônima e não refletem o contexto financeiro da instituição.",
+  "pontos": [
+   {
+    "texto": "O Índice de Basileia está em 11,2%, situando-se a menos de 1 ponto percentual do patamar mínimo regulatório de 10,5%.",
+    "evidencias": [
+     "F1",
      "F5"
     ]
    },
    {
-    "texto": "Apesar do custo mais alto de recursos, a inadimplência acima de 15 dias permanece controlada em 0,3% e o ROE atingiu 14,3%.",
+    "texto": "A liquidez imediata é de apenas 1,0% sobre o total da captação, patamar considerado baixo em relação aos pares de mercado.",
+    "evidencias": [
+     "F3",
+     "F9"
+    ]
+   },
+   {
+    "texto": "Houve forte expansão do balanço, com a captação subindo 56,5% e a carteira de crédito crescendo 53,6% em 12 meses, sustentada majoritariamente por depósitos a prazo (95,3% em CDB) e custo de captação de 12,1%.",
+    "evidencias": [
+     "F2",
+     "F4",
+     "F6",
+     "F7",
+     "F8"
+    ]
+   },
+   {
+    "texto": "A rentabilidade do banco é baixa, com ROE de 0,2% em 12 meses, enquanto a inadimplência acima de 15 dias registra 2,0%.",
     "evidencias": [
      "F10",
      "F11"
@@ -1590,262 +1686,330 @@
   ],
   "contradicoes": [
    {
-    "texto": "Enquanto o balanço da instituição financeira no país mostra forte crescimento de ativos e crédito com rentabilidade positiva, as notícias apontam que a controladora enfrenta severa desvalorização de quase 70% nas ações no mercado em 2026.",
+    "texto": "As notícias registradas no período não condizem com a realidade do banco, pois tratam da rede britânica de notícias de mesmo nome (BBC), sem qualquer relação com a solvência ou operação financeira da instituição.",
     "evidencias": [
-     "F4",
-     "F7",
-     "F11",
-     "N6",
-     "N7"
-    ]
-   },
-   {
-    "texto": "A instituição mantém captação acelerada e custo de captação elevado em um momento em que o setor automotivo manifesta apreensão com o aumento de tributos sobre veículos.",
-    "evidencias": [
-     "F1",
-     "F2",
+     "N1",
+     "N2",
      "N3"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução do Índice de Basileia para verificar se a queda recente estabiliza ou exigirá aporte de capital.",
-   "Comportamento do custo de captação frente à taxa de mercado e sua sustentabilidade diante do crescimento da carteira.",
-   "Desempenho da inadimplência da carteira de crédito recente após a forte expansão em 12 meses."
+   "Evolução do Índice de Basileia para verificar se haverá recomposição da folga sobre o mínimo de 10,5%",
+   "Gestão do colchão de liquidez imediata diante da concentração em captações a prazo",
+   "Capacidade de recuperação do ROE frente ao custo de captação de 12,1% e ao ritmo de crescimento do crédito"
   ],
   "metodo": "ia",
-  "chave": "4ff7febc4d09",
+  "chave": "101f9a88c5bb",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Captação cresceu 67,7% em 12 meses"
+    "texto": "Basileia de 11,2%, a menos de 1 p.p. do mínimo de 10,5%"
    },
    {
     "id": "F2",
-    "texto": "Custo de captação de 16,0% ao ano, 1,3x a mediana dos pares"
+    "texto": "Captação cresceu 56,5% em 12 meses"
    },
    {
     "id": "F3",
-    "texto": "Basileia caiu 3,0 p.p. em 12 meses"
+    "texto": "Liquidez imediata de 1,0% da captação, bem abaixo dos pares"
    },
    {
     "id": "F4",
-    "texto": "Ativo total cresceu 63,7% em 12 meses"
+    "texto": "95,3% da captação vem de depósitos a prazo (CDB)"
    },
    {
     "id": "F5",
-    "texto": "Índice de Basileia: 15,1% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 11,2% (balanço de set/2026)"
    },
    {
     "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: 67,7% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 56,5% (balanço de set/2026)"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 60,3% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 53,6% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Custo de captação em 12 meses: 16,0% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 12,1% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 11,5% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 1,0% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,3% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 2,0% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "ROE em 12 meses: 14,3% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: 0,2% (balanço de set/2026)"
    }
   ],
   "noticias": [
    {
     "id": "N1",
-    "texto": "Canadá: Stellantis cancela venda de fábrica em Brampton após apoio público",
-    "data": "2026-12-11",
-    "fonte": "Euronews.com",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcXQ2VU9aMzVGZVBQV0pUZUdDaVVXeEZGemVidmxaWkk5T1VEOEtuLW14OXFkYmpfcS16TTBuTmJZNTlyR2lqQ0lCTTNFNk5RTmJ0cHF0NmI1dlNQTjJXRFlrZ21zQ3hhMjB0QnZYeTFaeGlyODNzT08zWTN0NkVuTHNuMVJ4NzFLMkNDRmRmblAtRDItUURNS09sc1RnVlZ2dllKakFxVWl2QkpV?oc=5",
-    "tipo": "Venda de carteiras ou ativos para gerar caixa"
+    "texto": "“BBC” é investigada por suspeita de antissemitismo contra funcionários",
+    "data": "2026-11-29",
+    "fonte": "Poder360",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXFjM1pfUjdRMTV4Mk5zZVR4aUlDM0ZvNkFleVpXT3RiRGpVcW96U0gtMThDV3JDVkJNMEJCM0o0RDh1Rm81MmFUeHBjcmpoSEtwdGdVLXpGYkpZdmNfSkhvQ091azRoUFpJMjJiVWhWS1lFak9UellZTENsVmtfTGRSQWhZZzNVaHE1N05IZk5SUktTMkVhRDhDWEpfb2c4Zk5RdUpzSVE2WS1RTXc?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N2",
-    "texto": "Stellantis reverte venda de fábrica ociosa em Brampton, no Canadá - Investing.com Brasil",
-    "data": "2026-12-11",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnNWWXFzYWtMY3ZjcU9PVjFoeVpUYlBnbFEyVGVabGxCOHJodGk0MHFmMWh2cHJHQzc5OXpjVHlCUHdEUTBIZlNKdU84Ql9GSnR5ejFRUHpkc2lJbERUaVRyQ0FyVE12Q3dwejBiWDFFWmw5RXQ5WWp0TXFkcUJrRWx2Q2c3SWIzbWYxd2NIdXFQVi1VNFR6cnBHWWcwcGt3R28zc3AxeFgwWEpRSEkxZXpOdHBJN1ZwMjJTS2hkZnFzM2c?oc=5",
-    "tipo": "Venda de carteiras ou ativos para gerar caixa"
+    "texto": "A jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos, tema do filme do momento",
+    "data": "2026-11-28",
+    "fonte": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fRVNaRkl2SEEyQS0xbTE4bU9GXy02OTZHd2tLOGpNM2Zab3NlaUdKVzZ5dVAwZWdVUDZ1OGZ1OENMWWM2RVVfY0xKX0l0Vl9WM09kSkRKb1JuQ3BuaFlpc05Xb9IBaEFVX3lxTE44dGhNeFJ2eEZsNTcxMFRfV0lxNU1LblVRTVR0Q3E0aHZUelBzZVJWM2FiRGFydFlPWE9CaEdheGdPZ0M1dGI1M0o4ZVV4ZHNxeUlkYkJuYU5jQWNxNmpYNFhMVGFxaFFX?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N3",
-    "texto": "Impostos sobre carros vão aumentar e fornecedores temem por seu futuro",
-    "data": "2026-12-10",
-    "fonte": "AUTOO",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTRCUUJZZUpwRXFEa05aNVJtb2NWaFdRX2NxNk4yUG1nMXQ2TUJLS3pqZUl0Q3BUdkpDVG95NkRVQlh2bEU4STFVRjFJRFFEWGtiSFJiMDFTbl9XeHZ4WDJTZEVFV3hIaGMzblRuUFVPUTA5RTFVZVZScUtKOUs2MEhLQmRvY1RxXzBETXFtWERDVzZDajBsU2tWRQ?oc=5",
-    "tipo": "Outro assunto"
-   },
-   {
-    "id": "N4",
-    "texto": "A Stellantis recorre à tecnologia chinesa para revitalizar a Maserati",
-    "data": "2026-12-10",
-    "fonte": "IDNFinancials",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGJxM3pUUFRBUnJnaHI3YldMN1YtcGVrNGRMQjYwZDFVdEtkSVJXVEJETkg2d2FPc19pdTNIWFZtUGlRRHNmanRTSzdORDFNQnBUQnNxbmV1ZVo4dXU4dDRVcFJOUkhOdVNSV1Z5UUR0WWJmTi1QVGNaeVJRUHJYRTVCUkQ4WE1pSmNlY0VqUFkwcXUxZmxlSFJGeFB5THVqREhTU2VGN1FJNnZVZVlCWXJwZS1NY1RJR1E?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N5",
-    "texto": "Leapmotor supera 2.000 unidades vendidas por mês e 66 lojas",
-    "data": "2026-12-09",
-    "fonte": "autoshow.com.br",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1d1anNhMWt1cmU4dmQ5clRjV0lLY181TXZCNlpsdGg0TnkzQmt5RUtjRHN4bEdnU29taE5UTTdjbWxxSVFRV0VKUmhzWHcta1cyOG9jMlNpZW1MNjdTOVZXYTl4ZGE3WFREUjZQMnlQNndxTDlsSDdlMmZiTFhSYWNkODFyNDZJRDlULUdBZkd1azJEeVo0c1pfZWtTcUJzTmt3NnJVanBoaUJ0bmZ4NmZR?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Stellantis em mínima: o que a queda de 70% sinaliza",
-    "data": "2026-12-09",
-    "fonte": "ativovirtual.com.br",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakFKVURacV94Z3BOU3MyZVpSekxFaVNsMDJRWHY5UmR0LXZfYldKYTRHbTBYMGZUT0RjVlRCSmV3OWF2UXV3aWhoRmd6MzYwQ1NyYnpGcllCTnVPNlhGUm1pNExkWm1RZVdHV3FjVG1SNEk1WHVZMHdLMnhqaWhWYmM3a0xUWUo5bjk0eHl0dFFYX0w5TzBHcm9tZ3Q?oc=5",
-    "tipo": "Prejuízo ou resultado ruim"
-   },
-   {
-    "id": "N7",
-    "texto": "Dona da Fiat e da Jeep perde quase 70% na bolsa em 2026 e vai à mínima histórica",
-    "data": "2026-12-09",
-    "fonte": "Exame",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVo1Sm9BWnk1OWNZQkFEWThURjdWdHBxajhKSGJSUFRPcllBLVBLaVlic0gtUGp6cENBY3hpMGdSX052OS1IelcxdXZnd045LWZlZ2ZxTGx2X2xJNHVJZ3B5R1ZpY1V4QXRsNlpPcmJyWG9Bc1BYbmlXVG5fNEpwRTBnNkxzTmVxbTRvc1phZVR2ZG5fbUY2SkNWR0VoSW9rRFJDRzNlbk1aa0pGYkt3UXFhUUg?oc=5",
-    "tipo": "Prejuízo ou resultado ruim"
-   },
-   {
-    "id": "N8",
-    "texto": "O motivo que fez a Stellantis voltar atrás e desenvolver um novo motor Hemi V8",
-    "data": "2026-12-09",
-    "fonte": "Quatro Rodas",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbDJZdklfTWZmOWdoLVBHUEhSdzVOVkpBUDFZU3RZZlpYVk5nZmNpRGZkaGpwaU5INXBMcE8zSFdBQ2dGMWNwUmNma3JoRGRoQzNUNmZBbVp6SEU3WGZsd3ZhcmhxNDJEakl3RC1BZ1ZfTS1aZW9PYzczV2R0WkM1eg?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+    "texto": "Caso Epstein: Perito diz que fotos da autópsia sugerem que ele foi assassinado na prisão",
+    "data": "2026-11-17",
+    "fonte": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WSzVIYWx0bGtWOVNzMlp4Rnk2OUtXX1ZtSkRQOExocloxT28tVmtFclFxU3hnbzZQTGdlODc4RWwyem9McThPZXR3VWw0dDFYaG1DckJGNjk3cVQyeE5RTHNRTdIBaEFVX3lxTE9yNElFRkFNZWFXMXFrOTQyRFBaWnJMTERFQWF2R25KRlhqalBXSm5ZdWFXZEMtY1U3eks3WlhEUFRHSGhVTV92a3g2NWQwS0dQU2dhNURhcXpGdFkzNVZUU3BGbHVDb21C?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
- "08560508": {
-  "resumo": "O Cresol Triunfo chama atenção pelo rápido crescimento da captação acompanhado de custos elevados, baixa liquidez imediata e deterioração do Índice de Basileia. Esses indicadores sugerem vulnerabilidade a pressões de juros e a necessidade de monitorar a qualidade da carteira.",
+ "08075352": {
+  "resumo": "A Transpocred apresenta sinais de alerta decorrentes de rentabilidade negativa com ROE de -11,3% e custo de captação elevado em relação aos pares. O Índice de Basileia registrou queda recente e se aproxima do piso regulatório, em um cenário de liquidez imediata zerada e retração na captação de recursos.",
   "pontos": [
    {
-    "texto": "A captação aumentou 84,9% em 12 meses, muito acima do crescimento da carteira de crédito (45,0%).",
+    "texto": "O custo de captação da instituição atingiu 20,0% ao ano, sendo 1,6x a mediana dos pares, com 76,8% da captação concentrada em depósitos a prazo (CDB).",
     "evidencias": [
      "F1",
-     "F9"
-    ]
-   },
-   {
-    "texto": "O custo de captação está em 17,1% ao ano, 1,4 vezes a mediana dos pares, pressionando a rentabilidade.",
-    "evidencias": [
-     "F3",
+     "F6",
      "F10"
     ]
    },
    {
-    "texto": "A liquidez imediata representa apenas 0,3% da captação, muito inferior ao padrão do setor.",
+    "texto": "A instituição operou em prejuízo nos últimos 12 meses, com ROE de -11,3%, o que contribuiu para a redução de 2,3 p.p. no Índice de Basileia, agora em 12,8% e mais próximo do patamar mínimo exigido de 10,5%.",
+    "evidencias": [
+     "F2",
+     "F3",
+     "F4",
+     "F7",
+     "F13"
+    ]
+   },
+   {
+    "texto": "O indicador de liquidez imediata sobre a captação ficou em 0,0%, enquanto a captação recuou 4,1% em 12 meses e a carteira de crédito continuou em expansão, com alta de 8,2%.",
     "evidencias": [
      "F5",
+     "F8",
+     "F9",
      "F11"
-    ]
-   },
-   {
-    "texto": "O Índice de Basileia caiu 3,2 pontos percentuais, chegando a 15,6%, indicando redução de capital de proteção.",
-    "evidencias": [
-     "F4",
-     "F7"
-    ]
-   },
-   {
-    "texto": "A inadimplência da carteira vencida há mais de 15 dias está em 5,9%, nível que pode comprometer o ROE de 12,4%.",
-    "evidencias": [
-     "F12",
-     "F13"
     ]
    }
   ],
   "contradicoes": [],
   "acompanhar": [
-   "Evolução da liquidez imediata",
-   "Variação do custo de captação",
-   "Recuperação ou queda do Índice de Basileia",
-   "Taxa de inadimplência"
+   "Evolução do Índice de Basileia e eventual necessidade de recomposição de capital caso as perdas persistam.",
+   "Comportamento do saldo de liquidez imediata e capacidade de renovação dos depósitos a prazo.",
+   "Trajetória da inadimplência (atualmente em 3,6%) diante do crescimento da carteira de crédito e retração das captações."
   ],
   "metodo": "ia",
-  "chave": "cedf3aedc169",
+  "chave": "b8d1b2d8ea8f",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Captação cresceu 84,9% em 12 meses"
+    "texto": "Custo de captação de 20,0% ao ano, 1,6x a mediana dos pares"
    },
    {
     "id": "F2",
-    "texto": "Captação cresceu 39,9 p.p. a mais que a carteira de crédito em 12 meses"
+    "texto": "Prejuízo em 12 meses (ROE de -11,3%)"
    },
    {
     "id": "F3",
-    "texto": "Custo de captação de 17,1% ao ano, 1,4x a mediana dos pares"
+    "texto": "Basileia de 12,8%, perto do mínimo de 10,5%"
    },
    {
     "id": "F4",
-    "texto": "Basileia caiu 3,2 p.p. em 12 meses"
+    "texto": "Basileia caiu 2,3 p.p. em 12 meses"
    },
    {
     "id": "F5",
-    "texto": "Liquidez imediata de 0,3% da captação, bem abaixo dos pares"
+    "texto": "Liquidez imediata de 0,0% da captação, bem abaixo dos pares"
    },
    {
     "id": "F6",
-    "texto": "75,7% da captação vem de depósitos a prazo (CDB)"
+    "texto": "76,8% da captação vem de depósitos a prazo (CDB)"
    },
    {
     "id": "F7",
-    "texto": "Índice de Basileia: 15,6% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 12,8% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Crescimento da captação em 12 meses: 84,9% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: -4,1% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 45,0% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 8,2% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Custo de captação em 12 meses: 17,1% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 20,0% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "Liquidez imediata sobre a captação: 0,3% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 0,0% (balanço de set/2026)"
    },
    {
     "id": "F12",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 5,9% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 3,6% (balanço de set/2026)"
    },
    {
     "id": "F13",
-    "texto": "ROE em 12 meses: 12,4% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: -11,3% (balanço de set/2026)"
    }
   ],
   "noticias": [],
-  "anomes": 202606
+  "anomes": 202609
  },
- "03320525": {
-  "resumo": "O Sicoob Aracoop aparece no radar por apresentar alto custo de captação, deterioração do índice de Basileia e prejuízo acumulado, além de uma grande parcela do ativo fora de caixa que dificulta a avaliação de risco.",
+ "26563270": {
+  "resumo": "A cooperativa entrou no radar devido a um prejuízo expressivo no acumulado de 12 meses e ao avanço relevante da sua inadimplência. A proximidade do índice de capital com o limite mínimo regulatório e a baixa liquidez imediata aumentam a pressão sobre a gestão financeira. Além disso, o alto custo de captação contrasta com a retração da concessão de crédito.",
   "pontos": [
    {
-    "texto": "Custo de captação de 16,2% ao ano, 1,3x a mediana dos pares, eleva o risco de financiamento.",
+    "texto": "A instituição opera com prejuízo relevante, registrando retorno sobre o patrimônio (ROE) de -64,4% nos últimos 12 meses.",
     "evidencias": [
-     "F3",
-     "F10"
+     "F1",
+     "F13"
     ]
    },
    {
-    "texto": "Índice de Basileia de 12,7%, próximo ao mínimo regulatório de 10,5% e queda de 3,9 pontos percentuais em 12 meses, indica fragilidade de capital.",
+    "texto": "A inadimplência atingiu 13,1% da carteira, patamar 4,1 vezes superior à mediana dos pares após subir 6,7 pontos percentuais em 12 meses.",
+    "evidencias": [
+     "F2",
+     "F6",
+     "F12"
+    ]
+   },
+   {
+    "texto": "O Índice de Basileia recuou 2,7 pontos percentuais em um ano e situa-se em 11,5%, muito perto do limite mínimo regulatório de 10,5%.",
+    "evidencias": [
+     "F3",
+     "F5",
+     "F7"
+    ]
+   },
+   {
+    "texto": "A cooperativa paga taxa elevada para se financiar (15,8% ao ano, 1,3x a mediana dos pares), enquanto a carteira de crédito encolheu 12,2% e a liquidez imediata está em 0,1% sobre a captação.",
+    "evidencias": [
+     "F4",
+     "F8",
+     "F9",
+     "F10",
+     "F11"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "A necessidade premente de reaver valores para estancar perdas e reforçar a liquidez imediata de apenas 0,1% esbarra em entraves jurídicos que suspendem a execução de garantias de dívidas em aberto.",
+    "evidencias": [
+     "F11",
+     "F12",
+     "N1"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "A capacidade de manter o Índice de Basileia acima do patamar mínimo regulatório de 10,5%",
+   "A trajetória da inadimplência e o ritmo de recuperação judicial de créditos em atraso",
+   "A evolução da liquidez imediata e a contenção das despesas com captação financeira"
+  ],
+  "metodo": "ia",
+  "chave": "f1b15efc3281",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Prejuízo em 12 meses (ROE de -64,4%)"
+   },
+   {
+    "id": "F2",
+    "texto": "Inadimplência de 13,1% da carteira, 4,1x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Basileia de 11,5%, perto do mínimo de 10,5%"
+   },
+   {
+    "id": "F4",
+    "texto": "Custo de captação de 15,8% ao ano, 1,3x a mediana dos pares"
+   },
+   {
+    "id": "F5",
+    "texto": "Basileia caiu 2,7 p.p. em 12 meses"
+   },
+   {
+    "id": "F6",
+    "texto": "Inadimplência subiu 6,7 p.p. em 12 meses"
+   },
+   {
+    "id": "F7",
+    "texto": "Índice de Basileia: 11,5% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da captação em 12 meses: 1,8% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Crescimento da carteira de crédito em 12 meses: -12,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Custo de captação em 12 meses: 15,8% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Liquidez imediata sobre a captação: 0,1% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 13,1% (balanço de set/2026)"
+   },
+   {
+    "id": "F13",
+    "texto": "ROE em 12 meses: -64,4% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "TJMT barra leilão de fazenda de 35 hectares em MT após disputa por dívida de R$ 1,2 milhão",
+    "data": "2026-12-10",
+    "fonte": "Caldeirão Político",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQjB0Q0lNMnZQSkp4aFR3UFhSY1RmSk14dDRqenlIZ2RiRFUyMzF0YXlMUnlCN203b1JNVDdXek1yYzdhM2xsT2JrWm5vaDRDbU95RUtWeEIyVUZBNUwxUDVxMk5uVkpNZ0s5T0dLTVNiNVRrMnZuSV9wOUoxOWh1UzZWVVZwQ3ZaUV8xUnVfNjZsQ3luUVlzcEtVREh3NE1MeDNuVnBCdkxTLWtYdVNRNlVjbDNNeVIycmFIQmZaa19sS0NtUlNLaGxyZjBDWXNhZW5XYmxn?oc=5",
+    "tipo": "Outro assunto"
+   }
+  ],
+  "anomes": 202609
+ },
+ "33021064": {
+  "resumo": "O Sicredi Araxingu entrou no radar de risco após registrar prejuízo relevante e inadimplência bem acima da mediana dos pares em 12 meses. A cooperativa também apresenta retração acentuada na captação de recursos com custo financeiro elevado, além de aproximação do índice de capitalização ao limite regulatório.",
+  "pontos": [
+   {
+    "texto": "A instituição apresentou prejuízo em 12 meses, registrando um ROE de -29,1%.",
+    "evidencias": [
+     "F1",
+     "F13"
+    ]
+   },
+   {
+    "texto": "A inadimplência atingiu 8,8% da carteira, nível que representa 2,7 vezes a mediana dos pares.",
+    "evidencias": [
+     "F5",
+     "F12"
+    ]
+   },
+   {
+    "texto": "O Índice de Basileia recuou 2,3 pontos percentuais em 12 meses para 12,9%, aproximando-se do piso regulatório de 10,5%.",
     "evidencias": [
      "F2",
      "F4",
@@ -1853,90 +2017,86 @@
     ]
    },
    {
-    "texto": "ROE negativo de -6,5% nos últimos 12 meses evidencia prejuízo acumulado.",
+    "texto": "Houve queda de 30,7% no volume de captação em 12 meses, enquanto o custo de captação alcançou 17,2% ao ano (1,4 vezes a mediana dos pares) e a liquidez imediata sobre a captação ficou em 6,3%.",
     "evidencias": [
-     "F5",
-     "F13"
-    ]
-   },
-   {
-    "texto": "30,3% do ativo está em títulos, crédito e cartão, itens de difícil avaliação, reduzindo a transparência dos ativos.",
-    "evidencias": [
-     "F1"
-    ]
-   },
-   {
-    "texto": "Liquidez imediata sobre a captação de apenas 0,5% demonstra vulnerabilidade de curto prazo.",
-    "evidencias": [
+     "F3",
+     "F8",
+     "F10",
      "F11"
+    ]
+   },
+   {
+    "texto": "A carteira de crédito encolheu 6,8% em 12 meses e a estrutura de captação depende amplamente de depósitos a prazo (CDB), que somam 72,1%.",
+    "evidencias": [
+     "F6",
+     "F9"
     ]
    }
   ],
   "contradicoes": [],
   "acompanhar": [
-   "Evolução do custo de captação nos próximos relatórios",
-   "Variação do índice de Basileia e margem de capital",
-   "Taxa de inadimplência (F12) e sua tendência",
-   "Possíveis notícias de reestruturação ou medidas de mitigação de risco"
+   "Trajetória do Índice de Basileia e eventuais aportes para recomposição de capital",
+   "Evolução da inadimplência e do resultado líquido para verificar contenção dos prejuízos",
+   "Níveis de liquidez imediata frente ao ritmo de resgate ou renovação dos depósitos a prazo"
   ],
   "metodo": "ia",
-  "chave": "46c74280cfbc",
+  "chave": "a91e47a64fde",
   "fatos": [
    {
     "id": "F1",
-    "texto": "30,3% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
+    "texto": "Prejuízo em 12 meses (ROE de -29,1%)"
    },
    {
     "id": "F2",
-    "texto": "Basileia de 12,7%, perto do mínimo de 10,5%"
+    "texto": "Basileia de 12,9%, perto do mínimo de 10,5%"
    },
    {
     "id": "F3",
-    "texto": "Custo de captação de 16,2% ao ano, 1,3x a mediana dos pares"
+    "texto": "Custo de captação de 17,2% ao ano, 1,4x a mediana dos pares"
    },
    {
     "id": "F4",
-    "texto": "Basileia caiu 3,9 p.p. em 12 meses"
+    "texto": "Basileia caiu 2,3 p.p. em 12 meses"
    },
    {
     "id": "F5",
-    "texto": "Prejuízo em 12 meses (ROE de -6,5%)"
+    "texto": "Inadimplência de 8,8% da carteira, 2,7x a mediana dos pares"
    },
    {
     "id": "F6",
-    "texto": "Essa fatia subiu 6,1 p.p. em 12 meses"
+    "texto": "72,1% da captação vem de depósitos a prazo (CDB)"
    },
    {
     "id": "F7",
-    "texto": "Índice de Basileia: 12,7% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 12,9% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Crescimento da captação em 12 meses: 24,8% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: -30,7% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 11,0% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: -6,8% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Custo de captação em 12 meses: 16,2% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 17,2% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "Liquidez imediata sobre a captação: 0,5% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 6,3% (balanço de set/2026)"
    },
    {
     "id": "F12",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 3,8% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 8,8% (balanço de set/2026)"
    },
    {
     "id": "F13",
-    "texto": "ROE em 12 meses: -6,5% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: -29,1% (balanço de set/2026)"
    }
   ],
   "noticias": [],
-  "anomes": 202606
+  "anomes": 202609
  },
  "03326437": {
   "resumo": "O Sicoob União Mt/ms entrou no radar de atenção por apresentar um Índice de Basileia em 9,2%, abaixo do mínimo regulatório de 10,5%, aliado a um resultado financeiro negativo. A instituição também registra baixa liquidez imediata e queda na carteira de crédito, enquanto notícias apontam recuperações judiciais relevantes no setor produtivo de Mato Grosso.",
@@ -2073,306 +2233,497 @@
   ],
   "anomes": 202603
  },
- "C0084985": {
-  "resumo": "O Banco Bullla aparece no radar por apresentar indicadores de risco elevados, como capital de Basileia próximo ao limite mínimo, queda acentuada no índice e inadimplência muito acima da média. Além disso, o crescimento explosivo da carteira de crédito e o alto custo de captação aumentam a vulnerabilidade do banco.",
+ "87510475": {
+  "resumo": "Sicredi Rota das Terras aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 3 notícia(s) relevante(s) recente(s).",
   "pontos": [
    {
-    "texto": "Capital de Basileia de 10,9%, apenas 0,4 ponto percentual acima do mínimo exigido de 10,5%",
+    "texto": "Prejuízo em 12 meses (ROE de -15,0%)",
     "evidencias": [
-     "F1",
-     "F6"
+     "F1"
     ]
    },
    {
-    "texto": "Queda de 3,0 p.p. no índice de Basileia nos últimos 12 meses",
+    "texto": "Captação cresceu 35,9 p.p. a mais que a carteira de crédito em 12 meses",
     "evidencias": [
      "F2"
     ]
    },
    {
-    "texto": "Inadimplência de 11,6% da carteira, 3,6 vezes a mediana dos pares",
-    "evidencias": [
-     "F4",
-     "F11"
-    ]
-   },
-   {
-    "texto": "Rentabilidade da carteira de apenas 0,2x a mediana dos pares",
+    "texto": "Custo de captação de 18,2% ao ano, 1,5x a mediana dos pares",
     "evidencias": [
      "F3"
     ]
    },
    {
-    "texto": "Crescimento da carteira de crédito de 475% em 12 meses, indicando expansão agressiva",
+    "texto": "Basileia caiu 2,3 p.p. em 12 meses",
     "evidencias": [
-     "F8"
-    ]
-   },
-   {
-    "texto": "Custo de captação de 14,8% ao ano, elevado para o cenário atual",
-    "evidencias": [
-     "F9"
+     "F4"
     ]
    }
   ],
   "contradicoes": [],
-  "acompanhar": [
-   "Evolução do índice de Basileia no próximo trimestre",
-   "Variação da inadimplência e da taxa de juros de crédito",
-   "Acompanhamento da taxa de crescimento da carteira de crédito",
-   "Monitoramento do custo de captação e da liquidez imediata"
-  ],
-  "metodo": "ia",
-  "chave": "0c4bce185ab2",
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "3df53fe7e8f5",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Basileia de 10,9%, a menos de 1 p.p. do mínimo de 10,5%"
+    "texto": "Prejuízo em 12 meses (ROE de -15,0%)"
    },
    {
     "id": "F2",
-    "texto": "Basileia caiu 3,0 p.p. em 12 meses"
+    "texto": "Captação cresceu 35,9 p.p. a mais que a carteira de crédito em 12 meses"
    },
    {
     "id": "F3",
-    "texto": "Carteira rende 0,2x a mediana dos pares"
+    "texto": "Custo de captação de 18,2% ao ano, 1,5x a mediana dos pares"
    },
    {
     "id": "F4",
-    "texto": "Inadimplência de 11,6% da carteira, 3,6x a mediana dos pares"
+    "texto": "Basileia caiu 2,3 p.p. em 12 meses"
    },
    {
     "id": "F5",
-    "texto": "Combinação de indicadores atípica em relação a todo o sistema"
+    "texto": "73,2% da captação vem de depósitos a prazo (CDB)"
    },
    {
     "id": "F6",
-    "texto": "Índice de Basileia: 10,9% (balanço de jun/2026)"
+    "texto": "Inadimplência subiu 3,7 p.p. em 12 meses"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 74,4% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 14,2% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 475,0% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 29,2% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Custo de captação em 12 meses: 14,8% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: -6,7% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 23,6% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 18,2% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 11,6% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 24,8% (balanço de set/2026)"
    },
    {
     "id": "F12",
-    "texto": "ROE em 12 meses: 21,9% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [],
-  "anomes": 202606
- },
- "26563270": {
-  "resumo": "A cooperativa entra no radar de risco devido a um prejuízo expressivo, alto nível de inadimplência e queda no capital de proteção (Índice de Basileia). Adicionalmente, a instituição apresenta um nível de liquidez imediata bastante reduzido em relação aos seus pares.",
-  "pontos": [
-   {
-    "texto": "A instituição registra prejuízo recorrente, com ROE de -23,8%.",
-    "evidencias": [
-     "F1",
-     "F13"
-    ]
-   },
-   {
-    "texto": "A inadimplência atingiu 12,7% da carteira, sendo 3,9 vezes a mediana dos pares e registrando alta de 5,7 p.p. em 12 meses.",
-    "evidencias": [
-     "F5",
-     "F6",
-     "F12"
-    ]
-   },
-   {
-    "texto": "O Índice de Basileia caiu 3,8 p.p. em 12 meses, atingindo 11,5% e aproximando-se do limite mínimo exigido de 10,5%.",
-    "evidencias": [
-     "F2",
-     "F3",
-     "F7"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata da instituição é de apenas 0,1% da captação, patamar bem abaixo do observado em seus pares.",
-    "evidencias": [
-     "F4",
-     "F11"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Houve um crescimento de 19,0% na captação de recursos a um custo elevado de 14,7%, ao mesmo tempo em que a carteira de crédito encolheu 6,0%.",
-    "evidencias": [
-     "F8",
-     "F9",
-     "F10"
-    ]
-   },
-   {
-    "texto": "A forte elevação da inadimplência contrasta com obstáculos judiciais para a execução e recuperação de garantias de dívidas da cooperativa.",
-    "evidencias": [
-     "F5",
-     "F6",
-     "N1"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "A evolução do Índice de Basileia e o risco de desenquadramento regulatório.",
-   "A capacidade de recuperação de crédito e o comportamento da inadimplência nos próximos trimestres.",
-   "A reconstituição dos níveis de liquidez imediata diante do custo elevado de captação."
-  ],
-  "metodo": "ia",
-  "chave": "3a03ef687903",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Prejuízo em 12 meses (ROE de -23,8%)"
-   },
-   {
-    "id": "F2",
-    "texto": "Basileia de 11,5%, perto do mínimo de 10,5%"
-   },
-   {
-    "id": "F3",
-    "texto": "Basileia caiu 3,8 p.p. em 12 meses"
-   },
-   {
-    "id": "F4",
-    "texto": "Liquidez imediata de 0,1% da captação, bem abaixo dos pares"
-   },
-   {
-    "id": "F5",
-    "texto": "Inadimplência de 12,7% da carteira, 3,9x a mediana dos pares"
-   },
-   {
-    "id": "F6",
-    "texto": "Inadimplência subiu 5,7 p.p. em 12 meses"
-   },
-   {
-    "id": "F7",
-    "texto": "Índice de Basileia: 11,5% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da captação em 12 meses: 19,0% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Crescimento da carteira de crédito em 12 meses: -6,0% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Custo de captação em 12 meses: 14,7% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Liquidez imediata sobre a captação: 0,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 12,7% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 7,9% (balanço de set/2026)"
    },
    {
     "id": "F13",
-    "texto": "ROE em 12 meses: -23,8% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: -15,0% (balanço de set/2026)"
    }
   ],
   "noticias": [
    {
     "id": "N1",
-    "texto": "TJMT barra leilão de fazenda de 35 hectares em MT após disputa por dívida de R$ 1,2 milhão",
-    "data": "2026-12-10",
-    "fonte": "Caldeirão Político",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQjB0Q0lNMnZQSkp4aFR3UFhSY1RmSk14dDRqenlIZ2RiRFUyMzF0YXlMUnlCN203b1JNVDdXek1yYzdhM2xsT2JrWm5vaDRDbU95RUtWeEIyVUZBNUwxUDVxMk5uVkpNZ0s5T0dLTVNiNVRrMnZuSV9wOUoxOWh1UzZWVVZwQ3ZaUV8xUnVfNjZsQ3luUVlzcEtVREh3NE1MeDNuVnBCdkxTLWtYdVNRNlVjbDNNeVIycmFIQmZaa19sS0NtUlNLaGxyZjBDWXNhZW5XYmxn?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Campanha solidária do Sicredi mobiliza mais de R$ 1 milhão para apoiar a reconstrução de Tupanciretã",
+    "data": "2026-12-08",
+    "fonte": "Sicredi",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWm5IaVZpQUoxM3c4R3hGYjVnWlA3VDFMLTdnWXRfVVpsM01lQ2RXd25MWkRUX3VDbmJwRVhXZWRwaElWQ1dJRnpSeWI2eHI4dHhKZWM3cnZaYUVCVXR2ci1Femk3RTV1MlB3cFBINkx1OW5OQmhzNGlPVlFLMHIzek8tNHpNLUs4Vzd1Q2dPOC1HVDktVTdXTWFxekhjMWZ5MWkwWXFUTFdmMWN0azV0emtWc0RvY3BtVFpzUGtNXzhjTC04N1Rvckk2RzBvTmR2YlRuYVkwZTBHb2swN2JHcjF4emtKc1hSM1ozaEE5MXMxMTVIeTJoWUdCZWdWc0U?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Agência do Sicredi em Lagoa Grande tem novo gerente",
+    "data": "2026-11-25",
+    "fonte": "Correio Regional",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0gxeG9NTklmUDN1V0ZSYU9MWjEzUGlUY2x5aEt1cVhVTWRiaEhiWjkzUWFqTHphMVRwblpfRFdTeG03QnZOWVhuRjRUUmoyY1N2WlpUV3FLTHEyTXFBWG1kbWVBcXNOb0htczVWVUtqLVNTT3NNQ2Z0RWFmQTl6MVprUndyLUR1?oc=5",
+    "tipo": "Saída de executivos ou troca de auditor"
+   },
+   {
+    "id": "N3",
+    "texto": "Sicredi reforça mobilização em apoio a Tupanciretã e dobra valor de doações via Pix",
+    "data": "2026-11-25",
+    "fonte": "Sicredi",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQczRuZjB0WGtTTTJEVS1iMkFTU3dvMW9adC1pd3NrWldraTlFelZrN1hyeE13VHh0TVhJb19nbHFRcjlvYi1ueExYYkdvaFFNbEZVMjVfU0drdjdwc2NFd1VyQUxjRkpORVU4X0pIcEtLWTRlUWIwSXExTnc2WUJLVG5YRDBfSm04anE5NEJTOFpLb3BPbk9Za19WMTNYUkdhYlRGZzNQZlo1QWtzRHFqUWkwVG5MN0ktb3F1em1RR094YlRKbDlzbGk0alVSb2s2VFkwQk9FUDNObDFPSzVkU1dYT0wtaVQ5UkE?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
- "C0084882": {
-  "resumo": "O banco QI entrou no radar por apresentar um crescimento expressivo de captação descolado da carteira de crédito e uma combinação de indicadores considerada atípica frente ao sistema financeiro. Ao mesmo tempo, o balanço exibe liquidez imediata elevada, inadimplência baixa e rentabilidade expressiva, com custo de captação zerado. Enquanto os dados contábeis refletem essa estrutura incomum de liquidez e captação, as notícias recentes cobrem exclusivamente aportes de desenvolvimento voltados à tecnologia.",
+ "C0080556": {
+  "resumo": "Bofa Merrill Lynch aparece no radar por 4 sinal(is) nos dados públicos do Banco Central.",
   "pontos": [
    {
-    "texto": "A captação de recursos registrou expansão de 74,6% em 12 meses, crescendo 60,7 pontos percentuais acima da carteira de crédito, que avançou 13,9%.",
+    "texto": "Captação cresceu 59,2% em 12 meses",
     "evidencias": [
-     "F1",
-     "F2",
-     "F5",
-     "F6"
+     "F1"
     ]
    },
    {
-    "texto": "A instituição mantém 93,9% da captação alocada em liquidez imediata, índice de Basileia em 23,9% e inadimplência reduzida em 1,0%.",
+    "texto": "49,0% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)",
     "evidencias": [
-     "F4",
-     "F8",
-     "F9"
+     "F2"
     ]
    },
    {
-    "texto": "O banco apresenta ROE de 39,0% e custo de captação registrado em 0,0% nos últimos 12 meses, resultando em uma combinação de indicadores atípica no sistema financeiro.",
+    "texto": "Inadimplência de 10,4% da carteira, 4,2x a mediana dos pares",
     "evidencias": [
-     "F3",
-     "F7",
-     "F10"
+     "F3"
+    ]
+   },
+   {
+    "texto": "Carteira cresceu 37,6%, mas a receita de crédito só -22,5% — não condiz",
+    "evidencias": [
+     "F4"
     ]
    }
   ],
-  "contradicoes": [
-   {
-    "texto": "O noticiário dá visibilidade exclusiva à captação de R$ 200 milhões junto ao BNDES para projetos de IA e blockchain, omitindo a forte expansão de 74,6% na captação geral e o fato de a instituição operar com custo de captação reportado em 0,0% e 93,9% dos recursos retidos em liquidez imediata.",
-    "evidencias": [
-     "F1",
-     "F7",
-     "F8",
-     "N1",
-     "N2",
-     "N3",
-     "N4",
-     "N5",
-     "N6",
-     "N7",
-     "N8"
-    ]
-   },
-   {
-    "texto": "Apesar do forte crescimento da captação total, o volume não foi direcionado para a expansão de crédito, que cresceu apenas 13,9%, contrastando com o perfil de investimentos corporativos de grande porte divulgados na mídia.",
-    "evidencias": [
-     "F2",
-     "F6",
-     "N1",
-     "N7"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Evolução do custo de captação nos próximos balanços para verificar se permanece em 0,0%.",
-   "Destinação dos recursos em liquidez imediata (93,9%) e possível convergência para a carteira de crédito.",
-   "Reflexos contábeis e patrimoniais da liberação dos R$ 200 milhões aprovados pelo BNDES no balanço da instituição."
-  ],
-  "metodo": "ia",
-  "chave": "1c9b3bc8e2c8",
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "90d20b06455d",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Captação cresceu 74,6% em 12 meses"
+    "texto": "Captação cresceu 59,2% em 12 meses"
    },
    {
     "id": "F2",
-    "texto": "Captação cresceu 60,7 p.p. a mais que a carteira de crédito em 12 meses"
+    "texto": "49,0% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
+   },
+   {
+    "id": "F3",
+    "texto": "Inadimplência de 10,4% da carteira, 4,2x a mediana dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "Carteira cresceu 37,6%, mas a receita de crédito só -22,5% — não condiz"
+   },
+   {
+    "id": "F5",
+    "texto": "Inadimplência subiu 10,4 p.p. em 12 meses"
+   },
+   {
+    "id": "F6",
+    "texto": "Índice de Basileia: 24,9% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da captação em 12 meses: 59,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 37,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Custo de captação em 12 meses: 7,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Liquidez imediata sobre a captação: 10,8% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 10,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "ROE em 12 meses: 19,2% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [],
+  "anomes": 202609
+ },
+ "01635462": {
+  "resumo": "Unicred Premium Capital aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 3 notícia(s) relevante(s) recente(s).",
+  "pontos": [
+   {
+    "texto": "Captação cresceu 103,2% em 12 meses",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "Custo de captação de 15,5% ao ano, 1,3x a mediana dos pares",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Liquidez imediata de 0,3% da captação, bem abaixo dos pares",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "Ativo total cresceu 103,9% em 12 meses",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "265fa6aa907c",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 103,2% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Custo de captação de 15,5% ao ano, 1,3x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Liquidez imediata de 0,3% da captação, bem abaixo dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "Ativo total cresceu 103,9% em 12 meses"
+   },
+   {
+    "id": "F5",
+    "texto": "78,0% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F6",
+    "texto": "Índice de Basileia: 18,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da captação em 12 meses: 103,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 106,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Custo de captação em 12 meses: 15,5% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Liquidez imediata sobre a captação: 0,3% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 2,5% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "ROE em 12 meses: 3,6% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Prêmio SomosCoop RS reconhece cooperativas gaúchas por excelência em gestão",
+    "data": "2026-11-20",
+    "fonte": "MundoCoop",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFVfa3k0YVVaSHJhd2V4R2RER29TekxsdnFhR2hFQm5ockxCUHpHaWp0MjgzUDVhU05YY0R2enk1VEpjcjVqSmE2NkFfZHZ6TU8wSk1OMHV0ZzBzemZhejBrYTBXcDBqNDdHcE5GcFN6a0dSeFprVTVwdjJwbmZ4ZDdIT1VtdHZZbW4yOEFsLXYtbDZrZW9vRkxmLTk2LVRHbVFZUWtlUlcyNnhXWmwwbFZ3?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Prêmio SomosCoop reconhece excelência de cooperativas gaúchas",
+    "data": "2026-11-17",
+    "fonte": "Correio do Povo",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRmF6ajVpU09oMERzdkJ0cmg1cnlrbl8xbFlCSk1NMmp3aFdLUmtfc2ZUbmY0STRkOHN3MkpRM0QzcXFHVURpenlwYXVMSHdCekJncEdfd1ZTYWpzWHRSVFJKS0RRd3ZjUmcwTmpmSGhBSGdtRVRrbnVuVXRoTHNUUThfZ3d0NkVrWXNXNXlFTV9hS1BhU3g4QTVLR2h5WG5ucTgzQlZCRkZ2WHpFZGg2QzJidGp1NW40VmQyekRvdi1xYk4yS0E?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
+    "texto": "Prêmio SomosCoop RS reconhece 16 cooperativas pela gestão",
+    "data": "2026-11-17",
+    "fonte": "Expansão",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZkZtdXowbV9yMG9JRnVuX081a2Z2R3Q1QmdQYlVFb1RMU3Y2eG5iQ3lBRTNaeklpSUJJX2M0OUJiN1hYV2wzc1NXa1ItVmZhSWhDSzc0RVZ0TTJOcXgydkV4Wkd4NnVCSHZGbm9ONmY5Z25HNGt0elQ4Um1uOF9SQVN6SVA?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0084686": {
+  "resumo": "Stone aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 8 notícia(s) relevante(s) recente(s).",
+  "pontos": [
+   {
+    "texto": "Custo de captação de 17,1% ao ano, 1,6x a mediana dos pares",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "88,2% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Basileia caiu 4,0 p.p. em 12 meses",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "Índice de Basileia: 13,7% (balanço de set/2026)",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "259ac03a4a6e",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Custo de captação de 17,1% ao ano, 1,6x a mediana dos pares"
+   },
+   {
+    "id": "F2",
+    "texto": "88,2% do ativo fora de caixa, títulos, crédito e cartão (ativos de difícil avaliação)"
+   },
+   {
+    "id": "F3",
+    "texto": "Basileia caiu 4,0 p.p. em 12 meses"
+   },
+   {
+    "id": "F4",
+    "texto": "Índice de Basileia: 13,7% (balanço de set/2026)"
+   },
+   {
+    "id": "F5",
+    "texto": "Crescimento da captação em 12 meses: 20,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 75,9% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Custo de captação em 12 meses: 17,1% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Liquidez imediata sobre a captação: 7,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,3% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "ROE em 12 meses: 43,9% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Trabalhadores do grupo Stone aprovam ACT 2026/2027",
+    "data": "2026-12-09",
+    "fonte": "SINDPD",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNlEzV0JxMkE5MTVmSTNZOGk4VjlnWDluRWpuRFdrQVlBNS1OZ0R1MWUwQ1pFb09ZSnhJVS02dzBiQy1zOXZRM0xJX2RBcENSZU8tRThZblQ0aUxrQXNRc2lZTWhyeWp1MHJwVXlSeVVDUENZNDZiMjZDdE1rYVRMb0pB?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Linvo, de Florianópolis, vence categoria Maior Crescimento Revelação no Stone Partner Program 2026",
+    "data": "2026-12-09",
+    "fonte": "Deolhonailha",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlV6aUdad2Jycy01c2Y3TnBjeGRidC1oUTcxTDd2VkQ3OGk5ZWpUSnN6WDRDa0NtTk12end5dzl0TEdRQnJIZ0NiTVhxbjJ5aFNmZk5IV3AxSDZUTE5XanRYVXFORFhlaENBY29ZN1E3U09ibnFmTDJTakFZNG9DaDNJdWtOc2tvcGQ0Sl9BR01zU1MyeGRwQ29Wcy1qVXZPRjFJT05pLWkydTVLc0FSUzQzQkRHV2UzTlhMY0I2MnBiQWJDVmQ4TGdR?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
+    "texto": "Lucro das Fintechs e Bancos Digitais no 3T26 Atinge R$ 9,16 Bilhões, Mas Crescimento Enfrenta Desafios e Atrasos nos Pagamentos.",
+    "data": "2026-11-30",
+    "fonte": "Repórter Maceió",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMVd5b3ExNEFHbFBSaGRnNVZJTk1QOU53VW9hdHJLZjVESm0tOEE2UE5BRV9pdllnQV9HOEloM1F1U3VvbXBicDd1c1hHVG50b2o0QldZZElfaEtzWkotWHVBS3VFa2ZOTENQZ2VoSzVqQm9HellFUXlsaWM4X1FQRG1XR0tEZjc0RjJuMkk1QWo0Rm02allnX3pMZ0l2Si1vMk5sZ3EzbnNsM08wRHpOZG1LdFBwZWtUeWRaSXoybG1QTDFJZGpRdjJoVldwdVlxNHNuVlJaSlk4X3VIb1hjUFJYYW56UTVlemNZ?oc=5",
+    "tipo": "Atraso em pagamentos, resgates ou CDBs"
+   },
+   {
+    "id": "N4",
+    "texto": "Fintechs lucram R$ 9,16 bi no 3T26, mas calote avança nos balanços",
+    "data": "2026-11-30",
+    "fonte": "Finsiders Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmRLNF9kMDNvclNteklsUjRkdE03cS12WWNfVGpuS3RDSUNwZjVVQkdZWk5UX29ULXNlYXphd3dVMHNmcmF4Q2gtUG5xaEJNdUJSbkprQ1dCSFlmbFpYZjFqRlhIUVJxZ0FINXRwQm96QzhDc04tRVJFenlvYk15SXltZWt5ZV9jOC1IVnhpWlFNdDZObDdyVWJNektfcHN2VVRPTXQ3VHBMZk5taV83UU9XaDJES1BKRlhj?oc=5",
+    "tipo": "Atraso em pagamentos, resgates ou CDBs"
+   },
+   {
+    "id": "N5",
+    "texto": "Visa amplia testes de comércio agêntico com adquirentes e lojistas na América Latina - E-Commerce Brasil",
+    "data": "2026-11-20",
+    "fonte": "E-Commerce Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVkhSQmVjeW0yRkUwekVtbmxyZGdtZjN3ZDZqSWNKMEFaazVqZ1JFRjRSSzNBQTBsX3VyTXRiTFNFU196Xy1vZ2pFS2VGbFU2Zy1vNU9YNFpEOThhcUF2dHpHYlF1RGhpNE5zUTBlNjZIajliNjhEeWRHVXFzQ3Y5cGdiOVM4bEln?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N6",
+    "texto": "Stone Revê Projeções e Admite Dificuldades em Meio a Aumento da Inadimplência e Queda de Receita; Mercado Fica Cauteloso com o Futuro da Empresa",
+    "data": "2026-11-19",
+    "fonte": "Repórter Maceió",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQY2FScndDUzAzaGRhRWVqMVhXQnAtOS1mYzFuTTJnZWNGMDdZMWZXSmlSWF9YckRPdU05czJ3ai10RldCWkhyVldWcUpQbnZ3Sk04aU9WUm5pUWc5czRDVkFjTlBhdmdwMHNqOHFmZGt3dE1KVEUzczktZ3Z1cUZHMUE0R0lYV3JCY2oxeEh1NnhqcUJySE1IdEp0WjdUZmhPR0JwTVk2UTNGNzFnaVpfTHNyZWlDcVlnY2VqdW9mMWhfdW55YWdpQ29MZnI0YnoxYng5QzBERnFIVEZoQ2wzejJNQnR2U04zM0VLdXRyREVUUDhWZVVuUklYbzdkdkxJMXByR1hXdkZDUQ?oc=5",
+    "tipo": "Prejuízo ou resultado ruim"
+   },
+   {
+    "id": "N7",
+    "texto": "Nem a Stone sabe o que esperar da Stone em 2027",
+    "data": "2026-11-19",
+    "fonte": "Finsiders Brasil",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGNsLW40V196SU1BUUlOTWp0UnEyRTVYOU9rWkxNMnk5eEROYVBBejZfZWhoWWUwZ1hrSnR2cURHSWYtVEpMQzZsOG9GMkJRQU9oZXdBSkIzWHRuSVBOYkNZRTFXMk12dmYtV2JUVmNELUlPQ1VTMFczX3NyZjBUSFZvSzFiZVNNMEpDMC1ya2FFZi1rdGxpVndrVmduQlMtdG1Qb2Z3?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N8",
+    "texto": "Visa abre testes de compra por IA a Cielo, Stone e Rede",
+    "data": "2026-11-19",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM3FER0JpLWZPR0RJU3hEYW1uVXJIa2s5ME56aC1tUVpzeTNRSV9PX0ZZUWhFdUZCNzZIWHpqdjFmVmJoa2k3TmNUOUZacXBvRUtId1ZxN1hhUXFjbzBsMjNWRVA2THNOX1Zvbnc4QzdQZXVJ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0084882": {
+  "resumo": "QI aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 8 notícia(s) relevante(s) recente(s).",
+  "pontos": [
+   {
+    "texto": "Captação cresceu 52,3% em 12 meses",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "Carteira cresceu 181,0%, mas a receita de crédito só 86,8% — não condiz",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Combinação de indicadores atípica em relação a todo o sistema",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "Índice de Basileia: 19,3% (balanço de set/2026)",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "7b3f86d4c471",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 52,3% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Carteira cresceu 181,0%, mas a receita de crédito só 86,8% — não condiz"
    },
    {
     "id": "F3",
@@ -2380,31 +2731,31 @@
    },
    {
     "id": "F4",
-    "texto": "Índice de Basileia: 23,9% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 19,3% (balanço de set/2026)"
    },
    {
     "id": "F5",
-    "texto": "Crescimento da captação em 12 meses: 74,6% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 52,3% (balanço de set/2026)"
    },
    {
     "id": "F6",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 13,9% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 181,0% (balanço de set/2026)"
    },
    {
     "id": "F7",
-    "texto": "Custo de captação em 12 meses: 0,0% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 0,0% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Liquidez imediata sobre a captação: 93,9% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 93,3% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 1,0% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,8% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "ROE em 12 meses: 39,0% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: 37,7% (balanço de set/2026)"
    }
   ],
   "noticias": [
@@ -2473,218 +2824,344 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
- "C0081421": {
-  "resumo": "O banco aparece no radar por apresentar indicadores de capital, rentabilidade e qualidade de crédito muito abaixo dos padrões de segurança. Além disso, há queda acentuada na captação e na carteira de crédito, com custos de captação elevados. Não há notícias que confirmem ou expliquem esses números, o que aumenta a incerteza.",
+ "C0081256": {
+  "resumo": "Andbank aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 2 notícia(s) relevante(s) recente(s).",
   "pontos": [
    {
-    "texto": "Índice de Basileia de 9,1%, inferior ao mínimo exigido de 10,5%",
+    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%",
     "evidencias": [
      "F1"
     ]
    },
    {
-    "texto": "Queda de 5,2 pontos percentuais no Índice de Basileia em 12 meses",
+    "texto": "Prejuízo em 12 meses (ROE de -11,6%)",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares",
     "evidencias": [
      "F3"
     ]
    },
    {
-    "texto": "ROE negativo de -34,7% no último ano",
+    "texto": "82,2% da captação vem de depósitos a prazo (CDB)",
     "evidencias": [
-     "F2",
-     "F11"
-    ]
-   },
-   {
-    "texto": "Inadimplência subiu 3,2 p.p. e está em 6,7% da carteira",
-    "evidencias": [
-     "F4",
-     "F10"
-    ]
-   },
-   {
-    "texto": "Captação diminuiu 9,4% e a carteira de crédito recuou 13,6% em 12 meses",
-    "evidencias": [
-     "F6",
-     "F7"
-    ]
-   },
-   {
-    "texto": "Custo de captação elevado (8,1%) e liquidez imediata baixa (4,4%)",
-    "evidencias": [
-     "F8",
-     "F9"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Não há notícias que abordem ou justifiquem a deterioração dos indicadores de capital, rentabilidade e inadimplência",
-    "evidencias": [
-     "F1",
-     "F2",
      "F4"
     ]
    }
   ],
-  "acompanhar": [
-   "Evolução do Índice de Basileia no próximo trimestre",
-   "Recuperação ou aprofundamento do ROE negativo",
-   "Variação da inadimplência e da taxa de juros de captação",
-   "Níveis de liquidez imediata sobre a captação"
-  ],
-  "metodo": "ia",
-  "chave": "a37e52ba4472",
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "11add1f863c0",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Basileia de 9,1%, abaixo do mínimo de 10,5%"
+    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%"
    },
    {
     "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -34,7%)"
+    "texto": "Prejuízo em 12 meses (ROE de -11,6%)"
    },
    {
     "id": "F3",
-    "texto": "Basileia caiu 5,2 p.p. em 12 meses"
+    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares"
    },
    {
     "id": "F4",
+    "texto": "82,2% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F5",
+    "texto": "Índice de Basileia: 11,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da captação em 12 meses: 30,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 19,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Custo de captação em 12 meses: 15,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Liquidez imediata sobre a captação: 11,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 5,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "ROE em 12 meses: -11,6% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Gestivalue Capital de Andbank WM ultrapassa os 52 milhões de patrimônio",
+    "data": "2026-12-09",
+    "fonte": "Demócrata",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUdIBswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Banco de gestão de fortunas vai oferecer planejamento a jogadores de futebol",
+    "data": "2026-11-16",
+    "fonte": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWFpcGo4N0hzbHh0bXJZRjQ4STlucVB2dklja0s1N2dfaHN2c192akh1MVpBRXhrcmx5VkdiVy1ReHlZVTh3QVVCTXZ6dWN4bjhIeTdGYXllandvWVhtRHBFN1BzMTdZZ0lqRldQR1RUNFNkSlFWbjM1NTI5eENrUU12TjlPOVl5NE5PSzlsaXBNbXhQXzZEdVRJMTNGdE5XV3pndlBvVmd6TGNBeHd3QmhEUlQ5Z0xobUJSb1owdFZLZnFvU1ppQl9DOXVraG9VRkQtN2ExM0xEVE80ejRjdGQ5c1NyWDR0QW1qMzQ2VVl0YU1r?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0084703": {
+  "resumo": "Realize aparece no radar por 4 sinal(is) nos dados públicos do Banco Central.",
+  "pontos": [
+   {
+    "texto": "Captação cresceu 57,7% em 12 meses",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "Inadimplência de 31,0% da carteira, 9,8x a mediana dos pares",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Captação cresceu 50,8 p.p. a mais que a carteira de crédito em 12 meses",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "Basileia caiu 5,1 p.p. em 12 meses",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "6207ffb0260d",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 57,7% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Inadimplência de 31,0% da carteira, 9,8x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Captação cresceu 50,8 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F4",
+    "texto": "Basileia caiu 5,1 p.p. em 12 meses"
+   },
+   {
+    "id": "F5",
     "texto": "Inadimplência subiu 3,2 p.p. em 12 meses"
    },
    {
-    "id": "F5",
-    "texto": "Índice de Basileia: 9,1% (balanço de jun/2026)"
-   },
-   {
     "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: -9,4% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 17,5% (balanço de set/2026)"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: -13,6% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 57,7% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Custo de captação em 12 meses: 8,1% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 6,9% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 4,4% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 13,6% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 6,7% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 28,5% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "ROE em 12 meses: -34,7% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 31,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "ROE em 12 meses: 12,9% (balanço de set/2026)"
    }
   ],
   "noticias": [],
-  "anomes": 202606
+  "anomes": 202609
  },
- "C0081012": {
-  "resumo": "O Ouribank figura no radar devido ao expressivo descompasso entre a forte alta em sua captação e o avanço tímido da carteira de crédito, somado a um retorno sobre o patrimônio (ROE) atipicamente elevado. O banco sustenta um índice de Basileia confortável e liquidez imediata relevante, mas concentra a maior parte de suas captações em CDBs com custo de dois dígitos. As movimentações divulgadas na mídia apontam para atuação em transações imobiliárias de grande porte, enquanto a atividade tradicional de crédito permanece praticamente estável.",
+ "33022690": {
+  "resumo": "Sicredi Biomas aparece no radar por 4 sinal(is) nos dados públicos do Banco Central.",
   "pontos": [
    {
-    "texto": "A captação cresceu 125,2% em 12 meses, superando o crescimento da carteira de crédito em 124,0 pontos percentuais, já que o crédito expandiu apenas 1,2%.",
+    "texto": "Basileia de 9,9%, abaixo do mínimo de 10,5%",
     "evidencias": [
-     "F1",
-     "F2",
-     "F6",
-     "F7"
+     "F1"
     ]
    },
    {
-    "texto": "A estrutura de funding é concentrada em depósitos a prazo (CDB), que respondem por 82,1% do total, exigindo um custo de captação de 13,8% em 12 meses.",
+    "texto": "Prejuízo em 12 meses (ROE de -60,5%)",
     "evidencias": [
-     "F4",
-     "F8"
+     "F2"
     ]
    },
    {
-    "texto": "A instituição apresenta solidez prudencial com Índice de Basileia de 17,6%, liquidez imediata de 31,1% sobre a captação e ROE reportado de 83,1%, enquanto a inadimplência acima de 15 dias atingiu 4,9%.",
+    "texto": "Basileia caiu 5,8 p.p. em 12 meses",
     "evidencias": [
-     "F5",
-     "F9",
-     "F10",
-     "F11"
+     "F3"
+    ]
+   },
+   {
+    "texto": "Índice de Basileia: 9,9% (balanço de set/2026)",
+    "evidencias": [
+     "F4"
     ]
    }
   ],
-  "contradicoes": [
-   {
-    "texto": "A captação e o ativo total cresceram de forma acelerada (125,2% e 64,6%), mas a concessão de crédito convencional ficou estagnada em 1,2%, contrastando com notícias de envolvimento em negócios de grande porte, como a negociação imobiliária de R$ 490 milhões.",
-    "evidencias": [
-     "F1",
-     "F3",
-     "F7",
-     "N1"
-    ]
-   },
-   {
-    "texto": "O custo de captação é de 13,8% e a carteira de crédito quase não cresceu (1,2%), o que teoricamente pressionaria a margem financeira tradicional, mas o ROE alcançou 83,1%, indicando fontes de rentabilidade alheias ao crédito bancário padrão.",
-    "evidencias": [
-     "F7",
-     "F8",
-     "F11"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "A alocação dos recursos captados via CDBs diante do baixo crescimento da carteira de crédito tradicional.",
-   "A sustentabilidade do ROE de 83,1% frente ao custo de captação de 13,8% e à taxa de inadimplência de 4,9%.",
-   "Os reflexos no balanço de transações estruturadas e imobiliárias mencionadas pelo mercado."
-  ],
-  "metodo": "ia",
-  "chave": "0bd2bdeb24d3",
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "2798ae45d7dc",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Captação cresceu 125,2% em 12 meses"
+    "texto": "Basileia de 9,9%, abaixo do mínimo de 10,5%"
    },
    {
     "id": "F2",
-    "texto": "Captação cresceu 124,0 p.p. a mais que a carteira de crédito em 12 meses"
+    "texto": "Prejuízo em 12 meses (ROE de -60,5%)"
    },
    {
     "id": "F3",
-    "texto": "Ativo total cresceu 64,6% em 12 meses"
+    "texto": "Basileia caiu 5,8 p.p. em 12 meses"
    },
    {
     "id": "F4",
-    "texto": "82,1% da captação vem de depósitos a prazo (CDB)"
+    "texto": "Índice de Basileia: 9,9% (balanço de set/2026)"
    },
    {
     "id": "F5",
-    "texto": "Índice de Basileia: 17,6% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 20,7% (balanço de set/2026)"
    },
    {
     "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: 125,2% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 7,4% (balanço de set/2026)"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 1,2% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 12,8% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Custo de captação em 12 meses: 13,8% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 4,7% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 31,1% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 7,2% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 4,9% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: -60,5% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [],
+  "anomes": 202609
+ },
+ "C0081012": {
+  "resumo": "Ouribank aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 3 notícia(s) relevante(s) recente(s).",
+  "pontos": [
+   {
+    "texto": "Captação cresceu 68,6% em 12 meses",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "Captação cresceu 32,1 p.p. a mais que a carteira de crédito em 12 meses",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Carteira cresceu 36,5%, mas a receita de crédito só 3,3% — não condiz",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "82,9% da captação vem de depósitos a prazo (CDB)",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "c20c9c1e47cc",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 68,6% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Captação cresceu 32,1 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F3",
+    "texto": "Carteira cresceu 36,5%, mas a receita de crédito só 3,3% — não condiz"
+   },
+   {
+    "id": "F4",
+    "texto": "82,9% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F5",
+    "texto": "Índice de Basileia: 16,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da captação em 12 meses: 68,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 36,5% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Custo de captação em 12 meses: 13,3% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Liquidez imediata sobre a captação: 30,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 4,6% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "ROE em 12 meses: 83,1% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: 83,4% (balanço de set/2026)"
    }
   ],
   "noticias": [
@@ -2713,117 +3190,84 @@
     "tipo": "Atraso em pagamentos, resgates ou CDBs"
    }
   ],
-  "anomes": 202606
+  "anomes": 202609
  },
  "C0088022": {
-  "resumo": "O PicPay aparece no radar por apresentar inadimplência muito acima da média, crescimento acelerado da carteira de crédito e liquidez imediata extremamente baixa, além de custo de captação elevado e forte dependência de depósitos a prazo que aumentam sua vulnerabilidade financeira.",
+  "resumo": "PicPay aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 8 notícia(s) relevante(s) recente(s).",
   "pontos": [
    {
-    "texto": "Inadimplência de 9,1% é 4,1 vezes a mediana dos pares, indicando risco de crédito elevado",
+    "texto": "Liquidez imediata de 1,2% da captação, bem abaixo dos pares",
     "evidencias": [
      "F1"
     ]
    },
    {
-    "texto": "Crescimento da carteira de crédito de 98,2% em 12 meses supera o crescimento da captação (43,9%), pressionando a qualidade da carteira",
+    "texto": "Inadimplência de 9,4% da carteira, 3,8x a mediana dos pares",
     "evidencias": [
-     "F7",
-     "F6"
+     "F2"
     ]
    },
    {
-    "texto": "Liquidez imediata de apenas 1,9% da captação demonstra fragilidade para atender saques inesperados",
-    "evidencias": [
-     "F2",
-     "F9"
-    ]
-   },
-   {
-    "texto": "Custo de captação de 12,7% é alto comparado ao padrão do setor, reduzindo margem de lucro",
-    "evidencias": [
-     "F8"
-    ]
-   },
-   {
-    "texto": "Dependência de depósitos a prazo (93,7% da captação) limita a flexibilidade de recursos de curto prazo",
+    "texto": "88,3% da captação vem de depósitos a prazo (CDB)",
     "evidencias": [
      "F3"
     ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Apesar da alta inadimplência e baixa liquidez, as notícias (N3,N4,N5,N7,N8) anunciam expansão de crédito para adolescentes, o que não condiz com o cenário de risco de crédito",
-    "evidencias": [
-     "F1",
-     "F4",
-     "N3",
-     "N4",
-     "N5",
-     "N7",
-     "N8"
-    ]
    },
    {
-    "texto": "A notícia N1 sobre o ex‑CEO assumindo conselho da Tupy não tem relação com os indicadores de risco bancário apresentados",
+    "texto": "Inadimplência subiu 5,8 p.p. em 12 meses",
     "evidencias": [
-     "F5",
-     "N1"
+     "F4"
     ]
    }
   ],
-  "acompanhar": [
-   "Evolução da inadimplência nos próximos relatórios trimestrais",
-   "Nível de liquidez imediata e cobertura de saques",
-   "Custo de captação e participação de depósitos à vista",
-   "Desempenho da nova linha de cartões para jovens"
-  ],
-  "metodo": "ia",
-  "chave": "916dbb5d9246",
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "2d1589bd3b6d",
   "fatos": [
    {
     "id": "F1",
-    "texto": "Inadimplência de 9,1% da carteira, 4,1x a mediana dos pares"
+    "texto": "Liquidez imediata de 1,2% da captação, bem abaixo dos pares"
    },
    {
     "id": "F2",
-    "texto": "Liquidez imediata de 1,9% da captação, bem abaixo dos pares"
+    "texto": "Inadimplência de 9,4% da carteira, 3,8x a mediana dos pares"
    },
    {
     "id": "F3",
-    "texto": "93,7% da captação vem de depósitos a prazo (CDB)"
+    "texto": "88,3% da captação vem de depósitos a prazo (CDB)"
    },
    {
     "id": "F4",
-    "texto": "Inadimplência subiu 5,6 p.p. em 12 meses"
+    "texto": "Inadimplência subiu 5,8 p.p. em 12 meses"
    },
    {
     "id": "F5",
-    "texto": "Índice de Basileia: 15,9% (balanço de jun/2026)"
+    "texto": "Índice de Basileia: 13,4% (balanço de set/2026)"
    },
    {
     "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: 43,9% (balanço de jun/2026)"
+    "texto": "Crescimento da captação em 12 meses: 49,1% (balanço de set/2026)"
    },
    {
     "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 98,2% (balanço de jun/2026)"
+    "texto": "Crescimento da carteira de crédito em 12 meses: 81,0% (balanço de set/2026)"
    },
    {
     "id": "F8",
-    "texto": "Custo de captação em 12 meses: 12,7% (balanço de jun/2026)"
+    "texto": "Custo de captação em 12 meses: 12,0% (balanço de set/2026)"
    },
    {
     "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 1,9% (balanço de jun/2026)"
+    "texto": "Liquidez imediata sobre a captação: 1,2% (balanço de set/2026)"
    },
    {
     "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 9,1% (balanço de jun/2026)"
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 9,4% (balanço de set/2026)"
    },
    {
     "id": "F11",
-    "texto": "ROE em 12 meses: 23,4% (balanço de jun/2026)"
+    "texto": "ROE em 12 meses: 23,5% (balanço de set/2026)"
    }
   ],
   "noticias": [
@@ -2892,382 +3336,6 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
-  "anomes": 202606
- },
- "C0081256": {
-  "resumo": "O Andbank chama a atenção por registrar prejuízo com ROE de -16,1% e ter o seu Índice de Basileia reduzido para 12,2%, aproximando-se do mínimo exigido. Ao mesmo tempo, o banco apresentou um forte crescimento na captação de recursos e na carteira de crédito. Essa combinação de crescimento com resultado negativo exige monitoramento dos níveis de capital e rentabilidade.",
-  "pontos": [
-   {
-    "texto": "Registro de prejuízo nos últimos 12 meses, com ROE de -16,1%.",
-    "evidencias": [
-     "F2",
-     "F12"
-    ]
-   },
-   {
-    "texto": "O Índice de Basileia caiu 2,2 p.p. em 12 meses, situando-se em 12,2%, próximo do limite mínimo de 10,5%.",
-    "evidencias": [
-     "F3",
-     "F4",
-     "F6"
-    ]
-   },
-   {
-    "texto": "Forte ritmo de expansão com crescimento de 55,3% na captação e de 41,4% na carteira de crédito, enquanto o custo de captação atingiu 15,3%.",
-    "evidencias": [
-     "F1",
-     "F7",
-     "F8",
-     "F9"
-    ]
-   },
-   {
-    "texto": "Elevada concentração da captação em depósitos a prazo (CDB), correspondendo a 82,5% do total.",
-    "evidencias": [
-     "F5"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Enquanto as notícias relatam a expansão dos negócios com gestão de fortunas, superação de R$ 52 milhões de patrimônio e novos serviços para atletas, os dados financeiros apontam resultado negativo (ROE de -16,1%) e queda no Índice de Basileia.",
-    "evidencias": [
-     "F2",
-     "F4",
-     "F12",
-     "N1",
-     "N2"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "A trajetória do Índice de Basileia e eventual necessidade de aporte de capital.",
-   "A recuperação da rentabilidade (ROE) para interromper o ciclo de prejuízos.",
-   "O comportamento da inadimplência (4,6%) diante do forte crescimento da carteira de crédito."
-  ],
-  "metodo": "ia",
-  "chave": "0f7528b237af",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Captação cresceu 55,3% em 12 meses"
-   },
-   {
-    "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -16,1%)"
-   },
-   {
-    "id": "F3",
-    "texto": "Basileia de 12,2%, perto do mínimo de 10,5%"
-   },
-   {
-    "id": "F4",
-    "texto": "Basileia caiu 2,2 p.p. em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "82,5% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F6",
-    "texto": "Índice de Basileia: 12,2% (balanço de jun/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 55,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 41,4% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Custo de captação em 12 meses: 15,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 15,8% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 4,6% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "ROE em 12 meses: -16,1% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Gestivalue Capital de Andbank WM ultrapassa os 52 milhões de patrimônio",
-    "data": "2026-12-09",
-    "fonte": "Demócrata",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUdIBswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N2",
-    "texto": "Banco de gestão de fortunas vai oferecer planejamento a jogadores de futebol",
-    "data": "2026-11-16",
-    "fonte": "Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWFpcGo4N0hzbHh0bXJZRjQ4STlucVB2dklja0s1N2dfaHN2c192akh1MVpBRXhrcmx5VkdiVy1ReHlZVTh3QVVCTXZ6dWN4bjhIeTdGYXllandvWVhtRHBFN1BzMTdZZ0lqRldQR1RUNFNkSlFWbjM1NTI5eENrUU12TjlPOVl5NE5PSzlsaXBNbXhQXzZEdVRJMTNGdE5XV3pndlBvVmd6TGNBeHd3QmhEUlQ5Z0xobUJSb1owdFZLZnFvU1ppQl9DOXVraG9VRkQtN2ExM0xEVE80ejRjdGQ5c1NyWDR0QW1qMzQ2VVl0YU1r?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   }
-  ],
-  "anomes": 202606
- },
- "C0086608": {
-  "resumo": "O ASA está no radar por apresentar rentabilidade negativa, indicadores de Basileia próximos ao limite mínimo e crescimento desproporcional da carteira de crédito, além de sinais de inconsistência nos números. As notícias recentes não explicam nem justificam esses desequilíbrios.",
-  "pontos": [
-   {
-    "texto": "Rentabilidade muito baixa, com ROE de -56,2% nos últimos 12 meses, indicando perdas significativas.",
-    "evidencias": [
-     "F1",
-     "F12"
-    ]
-   },
-   {
-    "texto": "Índice de Basileia em 12,1%, próximo ao mínimo regulatório de 10,5% e com queda de 41,3 pontos percentuais no último ano, sinalizando fragilidade de capital.",
-    "evidencias": [
-     "F2",
-     "F4",
-     "F6"
-    ]
-   },
-   {
-    "texto": "Crescimento extraordinário da captação (2175,1%) e da carteira de crédito (202561,6%) em 12 meses, muito acima da média do sistema e considerado atípico.",
-    "evidencias": [
-     "F7",
-     "F8",
-     "F5"
-    ]
-   },
-   {
-    "texto": "Liquidez imediata sobre a captação em 11,5% e inadimplência baixa (0,2%), mas o custo de captação de 6,4% pode comprometer a margem em cenário de alta expansão.",
-    "evidencias": [
-     "F9",
-     "F10",
-     "F11"
-    ]
-   },
-   {
-    "texto": "Notícia N1 indica possibilidade de novos reforços de capital, o que pode melhorar a posição de Basileia e a rentabilidade futura.",
-    "evidencias": [
-     "N1"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Fato F3 aponta que o crescimento da carteira de crédito (202561,6%) não condiz com o aumento da receita de crédito (3757,8%), sugerindo inconsistência nos relatórios.",
-    "evidencias": [
-     "F3"
-    ]
-   },
-   {
-    "texto": "Notícia N2 sobre a contratação de um fisiologista para melhorar desempenho de atletas não tem relação com as atividades bancárias, indicando desconexão entre comunicação e realidade operacional.",
-    "evidencias": [
-     "N2"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Evolução do ROE nos próximos trimestres",
-   "Cobertura de Basileia e eventuais reforços de capital",
-   "Validação dos números de crescimento da carteira e da receita de crédito",
-   "Impacto do custo de captação sobre a margem líquida"
-  ],
-  "metodo": "ia",
-  "chave": "841dd03bc8fd",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Prejuízo em 12 meses (ROE de -56,2%)"
-   },
-   {
-    "id": "F2",
-    "texto": "Basileia de 12,1%, perto do mínimo de 10,5%"
-   },
-   {
-    "id": "F3",
-    "texto": "Carteira cresceu 202561,6%, mas a receita de crédito só 3757,8% — não condiz"
-   },
-   {
-    "id": "F4",
-    "texto": "Basileia caiu 41,3 p.p. em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "Combinação de indicadores atípica em relação a todo o sistema"
-   },
-   {
-    "id": "F6",
-    "texto": "Índice de Basileia: 12,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 2175,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 202561,6% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Custo de captação em 12 meses: 6,4% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 11,5% (balanço de jun/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,2% (balanço de jun/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "ROE em 12 meses: -56,2% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Confira os Detalhes dos Possiveis Novos Reforços do ASA",
-    "data": "2026-11-26",
-    "fonte": "Portal NN1",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oWlhrTEl2UmR4VVVxYnotc3RpNkVJUklidF9wWlVuRFNzUmY4Z2ZKVktvc2xTWDVUQjlGRXB5alJXa1F4NDZTTmU2Tk03dw?oc=5",
-    "tipo": "Outro assunto"
-   },
-   {
-    "id": "N2",
-    "texto": "ASA Contrata Fisiologista Flávio Freire para Impulsionar Desempenho de Atletas Rumo à Temporada 2027 e Fortalecer a Equipe Multiprofissional",
-    "data": "2026-11-25",
-    "fonte": "Repórter Maceió",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbWJ5YjJPMTgwU2ZiV3ZDbzU1Nk5XQW4tWjV3T2x6NFQ5QUUyYTNpckEzb3FQQnRCQ0xiZ0g1ZVFXZ0x2VUlpS0FybF9adEpmaElrZmhhemZNUUdLSEVtNUdHbzhMNnl2SkRPVWpUaXpybXVLM0s4Q1MwYmhPNjcwLXVnSnZhR1pKNE9UZ3hnZ1RiSmxrRlk4bWd0WWx1TThjVU11RDJ5VlBtRXZNdl9BekZqYll3Y0dLNkpibjd2MTRvdmsxRHVCUnpoV2JnLUZ4anh6UGdwZEVNbkx1RXVFYWpveF9tVWRXTlNmM1V6cG5fa1JtLWNsN2wwVEZseTVL?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   }
-  ],
-  "anomes": 202606
- },
- "C0084480": {
-  "resumo": "O banco BBC apresenta indicadores de risco financeiro preocupantes, como Basileia próximo ao limite mínimo, liquidez imediata muito baixa e rentabilidade reduzida. Ao mesmo tempo, as notícias trazem questões reputacionais que não se refletem nos indicadores de inadimplência ou performance financeira.",
-  "pontos": [
-   {
-    "texto": "O Índice de Basileia está em 11,3%, apenas 0,8 ponto percentual acima do mínimo exigido de 10,5%",
-    "evidencias": [
-     "F1",
-     "F4"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata corresponde a apenas 1,1% da captação, muito inferior ao padrão dos pares",
-    "evidencias": [
-     "F2",
-     "F8"
-    ]
-   },
-   {
-    "texto": "O custo de captação está em 12,5% ao ano, enquanto o ROE é de apenas 1,8%, indicando baixa rentabilidade frente ao custo de recursos",
-    "evidencias": [
-     "F7",
-     "F10"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "A investigação por suspeita de antissemitismo (N1) não se reflete em nenhum aumento de inadimplência, que permanece baixa em 2,3% (F9)",
-    "evidencias": [
-     "N1",
-     "F9"
-    ]
-   },
-   {
-    "texto": "Notícias sobre fraude e caso Epstein (N2, N3) são irrelevantes para os fortes crescimentos de captação (28,8%) e crédito (42,5%) reportados (F5,F6)",
-    "evidencias": [
-     "N2",
-     "N3",
-     "F5",
-     "F6"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "Evolução da Liquidez Imediata no próximo trimestre",
-   "Variação do Índice de Basileia frente ao mínimo regulatório",
-   "Desdobramentos das investigações reputacionais (N1) e seu impacto nos indicadores de inadimplência e custo de captação"
-  ],
-  "metodo": "ia",
-  "chave": "f2bfed0de7d4",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Basileia de 11,3%, a menos de 1 p.p. do mínimo de 10,5%"
-   },
-   {
-    "id": "F2",
-    "texto": "Liquidez imediata de 1,1% da captação, bem abaixo dos pares"
-   },
-   {
-    "id": "F3",
-    "texto": "93,6% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F4",
-    "texto": "Índice de Basileia: 11,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F5",
-    "texto": "Crescimento da captação em 12 meses: 28,8% (balanço de jun/2026)"
-   },
-   {
-    "id": "F6",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 42,5% (balanço de jun/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Custo de captação em 12 meses: 12,5% (balanço de jun/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Liquidez imediata sobre a captação: 1,1% (balanço de jun/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 2,3% (balanço de jun/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "ROE em 12 meses: 1,8% (balanço de jun/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "“BBC” é investigada por suspeita de antissemitismo contra funcionários",
-    "data": "2026-11-29",
-    "fonte": "Poder360",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXFjM1pfUjdRMTV4Mk5zZVR4aUlDM0ZvNkFleVpXT3RiRGpVcW96U0gtMThDV3JDVkJNMEJCM0o0RDh1Rm81MmFUeHBjcmpoSEtwdGdVLXpGYkpZdmNfSkhvQ091azRoUFpJMjJiVWhWS1lFak9UellZTENsVmtfTGRSQWhZZzNVaHE1N05IZk5SUktTMkVhRDhDWEpfb2c4Zk5RdUpzSVE2WS1RTXc?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N2",
-    "texto": "A jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos, tema do filme do momento",
-    "data": "2026-11-28",
-    "fonte": "BBC",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fRVNaRkl2SEEyQS0xbTE4bU9GXy02OTZHd2tLOGpNM2Zab3NlaUdKVzZ5dVAwZWdVUDZ1OGZ1OENMWWM2RVVfY0xKX0l0Vl9WM09kSkRKb1JuQ3BuaFlpc05Xb9IBaEFVX3lxTE44dGhNeFJ2eEZsNTcxMFRfV0lxNU1LblVRTVR0Q3E0aHZUelBzZVJWM2FiRGFydFlPWE9CaEdheGdPZ0M1dGI1M0o4ZVV4ZHNxeUlkYkJuYU5jQWNxNmpYNFhMVGFxaFFX?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N3",
-    "texto": "Caso Epstein: Perito diz que fotos da autópsia sugerem que ele foi assassinado na prisão",
-    "data": "2026-11-17",
-    "fonte": "BBC",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WSzVIYWx0bGtWOVNzMlp4Rnk2OUtXX1ZtSkRQOExocloxT28tVmtFclFxU3hnbzZQTGdlODc4RWwyem9McThPZXR3VWw0dDFYaG1DckJGNjk3cVQyeE5RTHNRTdIBaEFVX3lxTE9yNElFRkFNZWFXMXFrOTQyRFBaWnJMTERFQWF2R25KRlhqalBXSm5ZdWFXZEMtY1U3eks3WlhEUFRHSGhVTV92a3g2NWQwS0dQU2dhNURhcXpGdFkzNVZUU3BGbHVDb21C?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   }
-  ],
-  "anomes": 202606
+  "anomes": 202609
  }
 }

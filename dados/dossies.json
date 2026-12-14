@@ -1285,66 +1285,64 @@
   "anomes": 202609
  },
  "C0084693": {
-  "resumo": "O Nubank entra no radar devido à combinação de liquidez imediata reduzida e inadimplência acima da mediana do setor, a despeito da forte rentabilidade e do crescimento contínuo da carteira. Embora o banco reporte lucros expressivos e recompras bilionárias de ações, os indicadores prudenciais exigem atenção na gestão do risco de crédito e na estrutura de ativos.",
+  "resumo": "O Nubank chama atenção por combinar altíssima rentabilidade e forte crescimento de lucros com indicadores que demandam cautela no risco de crédito. Embora o banco apresente excelente retorno e expansão de mercado, a inadimplência acima dos concorrentes e a baixa liquidez imediata justificam o acompanhamento atento.",
   "pontos": [
    {
-    "texto": "A liquidez imediata sobre a captação está em 1,4%, patamar sensivelmente inferior ao observado nos pares de mercado, com captação concentrada em depósitos a prazo (81,0%).",
-    "evidencias": [
-     "F2",
-     "F4",
-     "F9"
-    ]
-   },
-   {
-    "texto": "A inadimplência da carteira de crédito atingiu 10,0%, valor equivalente a 3,5 vezes a mediana dos concorrentes, em um período de expansão de 23,9% na concessão de crédito.",
+    "texto": "A inadimplência da carteira de crédito atingiu 10,0%, patamar equivalente a 3,5 vezes a mediana observada nos pares do setor.",
     "evidencias": [
      "F3",
-     "F7",
      "F10"
     ]
    },
    {
-    "texto": "Uma fatia de 33,5% do ativo total está alocada fora dos instrumentos mais tradicionais e líquidos (como caixa, títulos e operações de crédito/cartão).",
+    "texto": "O nível de liquidez imediata do banco é de apenas 1,4% em relação ao total captado, ficando bastante abaixo de outras instituições comparáveis.",
     "evidencias": [
-     "F1"
+     "F2",
+     "F9"
     ]
    },
    {
-    "texto": "O banco mantém rentabilidade expressiva, com ROE de 49,9% em 12 meses e índice de Basileia de 15,7%.",
+    "texto": "O banco registra uma rentabilidade elevada, com ROE de 49,9% nos últimos 12 meses, além de forte expansão na captação de recursos e no lucro líquido.",
     "evidencias": [
-     "F5",
-     "F11"
+     "F6",
+     "F11",
+     "N7"
+    ]
+   },
+   {
+    "texto": "Cerca de 33,5% do ativo está concentrado fora de caixa, títulos, crédito e cartão, enquadrando-se em categorias de mais difícil avaliação.",
+    "evidencias": [
+     "F1"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias destacam lucros recordes de US$ 1,09 bilhão e planos de recompra de US$ 2 bilhões em ações, enquanto os dados operacionais indicam liquidez imediata restrita de 1,4% e margens que caem de 22% para 12% em razão de perdas com crédito.",
-    "evidencias": [
-     "F2",
-     "F9",
-     "N4",
-     "N6",
-     "N8"
-    ]
-   },
-   {
-    "texto": "A narrativa de liderança em preferência e solidez para recomprar papéis contrasta com uma inadimplência de 10,0% que supera com folga os pares de mercado.",
+    "texto": "As notícias destacam lucros recordes e recompras de ações com sinalização de que o papéis estão baratos, enquanto os dados financeiros mostram uma inadimplência de 10,0%, significativamente superior à dos concorrentes.",
     "evidencias": [
      "F3",
      "F10",
+     "N3",
+     "N7"
+    ]
+   },
+   {
+    "texto": "Enquanto há forte divulgação de iniciativas de expansão global e marketing de alto perfil, a liquidez imediata mantida em balanço permanece em um patamar reduzido de 1,4%.",
+    "evidencias": [
+     "F2",
+     "F9",
      "N1",
-     "N5"
+     "N6"
     ]
    }
   ],
   "acompanhar": [
-   "Comportamento da liquidez imediata frente aos vencimentos de depósitos a prazo e aos desembolsos para recompras de ações.",
-   "Evolução dos atrasos acima de 15 dias e seu impacto na composição das margens líquidas de crédito.",
-   "Composição e liquidez dos ativos classificados fora dos instrumentos bancários convencionais."
+   "Evolução do índice de inadimplência nos próximos trimestres.",
+   "Comportamento da liquidez imediata em relação ao volume total de depósitos.",
+   "Efeitos do endurecimento dos critérios do segmento Ultravioleta na retenção e captação de clientes de alta renda."
   ],
   "metodo": "ia",
-  "chave": "f80e2e559377",
+  "chave": "06312293068e",
   "fatos": [
    {
     "id": "F1",
@@ -1394,6 +1392,22 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Nu Global do Nubank quer transformar stablecoins em um Pix global para mais de 100 países",
+    "data": "2026-12-14",
+    "fonte": "gamepad.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBlRVV2YUJWVkI0NXUwazhpVFNKMkVRR1FZQmFLMmRjTjRHeVlnUHdfNEVRU21vSmJ4dXhFU1lpNlFQc0FLVmc?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Nubank aperta regras do Ultravioleta: agora pede R$ 300 mil investidos ou R$ 15 mil de renda",
+    "data": "2026-12-12",
+    "fonte": "gamepad.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nQjltYmhTMzNhZzdxaXVOUFo1eER2VUduMlgzNzdKVVZzTnNMM3VkY1FJZnJlUDdXSHZia0xIQjdTbE1VQlE?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N3",
     "texto": "Nubank Bought Back Stock “for the First Time” at About 15x Earnings. Management Thinks It’s Cheap",
     "data": "2026-12-12",
     "fonte": "TIKR.com",
@@ -1401,7 +1415,15 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N4",
+    "texto": "Nubank’s Oldest Customers Are “30 Times More Profitable” Than Their Cost to Serve. Time to Buy?",
+    "data": "2026-12-12",
+    "fonte": "TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGc1WGp3RWFSdFhLQ1ZoZHFNY3N2QjRMelp6NEQzYlpCX2psRmRYYzRIVUppeWx1OGs1WUs5WUJDQnlJYzIxZS1yX25nQ0JvcGpleFZqTDEtTFhiYUhSZEJFUzBFMmNTX25USGlqYlc3SlM4RlJNUzZfUHBZcm5PSVEyUmEtM0VwMGV2bFVWemsybEM2ZUx0T0UzX1hmMFNJNE5YODJJeVU0Zl9YVFRFd1daQWtHSFg4ckVN?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N5",
     "texto": "David Vélez, do Nubank, Diz Que IA Vai Ameaçar Grandes Bancos dos EUA",
     "data": "2026-12-12",
     "fonte": "Forbes Brasil",
@@ -1409,7 +1431,7 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N3",
+    "id": "N6",
     "texto": "De futebol a tênis: Nubank Parque amplia negócios e recebe Carlos Alcaraz em evento inédito",
     "data": "2026-12-11",
     "fonte": "Exame",
@@ -1417,7 +1439,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N7",
     "texto": "Nubank registra lucro de US$ 1,09 bilhão no 3° tri, avanço de 31%",
     "data": "2026-12-11",
     "fonte": "CNN Brasil",
@@ -1425,35 +1447,11 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N8",
     "texto": "Nubank e Itaú lideram preferência na troca de cartão, aponta pesquisa",
     "data": "2026-12-11",
     "fonte": "Propmark",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlhyUkhZUmI2NUNzQTVxMGlwX2JSQ1g5ampEN1AtTHo1cGZtaGducXZhOU1mYU8xb1FBb0h1N1Z0SEFxU0FZRUZVSHBNaXMzU2VsZ2FSdWZhSjhIaHRLWXhvNUNKQUdCcl9BelJfMXBYVExlV1dROEU4X0R2blhMVGxSUkpuaUpwYm4zMWFLRHNibjNQYlU1VjBpUTl2WGFpa19NZy1ZMjI?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Nubank’s 22% Margin Falls to 12% After Losses: “a 10 Percentage Point Spread.” That’s the Credit Risk",
-    "data": "2026-12-11",
-    "fonte": "TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdUFraU0xb1NPMXJuM3c2cHlrZ1lzdE5LSy1VTHhrYk50UkV3aTlESVVmeGwtS2dqVXRuNU5ZaklVZFpMLUpYNl9GeXFxTXNYcXJIc0c2VXF4Z3dXR0p0Y2x4ek5oOGJLTERQYjZiaFE5MkRaNTRacDZjUG8wZDBET0hqYlBrM3JqNkR4c2dOaHdzelJCTnFSQVo0UUNNcERoRm5WWmx6T1hzYlJTb25pZGFCNXhjc0lMdDNsRVkzbw?oc=5",
-    "tipo": "Prejuízo ou resultado ruim"
-   },
-   {
-    "id": "N7",
-    "texto": "Nubank deve liberar ChatGPT e outras IAs nas contas em 2027",
-    "data": "2026-12-11",
-    "fonte": "TudoCelular.com",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnU5X2hrQjVlazNjakRsTjk2OGZ1dTc1Vkp1endPOVA5UUpVQmE4NG0xYTRuVmdnUnZyQkotem5JMm52MjVQVmdDSmttZ0ZseHVQdU9tbVBHUFVpcGZ6em5SSVItRWFpajlRZzYwZU5CLVFUMmJuVmRlVUN6N2RuellSWmxUNHh2U3NUVmFFclVQcThieVR3UQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Nubank anuncia recompra de ações de US$ 2 bi e mira lucro maior",
-    "data": "2026-12-10",
-    "fonte": "TV Sim Brasil",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPekZvM2djMlRmYmlLVTBDZ1JNbzN0ZDJ6WW8tdk5aUUt6eHpSYlRxcjRQZjVnQThXeEhTb2dhYTNxMl9PMl95Z3RESjZ5NTFLMVdSamlXOVZFQm9lM1ZmMG15NktNV3Bpb1hPVFBtRW5CYlpYanlBQnBtWkNQMGlxQVZwc2RKQXBUaGhJLUJQSUZ1bDNXMmw5S0k0TFNkS3d5Vm11amg2SkkxN2c3?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
@@ -1552,6 +1550,102 @@
    {
     "id": "F12",
     "texto": "ROE em 12 meses: 11,3% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [],
+  "anomes": 202609
+ },
+ "08075352": {
+  "resumo": "A Transpocred apresenta sinais de alerta decorrentes de rentabilidade negativa com ROE de -11,3% e custo de captação elevado em relação aos pares. O Índice de Basileia registrou queda recente e se aproxima do piso regulatório, em um cenário de liquidez imediata zerada e retração na captação de recursos.",
+  "pontos": [
+   {
+    "texto": "O custo de captação da instituição atingiu 20,0% ao ano, sendo 1,6x a mediana dos pares, com 76,8% da captação concentrada em depósitos a prazo (CDB).",
+    "evidencias": [
+     "F1",
+     "F6",
+     "F10"
+    ]
+   },
+   {
+    "texto": "A instituição operou em prejuízo nos últimos 12 meses, com ROE de -11,3%, o que contribuiu para a redução de 2,3 p.p. no Índice de Basileia, agora em 12,8% e mais próximo do patamar mínimo exigido de 10,5%.",
+    "evidencias": [
+     "F2",
+     "F3",
+     "F4",
+     "F7",
+     "F13"
+    ]
+   },
+   {
+    "texto": "O indicador de liquidez imediata sobre a captação ficou em 0,0%, enquanto a captação recuou 4,1% em 12 meses e a carteira de crédito continuou em expansão, com alta de 8,2%.",
+    "evidencias": [
+     "F5",
+     "F8",
+     "F9",
+     "F11"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [
+   "Evolução do Índice de Basileia e eventual necessidade de recomposição de capital caso as perdas persistam.",
+   "Comportamento do saldo de liquidez imediata e capacidade de renovação dos depósitos a prazo.",
+   "Trajetória da inadimplência (atualmente em 3,6%) diante do crescimento da carteira de crédito e retração das captações."
+  ],
+  "metodo": "ia",
+  "chave": "b8d1b2d8ea8f",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Custo de captação de 20,0% ao ano, 1,6x a mediana dos pares"
+   },
+   {
+    "id": "F2",
+    "texto": "Prejuízo em 12 meses (ROE de -11,3%)"
+   },
+   {
+    "id": "F3",
+    "texto": "Basileia de 12,8%, perto do mínimo de 10,5%"
+   },
+   {
+    "id": "F4",
+    "texto": "Basileia caiu 2,3 p.p. em 12 meses"
+   },
+   {
+    "id": "F5",
+    "texto": "Liquidez imediata de 0,0% da captação, bem abaixo dos pares"
+   },
+   {
+    "id": "F6",
+    "texto": "76,8% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F7",
+    "texto": "Índice de Basileia: 12,8% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da captação em 12 meses: -4,1% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 8,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Custo de captação em 12 meses: 20,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Liquidez imediata sobre a captação: 0,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 3,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F13",
+    "texto": "ROE em 12 meses: -11,3% (balanço de set/2026)"
    }
   ],
   "noticias": [],
@@ -1773,102 +1867,6 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    }
   ],
-  "anomes": 202609
- },
- "08075352": {
-  "resumo": "A Transpocred apresenta sinais de alerta decorrentes de rentabilidade negativa com ROE de -11,3% e custo de captação elevado em relação aos pares. O Índice de Basileia registrou queda recente e se aproxima do piso regulatório, em um cenário de liquidez imediata zerada e retração na captação de recursos.",
-  "pontos": [
-   {
-    "texto": "O custo de captação da instituição atingiu 20,0% ao ano, sendo 1,6x a mediana dos pares, com 76,8% da captação concentrada em depósitos a prazo (CDB).",
-    "evidencias": [
-     "F1",
-     "F6",
-     "F10"
-    ]
-   },
-   {
-    "texto": "A instituição operou em prejuízo nos últimos 12 meses, com ROE de -11,3%, o que contribuiu para a redução de 2,3 p.p. no Índice de Basileia, agora em 12,8% e mais próximo do patamar mínimo exigido de 10,5%.",
-    "evidencias": [
-     "F2",
-     "F3",
-     "F4",
-     "F7",
-     "F13"
-    ]
-   },
-   {
-    "texto": "O indicador de liquidez imediata sobre a captação ficou em 0,0%, enquanto a captação recuou 4,1% em 12 meses e a carteira de crédito continuou em expansão, com alta de 8,2%.",
-    "evidencias": [
-     "F5",
-     "F8",
-     "F9",
-     "F11"
-    ]
-   }
-  ],
-  "contradicoes": [],
-  "acompanhar": [
-   "Evolução do Índice de Basileia e eventual necessidade de recomposição de capital caso as perdas persistam.",
-   "Comportamento do saldo de liquidez imediata e capacidade de renovação dos depósitos a prazo.",
-   "Trajetória da inadimplência (atualmente em 3,6%) diante do crescimento da carteira de crédito e retração das captações."
-  ],
-  "metodo": "ia",
-  "chave": "b8d1b2d8ea8f",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Custo de captação de 20,0% ao ano, 1,6x a mediana dos pares"
-   },
-   {
-    "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -11,3%)"
-   },
-   {
-    "id": "F3",
-    "texto": "Basileia de 12,8%, perto do mínimo de 10,5%"
-   },
-   {
-    "id": "F4",
-    "texto": "Basileia caiu 2,3 p.p. em 12 meses"
-   },
-   {
-    "id": "F5",
-    "texto": "Liquidez imediata de 0,0% da captação, bem abaixo dos pares"
-   },
-   {
-    "id": "F6",
-    "texto": "76,8% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F7",
-    "texto": "Índice de Basileia: 12,8% (balanço de set/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da captação em 12 meses: -4,1% (balanço de set/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 8,2% (balanço de set/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Custo de captação em 12 meses: 20,0% (balanço de set/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Liquidez imediata sobre a captação: 0,0% (balanço de set/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 3,6% (balanço de set/2026)"
-   },
-   {
-    "id": "F13",
-    "texto": "ROE em 12 meses: -11,3% (balanço de set/2026)"
-   }
-  ],
-  "noticias": [],
   "anomes": 202609
  },
  "26563270": {

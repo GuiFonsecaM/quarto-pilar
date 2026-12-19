@@ -1,9 +1,9 @@
 {
  "C0081799": {
-  "resumo": "O Banco Digimais chama a atenção do radar de risco devido à forte deterioração da sua estrutura financeira, apresentando Patrimônio Líquido e Índice de Basileia negativos, além de elevada inadimplência. Notícias recentes reportam injeções expressivas de capital pelo seu controlador para socorrer a instituição, enquanto auditores questionam a continuidade dos negócios.",
+  "resumo": "O Banco Digimais chama a atenção por apresentar indicadores de solvência e rentabilidade em níveis críticos, com índice de Basileia e patrimônio líquido negativos, além de expressivo prejuízo e inadimplência muito acima do mercado. Notícias recentes citam aportes bilionários do controlador para reforçar a instituição, mas relatam também questionamentos de auditoria sobre a sua continuidade e menções em investimentos com déficit.",
   "pontos": [
    {
-    "texto": "O Índice de Basileia está negativo em -11,6%, bem abaixo do mínimo exigido de 10,5%, além de um Patrimônio Líquido negativo em relação ao ativo (-3,6%).",
+    "texto": "O banco opera com índice de Basileia negativo em -11,6% e patrimônio líquido negativo equivalente a -3,6% do ativo, após queda de 23,6 pontos percentuais no indicador de capital em 12 meses.",
     "evidencias": [
      "F1",
      "F6",
@@ -12,60 +12,64 @@
     ]
    },
    {
-    "texto": "O banco acumula prejuízos expressivos no período, com ROE de -2337,3% e inadimplência de 34,6% da carteira (11 vezes a mediana dos pares).",
+    "texto": "A instituição acumulou forte prejuízo no período, registrando ROE de -2337,3% em 12 meses, cenário também citado na imprensa.",
     "evidencias": [
      "F3",
+     "F15",
+     "N7"
+    ]
+   },
+   {
+    "texto": "A taxa de inadimplência alcançou 34,6% da carteira de crédito, o equivalente a 11,0 vezes a mediana dos pares, acompanhada por um custo de captação de 16,6% ao ano.",
+    "evidencias": [
      "F4",
-     "F14",
-     "F15"
+     "F5",
+     "F12",
+     "F14"
     ]
    },
    {
-    "texto": "Notícias apontam que o controlador Edir Macedo injetou R$ 1,7 bilhão no banco, em meio a ressalvas de auditoria sobre a sobrevivência da instituição.",
+    "texto": "A captação é quase que integralmente concentrada em depósitos a prazo (99,8%), enquanto 34,9% dos ativos estão fora de caixa, títulos públicos, crédito ou cartão.",
     "evidencias": [
-     "N5",
-     "N7",
-     "N8"
+     "F2",
+     "F7"
     ]
    },
    {
-    "texto": "O nome do banco aparece ligado a fundos de pensão que acumulam déficits e a investigações no setor financeiro.",
+    "texto": "O banco foi citado em notícias sobre déficits em investimentos de fundo de previdência/saúde e sobre questionamentos de auditoria quanto à sua continuidade operacional.",
     "evidencias": [
-     "N1",
      "N2",
-     "N6"
+     "N3",
+     "N8"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias divulgam que houve aporte recente de R$ 1,7 bilhão pelo controlador para reforçar o caixa, mas o balanço reporta Patrimônio Líquido e Basileia severamente negativos.",
+    "texto": "Notícias informam um aporte de mais de R$ 1,7 bilhão realizado pelo controlador para reforçar o caixa, contudo os dados regulatórios de setembro de 2026 ainda registram patrimônio líquido e Basileia em terreno negativo.",
     "evidencias": [
      "F1",
      "F8",
-     "F9",
-     "N5",
-     "N7",
+     "N6",
      "N8"
     ]
    },
    {
-    "texto": "A carteira de crédito expandiu 10,9% em 12 meses, mesmo em um cenário de alto custo de captação (16,6% a.a.) e inadimplência elevada em 34,6%.",
+    "texto": "A carteira de crédito expandiu 10,9% em 12 meses, mesmo em um contexto de inadimplência de 34,6% e dúvidas levantadas por auditoria sobre a sobrevivência da instituição.",
     "evidencias": [
      "F4",
-     "F5",
      "F11",
-     "F12",
-     "F14"
+     "N8"
     ]
    }
   ],
   "acompanhar": [
-   "A efetiva recuperação do Índice de Basileia e do Patrimônio Líquido nos relatórios do próximo trimestre após os aportes anunciados.",
-   "A capacidade do banco de reverter o prejuízo e conter o nível de inadimplência da carteira de crédito."
+   "Efetivação e reflexo contábil do aporte anunciado no patrimônio líquido e no índice de Basileia.",
+   "Evolução e contenção da inadimplência da carteira de crédito.",
+   "Posicionamento e notas explicativas da auditoria independente nos próximos balanços."
   ],
   "metodo": "ia",
-  "chave": "f646bb603619",
+  "chave": "2e8df48ede57",
   "fatos": [
    {
     "id": "F1",
@@ -131,6 +135,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "OPINIÃO | RAQUEL LANDIM: Na complicada engenharia financeira que se criou para salvar o BRB, coube ao contribuinte do Distrito Federal a pesada conta da roubalheira do Master.⁣ ⁣ Foi criada uma nova empresa pública que vai assumir os passivos do",
+    "data": "2026-12-19",
+    "fonte": "Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtWERtZFpUQ2FjcksxT3VUWHlEV3NfT3ZEcnBNOW9qSnp5MEp3VFBMamJVTjdmOTlGcU5Cb1p5X3M2bDFWaE9qWTg4elNuSnpMTGFLcFJn?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N2",
     "texto": "Geap acumula déficit de R$ 700 milhões após investir em fundos ligados a Master, Fictor, BRB e Digimais",
     "data": "2026-12-14",
     "fonte": "Gazeta Mercantil",
@@ -138,7 +150,7 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Plano de saúde dos servidores federais em crise aportou em Master, Fictor, BRB e Digimais",
     "data": "2026-12-14",
     "fonte": "Estadão",
@@ -146,7 +158,7 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Ministério Público suspeita que CEO da Fictor inflou capital de R$ 4,2 milhões para R$ 997,8 milhões sem aporte real",
     "data": "2026-11-26",
     "fonte": "Jornal Grande Bahia",
@@ -154,7 +166,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Fictor, que tentou comprar o Master, é alvo de operação policial",
     "data": "2026-11-26",
     "fonte": "InvestNews",
@@ -162,7 +174,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Edir Macedo reforça caixa do Digimais com aporte de R$ 1,714 bilhão",
     "data": "2026-11-25",
     "fonte": "Brasil Fora da Caverna",
@@ -170,7 +182,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "O Globo relata dívidas de empresas e igrejas ligadas a líderes evangélicos e prejuízo no Digimais",
     "data": "2026-11-24",
     "fonte": "Jornal Diário do Povo",
@@ -178,20 +190,12 @@
     "tipo": "Prejuízo ou resultado ruim"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Edir Macedo injeta R$ 1,7 bilhão no Banco Digimais, mas auditoria põe em dúvida a sobrevivência do banco - Ver-o-Fato",
     "data": "2026-11-22",
     "fonte": "Ver-o-Fato",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObm5jbExqZjFZcjJFMEpseUxNZ1FXRnBhbEtVWGZCUGpMalRGa0FEaUxEYTJtejcxNWdmNkg2Z1pWQVVIcGtBRHhzMnFXRHVmZS11bjhFeVhpSXpIeFhSZ2JFYXlraDN3TEI2VlJmWnd5cGpjUi1hYzJ3aE1wTzhlRkxsYzYxQnhScXY0VG14aU5PYkpsQWJXRnlhOUF5VTY3V1RGQjNzaU80SHZjZVFYZlpVbjBnU21JSTFhUWdSMDFveEx0SjZj?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Crise no Digimais: Edir Macedo injeta R$ 1,7 bilhão para tentar salvar banco",
-    "data": "2026-11-21",
-    "fonte": "Plantão Brasil",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHVGNk9wWXg5cWZKMlNSVWxzMjc5LWhMakx6WVZoZFVUczBSQXZscjlnOXFkX2VjS3ktVlEtV1FKVzVGS1ptNEE4UG4wa3ZtRGhzLUNzZ0U4R2ZKNFhDVGZuN3ZZMFJQMWpEX0NNSDctQWdMSHpmNGtDOW5ETW9neDFJVnpaZXlVSkh4bmRlZXNTY01NZlNaVGRIM0FYVXl6Ui1hUWpsckc2UExKVnZUWWliU0JxeksydmNHVA?oc=5",
-    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    }
   ],
   "anomes": 202609
@@ -1324,63 +1328,63 @@
   "anomes": 202609
  },
  "C0084693": {
-  "resumo": "O Nubank entrou no radar principalmente pelos níveis de inadimplência bem acima dos concorrentes e por uma liquidez imediata reduzida. Apesar de manter rentabilidade e crescimento expressivos, a composição do ativo e a estrutura de captação exigem atenção. Em contrapartida, a exposição na mídia foca exclusivamente em lançamentos de inteligência artificial e segurança.",
+  "resumo": "O Nubank destaca-se pela elevada rentabilidade e avanço em soluções tecnológicas. No entanto, entra no radar de risco por apresentar uma taxa de inadimplência superior à média do setor e baixos índices de liquidez imediata.",
   "pontos": [
    {
-    "texto": "A inadimplência de 10,0% da carteira de crédito é 3,5 vezes maior que a mediana dos pares do mercado, sinalizando pressão relevante na qualidade dos créditos concedidos.",
+    "texto": "A inadimplência atinge 10,0% da carteira de crédito, o que representa 3,5 vezes a mediana dos concorrentes.",
     "evidencias": [
      "F3",
      "F10"
     ]
    },
    {
-    "texto": "A liquidez imediata está em 1,4% do total captado, patamar bem inferior ao observado em instituições pares.",
+    "texto": "A liquidez imediata sobre a captação é de 1,4%, patamar bem abaixo dos pares do mercado.",
     "evidencias": [
      "F2",
      "F9"
     ]
    },
    {
-    "texto": "Uma fatia de 33,5% do ativo total está alocada fora das linhas tradicionais de caixa, títulos, crédito e cartão, enquadrando-se em itens de avaliação mais complexa.",
+    "texto": "O banco registra ROE de 49,9% com crescimento de 23,9% na carteira de crédito e 25,7% na captação em 12 meses.",
     "evidencias": [
-     "F1"
-    ]
-   },
-   {
-    "texto": "A captação segue muito concentrada em depósitos a prazo (CDB), que respondem por 81,0% dos recursos captados com um custo de 11,4% ao ano.",
-    "evidencias": [
-     "F4",
-     "F8"
-    ]
-   },
-   {
-    "texto": "A instituição mantém forte expansão de balanço, com ROE de 49,9%, Basileia em 15,7% e crescimento da carteira de crédito em 23,9% nos últimos 12 meses.",
-    "evidencias": [
-     "F5",
+     "F6",
      "F7",
      "F11"
+    ]
+   },
+   {
+    "texto": "Há 33,5% do ativo alocado fora de caixa, títulos, crédito e cartão, considerados de difícil avaliação.",
+    "evidencias": [
+     "F1"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "O noticiário recente concentra-se exclusivamente em inovações de inteligência artificial e premiações antifraude, sem menção aos indicadores de crédito que apontam inadimplência de 10,0% e liquidez imediata de apenas 1,4%.",
+    "texto": "As notícias destacam avanços em inteligência artificial e selos de prevenção a fraudes, enquanto os dados financeiros mostram uma inadimplência elevada de 10,0%.",
     "evidencias": [
-     "F2",
      "F3",
-     "N1",
+     "F10",
      "N4",
-     "N6"
+     "N5",
+     "N7",
+     "N8"
+    ]
+   },
+   {
+    "texto": "Há cobertura jornalística sobre a análise de tributação de LCI e LCA, mas os dados indicam que 81,0% da captação vem de depósitos a prazo (CDB).",
+    "evidencias": [
+     "F4",
+     "N2"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da taxa de inadimplência acima de 15 dias frente à expansão da carteira de crédito.",
-   "Níveis de recomposição da liquidez imediata em relação ao volume de captação.",
-   "Comportamento da margem operacional diante do custo de captação de 11,4% e da concentração em depósitos a prazo."
+   "Evolução da taxa de inadimplência e qualidade da carteira de crédito",
+   "Comportamento do nível de liquidez imediata frente às captações"
   ],
   "metodo": "ia",
-  "chave": "fc0dd1e92f1b",
+  "chave": "fc91f287dbdd",
   "fatos": [
    {
     "id": "F1",
@@ -1430,6 +1434,30 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "HGRE11: R$ 787,6 milhões em compras; Nubank entra",
+    "data": "2026-12-18",
+    "fonte": "ativovirtual.com.br",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVJONm1ZeU81Zl90dUxoWks2b1NQUjB3TldUNDNqNkpLMHljbWtjbWpRS0kwajRZWTJxVDJQUmhUNFFYOGYtUWNZV3JDYkxrWUpTb0JSTTRIU2FSQVVoUThPc0xvTkxrMUE0VGlIUm9qUjdKSW1NVzF4a2plYk5KQTRKSVd6Q0tNdThVbERsX0xscndlWWhN?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N2",
+    "texto": "Nubank analisa impacto da tributação de 5% sobre LCI e LCA para emissões a partir de 2027",
+    "data": "2026-12-18",
+    "fonte": "Brasil Inovador",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVJmTTdERGVZMGtQV1lSOVhEN0FuX0Q0LVo0YnZPZ3daTm4zLS1OS3dFWEJQOG1UaGt4ek5weHkxdVBrOHVOQm1lNHRzS1lGWk1MM1J2V1hKaEd4OWdWMUxhOFYwMmVNVGVZOENrdENRZU4wS2JiUGphcWpJQVBHdXUySXpzMk9GdVpkdXp0LXlCREhWQnZnX0pwS2k4dDBCalk0RFQwbkhBODJfZzN4b2xJb0ttQ19WbkxV?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N3",
+    "texto": "Muse, da Meta, poderá pagar contas pelo Nubank com seu aval",
+    "data": "2026-12-18",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRndXbWtoRldMeDJ3ZVM0ODREY2cxb1BIaEk2UWhkd0w1ZFRZNkZZSWtLb1pxM1ZBYWxuVVppYkJrTkUwUFJ2Mko5WktxTDNnTmQ5U3FkMHE5bFpyX3RiN1RfeHBMbGpmTGJJcTlEdG5kRHJ3OWZJclVmMnJRRDFjUlFn?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N4",
     "texto": "Nubank recebe selo de prevenção a fraudes pelo segundo ano; veja os outros 15 certificados",
     "data": "2026-12-17",
     "fonte": "Xataka Brasil",
@@ -1437,7 +1465,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N2",
+    "id": "N5",
     "texto": "Nubank, Itaú e PicPay recebem selo da Fin contra fraudes",
     "data": "2026-12-16",
     "fonte": "Let's Money",
@@ -1445,7 +1473,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N6",
     "texto": "Clientes do Nubank poderão consultar finanças e preparar pagamentos com IA",
     "data": "2026-12-16",
     "fonte": "CidadeMarketing",
@@ -1453,7 +1481,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N7",
     "texto": "Nubank lança integração com agentes de inteligência artificial para transações via Pix",
     "data": "2026-12-16",
     "fonte": "Brasil Inovador",
@@ -1461,35 +1489,11 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N8",
     "texto": "Nubank libera integração com ChatGPT e Claude: veja como funciona",
     "data": "2026-12-15",
     "fonte": "UOL",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFNoSjNkYnAzcHBNZWhOT3BaSTA0Y3gtQzRTWmNqc1NEcnJYYnZDNUVTQ2t0ekhBcFY1QzJjcF8xc3duSmhQbnVhQjBkZVV4dC1oV1FtNFhUVHpGV2xjMWdybDlQSXo1U20wbmNHMzVZQkhfczNsblpPOWZ0Yk5zYkdCYW9VQUotYk5scUNpWXA0eEdoUy1uVGpQU1NVQzVHWHNWZjJ1X3J6RlVKYjFaLXJSdEtLZEUtWmZPeUlrMG1Wd21SdWR3?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Nubank vai permitir que agentes de IA consultem contas e façam pagamentos",
-    "data": "2026-12-15",
-    "fonte": "Valor Econômico",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3kzZlNNTkZqWENFeC1oMXJ4dTh6bjZXN21Mb2N4eFRYZXJ2eDFPNHhIeE1jdURnZDJmMWp0OVRYVkxDY0djcDI4ZExONjVLUUNZTC1STktsX3ZSeFRUeUpmOFZEOFFnUzl3Y1IyRmM0QXhpWnhmWjk5cVFyRTN0OHRJek91ekVMR0g4dDctWUhqM3BuWDZkNTNCRHhGTXhBd09GT1FHRGJsXzZQOHNlclRoc3d6Tl9xN2VDbWlUaGNaTHh5UHVVZml0NNIB2gFBVV95cUxORlh4clQ0QkdpMzZCa19iU1RRbUFyT2Zxc21ERU9WYnJIVVNqZ2d3SGV6VkJqUmJVeXFEZExmakgxUFUxYmRQYTV6YlB1ZlJxY25UVXNqUEpyLUtGZm4wSlpfVWxsRXlMbVNfVEJfMmpXNjE5OWsxMW5qQmZ6UVhNVk1mMWVJWmZRd0pKczA0US1pXzRyUVhkMkNqc1RmdVBxUlo2cW1lTUV6S0dsZGVmdE5DNlZZd2ZybFFCUmp2OW5JT1pMdDZld21RZ3QzeTNYZ3p0OUNFWjY4Zw?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Nubank integra ChatGPT e Claude à conta e leva o Pix às compras online",
-    "data": "2026-12-15",
-    "fonte": "Economic News Brasil",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdTcyVDF3VmFhTDZmYXdQdnVaNTh4QnNzM3hsUldvTWltSTIxS0FmOE1Memw3cFFwcFdBQ3BhektnSXREZTZoTXVzNGpHbTVvallWVUM3c3pBY24xUUtsS2lBUHJfeW85YkNCSzBVejctQlFhaTlka01YcFFFT3pqTEZObkVPQQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Nubank ganha integração com o ChatGPT para organizar despesas pela IA",
-    "data": "2026-12-15",
-    "fonte": "Canaltech",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkFJYi1EUEF5Ny00aDQyRGxLQ01SbXVINW1BLVJjRnE4a09PdTdxNnZ6V3lMMEllZlFmbVVGemNsOTg0enZLU0J2VHU3aDVlSG81Nlc1VkdoQ0dVbGpCUEdLZEE2VzBqekoxU1FMN2FvbVNjWTg1aHFBV3AxUzZKemQ1eHI5eTNzMGUwZmlEVUhwNG9pZ3pNZG5uRF95ZUtqUFN3ekZCdEJnN3R5NjVWZXM5VjMybFJfX1NF?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
@@ -2738,10 +2742,10 @@
   "anomes": 202609
  },
  "C0084686": {
-  "resumo": "A Stone chama atenção no radar de risco pelo forte crescimento da carteira de crédito em paralelo à queda no seu índice de capitalização e pelo custo de captação acima da mediana dos pares. Além disso, a maior parte do seu balanço patrimonial está alocada em ativos de avaliação mais complexa, demandando monitoramento de liquidez.",
+  "resumo": "A Stone apresenta alta rentabilidade com ROE de 43,9% e forte expansão de 75,9% no crédito, mas entra no radar devido ao custo de captação de 17,1% ao ano, bem acima da média dos pares. A instituição também registra consumo de capital com queda no índice de Basileia e possui 88,2% do seu ativo alocado fora dos padrões tradicionais de caixa e crédito.",
   "pontos": [
    {
-    "texto": "O custo de captação de 17,1% ao ano situa-se em 1,6x a mediana dos concorrentes, acompanhado de uma liquidez imediata de 7,0% sobre a captação.",
+    "texto": "O custo de captação atingiu 17,1% ao ano, nível equivalente a 1,6 vez a mediana dos pares de mercado, somado a uma liquidez imediata de 7,0% sobre os recursos captados.",
     "evidencias": [
      "F1",
      "F7",
@@ -2749,7 +2753,7 @@
     ]
    },
    {
-    "texto": "A carteira de crédito expandiu 75,9% em 12 meses, enquanto o Índice de Basileia recuou 4,0 p.p. no período, atingindo 13,7%.",
+    "texto": "A carteira de crédito cresceu 75,9% em 12 meses, ao mesmo tempo em que o índice de Basileia recuou 4,0 pontos percentuais, ficando em 13,7%.",
     "evidencias": [
      "F3",
      "F4",
@@ -2757,36 +2761,37 @@
     ]
    },
    {
-    "texto": "Cerca de 88,2% dos ativos estão fora das linhas tradicionais de caixa, títulos, crédito e cartão, caracterizando itens de difícil avaliação.",
+    "texto": "Uma parcela expressiva do ativo total (88,2%) está fora de caixa, títulos públicos, crédito e cartões, caracterizando ativos de avaliação mais complexa.",
     "evidencias": [
      "F2"
+    ]
+   },
+   {
+    "texto": "A rentabilidade permanece elevada, com um ROE de 43,9% em 12 meses.",
+    "evidencias": [
+     "F10"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Notícias apontam revisão de projeções diante do aumento da inadimplência e avanço de calotes, contrastando com o balanço de set/2026, que reportou inadimplência acima de 15 dias em apenas 0,3%.",
+    "texto": "Enquanto notícias do setor apontam avanço da inadimplência e desafios de atrasos no pagamento em fintechs, além de retração generalizada nas vendas do varejo apurada pela própria Stone, os dados do balanço registram uma inadimplência de apenas 0,3% em meio a uma forte expansão de 75,9% no crédito.",
     "evidencias": [
+     "F6",
      "F9",
+     "N2",
      "N6",
-     "N8"
-    ]
-   },
-   {
-    "texto": "Enquanto reportagens destacam cautela do mercado com dificuldades operacionais e queda de receita, a instituição registrou ROE elevado de 43,9% em 12 meses.",
-    "evidencias": [
-     "F10",
-     "N8"
+     "N7"
     ]
    }
   ],
   "acompanhar": [
-   "Comportamento da inadimplência nos próximos balanços para verificar se os alertas de mercado se refletirão nos números regulatórios.",
-   "Sustentação do Índice de Basileia diante da continuidade da expansão do crédito.",
-   "Níveis de liquidez imediata e custo de captação em relação à média do setor."
+   "A trajetória da inadimplência e a necessidade de provisionamento diante da rápida expansão da carteira de crédito e da fraqueza no varejo.",
+   "O comportamento do índice de Basileia e a capacidade de sustentar o crescimento sem novas quedas na solvência.",
+   "A pressão das despesas financeiras com captação a 17,1% e o nível de liquidez imediata sobre as captações."
   ],
   "metodo": "ia",
-  "chave": "f38fc2c4d43b",
+  "chave": "8db9dc976e97",
   "fatos": [
    {
     "id": "F1",
@@ -2832,6 +2837,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Brasil e China promovem integração inédita de seus sistemas de pagamento PIX e UnionPay",
+    "data": "2026-12-17",
+    "fonte": "Hora do Povo",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnBDVlJoZENYcHczVE5naDFNR0F1Ty11S3MwWERpc0ZlblBwOGl3aVNzR3Vfbm1rWHVYQ3dYUC1JUUpXeHhFd2ZNakctVXluZWZJR3liZUF1YkhndDZPR0Y2Sm9rUmZTV3Q0MFA4czlnSDdOQXNTV2M5Ri1IVklpMWFtMW45MjIzYXJKYWxhMkZTRXJ4bVIxS1Z0eGNyc1VyZDA5TkJUaHc0WDZHSTBuY2Q2TkM?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
     "texto": "Vendas do varejo caem 2,9% em novembro e retração atinge todos os setores, aponta Stone",
     "data": "2026-12-16",
     "fonte": "Gazeta Mercantil",
@@ -2839,7 +2852,7 @@
     "tipo": "Prejuízo ou resultado ruim"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Stone abre espaço com café e entrada gratuita em Pinheiros",
     "data": "2026-12-16",
     "fonte": "Let's Money",
@@ -2847,7 +2860,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Trabalhadores do grupo Stone aprovam ACT 2026/2027",
     "data": "2026-12-09",
     "fonte": "SINDPD",
@@ -2855,7 +2868,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Linvo, de Florianópolis, vence categoria Maior Crescimento Revelação no Stone Partner Program 2026",
     "data": "2026-12-09",
     "fonte": "Deolhonailha",
@@ -2863,7 +2876,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Lucro das Fintechs e Bancos Digitais no 3T26 Atinge R$ 9,16 Bilhões, Mas Crescimento Enfrenta Desafios e Atrasos nos Pagamentos.",
     "data": "2026-11-30",
     "fonte": "Repórter Maceió",
@@ -2871,7 +2884,7 @@
     "tipo": "Atraso em pagamentos, resgates ou CDBs"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Fintechs lucram R$ 9,16 bi no 3T26, mas calote avança nos balanços",
     "data": "2026-11-30",
     "fonte": "Finsiders Brasil",
@@ -2879,20 +2892,110 @@
     "tipo": "Atraso em pagamentos, resgates ou CDBs"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Visa amplia testes de comércio agêntico com adquirentes e lojistas na América Latina - E-Commerce Brasil",
     "data": "2026-11-20",
     "fonte": "E-Commerce Brasil",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVkhSQmVjeW0yRkUwekVtbmxyZGdtZjN3ZDZqSWNKMEFaazVqZ1JFRjRSSzNBQTBsX3VyTXRiTFNFU196Xy1vZ2pFS2VGbFU2Zy1vNU9YNFpEOThhcUF2dHpHYlF1RGhpNE5zUTBlNjZIajliNjhEeWRHVXFzQ3Y5cGdiOVM4bEln?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
+ "C0081256": {
+  "resumo": "Andbank aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 2 notícia(s) relevante(s) recente(s).",
+  "pontos": [
+   {
+    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%",
+    "evidencias": [
+     "F1"
+    ]
    },
    {
-    "id": "N8",
-    "texto": "Stone Revê Projeções e Admite Dificuldades em Meio a Aumento da Inadimplência e Queda de Receita; Mercado Fica Cauteloso com o Futuro da Empresa",
-    "data": "2026-11-19",
-    "fonte": "Repórter Maceió",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQY2FScndDUzAzaGRhRWVqMVhXQnAtOS1mYzFuTTJnZWNGMDdZMWZXSmlSWF9YckRPdU05czJ3ai10RldCWkhyVldWcUpQbnZ3Sk04aU9WUm5pUWc5czRDVkFjTlBhdmdwMHNqOHFmZGt3dE1KVEUzczktZ3Z1cUZHMUE0R0lYV3JCY2oxeEh1NnhqcUJySE1IdEp0WjdUZmhPR0JwTVk2UTNGNzFnaVpfTHNyZWlDcVlnY2VqdW9mMWhfdW55YWdpQ29MZnI0YnoxYng5QzBERnFIVEZoQ2wzejJNQnR2U04zM0VLdXRyREVUUDhWZVVuUklYbzdkdkxJMXByR1hXdkZDUQ?oc=5",
-    "tipo": "Prejuízo ou resultado ruim"
+    "texto": "Prejuízo em 12 meses (ROE de -11,6%)",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "82,2% da captação vem de depósitos a prazo (CDB)",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "11add1f863c0",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%"
+   },
+   {
+    "id": "F2",
+    "texto": "Prejuízo em 12 meses (ROE de -11,6%)"
+   },
+   {
+    "id": "F3",
+    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "82,2% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F5",
+    "texto": "Índice de Basileia: 11,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da captação em 12 meses: 30,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 19,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Custo de captação em 12 meses: 15,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Liquidez imediata sobre a captação: 11,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 5,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "ROE em 12 meses: -11,6% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Gestivalue Capital de Andbank WM ultrapassa os 52 milhões de patrimônio",
+    "data": "2026-12-09",
+    "fonte": "Demócrata",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUdIBswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Banco de gestão de fortunas vai oferecer planejamento a jogadores de futebol",
+    "data": "2026-11-16",
+    "fonte": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWFpcGo4N0hzbHh0bXJZRjQ4STlucVB2dklja0s1N2dfaHN2c192akh1MVpBRXhrcmx5VkdiVy1ReHlZVTh3QVVCTXZ6dWN4bjhIeTdGYXllandvWVhtRHBFN1BzMTdZZ0lqRldQR1RUNFNkSlFWbjM1NTI5eENrUU12TjlPOVl5NE5PSzlsaXBNbXhQXzZEdVRJMTNGdE5XV3pndlBvVmd6TGNBeHd3QmhEUlQ5Z0xobUJSb1owdFZLZnFvU1ppQl9DOXVraG9VRkQtN2ExM0xEVE80ejRjdGQ5c1NyWDR0QW1qMzQ2VVl0YU1r?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202609
@@ -3060,104 +3163,6 @@
     "data": "2026-12-09",
     "fonte": "Baguete",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTWxyYUN4Vnh1anppdEZaTnVVTVJpVXlJcWpXam1zbDRxVy1KMC1VdHBNd1pqa3FaclFSWTFZU3VDRUhRQThweFJSUnpRSkJNWjlHN3A2aExuX2pGU19QMzhTQXZtcXFaYmFnZkM5aU9ZaHFObUdoWVZUTU5nV28tWQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   }
-  ],
-  "anomes": 202609
- },
- "C0081256": {
-  "resumo": "Andbank aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 2 notícia(s) relevante(s) recente(s).",
-  "pontos": [
-   {
-    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%",
-    "evidencias": [
-     "F1"
-    ]
-   },
-   {
-    "texto": "Prejuízo em 12 meses (ROE de -11,6%)",
-    "evidencias": [
-     "F2"
-    ]
-   },
-   {
-    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares",
-    "evidencias": [
-     "F3"
-    ]
-   },
-   {
-    "texto": "82,2% da captação vem de depósitos a prazo (CDB)",
-    "evidencias": [
-     "F4"
-    ]
-   }
-  ],
-  "contradicoes": [],
-  "acompanhar": [],
-  "metodo": "regras",
-  "chave": "11add1f863c0",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%"
-   },
-   {
-    "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -11,6%)"
-   },
-   {
-    "id": "F3",
-    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares"
-   },
-   {
-    "id": "F4",
-    "texto": "82,2% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F5",
-    "texto": "Índice de Basileia: 11,0% (balanço de set/2026)"
-   },
-   {
-    "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: 30,6% (balanço de set/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 19,2% (balanço de set/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Custo de captação em 12 meses: 15,6% (balanço de set/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 11,2% (balanço de set/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 5,0% (balanço de set/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "ROE em 12 meses: -11,6% (balanço de set/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Gestivalue Capital de Andbank WM ultrapassa os 52 milhões de patrimônio",
-    "data": "2026-12-09",
-    "fonte": "Demócrata",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUdIBswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N2",
-    "texto": "Banco de gestão de fortunas vai oferecer planejamento a jogadores de futebol",
-    "data": "2026-11-16",
-    "fonte": "Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWFpcGo4N0hzbHh0bXJZRjQ4STlucVB2dklja0s1N2dfaHN2c192akh1MVpBRXhrcmx5VkdiVy1ReHlZVTh3QVVCTXZ6dWN4bjhIeTdGYXllandvWVhtRHBFN1BzMTdZZ0lqRldQR1RUNFNkSlFWbjM1NTI5eENrUU12TjlPOVl5NE5PSzlsaXBNbXhQXzZEdVRJMTNGdE5XV3pndlBvVmd6TGNBeHd3QmhEUlQ5Z0xobUJSb1owdFZLZnFvU1ppQl9DOXVraG9VRkQtN2ExM0xEVE80ejRjdGQ5c1NyWDR0QW1qMzQ2VVl0YU1r?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],

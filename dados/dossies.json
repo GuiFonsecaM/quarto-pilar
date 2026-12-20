@@ -860,24 +860,19 @@
   "anomes": 202609
  },
  "71297899": {
-  "resumo": "O Sicoob Credicopa entrou no radar em razão de um prejuízo expressivo nos últimos 12 meses, com ROE de -41,9%, e uma taxa de inadimplência de 13,0%, bem acima da mediana do setor. Esse cenário é agravado pela perda de 8,5 pontos percentuais no Índice de Basileia, que se aproximou do limite prudencial regulatório, contrastando com a rápida expansão de sua captação de recursos.",
+  "resumo": "O Sicoob Credicopa entrou no radar de risco devido ao prejuízo acumulado e ao aumento expressivo da inadimplência, que atingiu quatro vezes a mediana dos pares. Além disso, o Índice de Basileia apresentou forte queda de 8,5 pontos percentuais em 12 meses, aproximando-se do mínimo regulatório. Esse quadro de estresse financeiro contrasta com a imagem estritamente positiva e institucional veiculada na mídia recente.",
   "pontos": [
    {
-    "texto": "A instituição apresentou resultado negativo relevante, acumulando um ROE de -41,9% no período de 12 meses.",
+    "texto": "A cooperativa registrou prejuízo relevante em 12 meses, refletido em um ROE de -41,9%, acompanhado de uma taxa de inadimplência elevada em 13,0% da carteira.",
     "evidencias": [
      "F2",
+     "F3",
+     "F13",
      "F14"
     ]
    },
    {
-    "texto": "A carteira de crédito mostra deterioração, com inadimplência acima de 15 dias em 13,0%, nível 4,0 vezes maior que a mediana dos pares.",
-    "evidencias": [
-     "F3",
-     "F13"
-    ]
-   },
-   {
-    "texto": "A solvência foi pressionada, com queda de 8,5 p.p. no Índice de Basileia em 12 meses, recuando para 12,6% e se aproximando da exigência regulatória mínima de 10,5%.",
+    "texto": "A solvência sofreu forte deterioração, com o Índice de Basileia caindo 8,5 p.p. em 12 meses e atingindo 12,6%, nível próximo ao piso regulatório de 10,5%.",
     "evidencias": [
      "F4",
      "F6",
@@ -885,37 +880,52 @@
     ]
    },
    {
-    "texto": "A captação cresceu 58,2%, superando a expansão do crédito em 31,5 p.p., sendo 71,3% via depósitos a prazo e com custo médio de captação de 15,0%, enquanto a liquidez imediata ficou em 6,4%.",
+    "texto": "Houve aceleração forte na captação de recursos (alta de 58,2%), concentrada majoritariamente em depósitos a prazo (71,3%), superando amplamente o ritmo de expansão da carteira de crédito em 31,5 p.p., com custo de captação em 15,0%.",
     "evidencias": [
      "F1",
      "F5",
      "F7",
      "F9",
      "F10",
-     "F11",
+     "F11"
+    ]
+   },
+   {
+    "texto": "A liquidez imediata sobre o total captado situa-se em patamar reduzido de 6,4%.",
+    "evidencias": [
      "F12"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias destacam premiações de melhor empresa para trabalhar, fortalecimento regional e ações promocionais de cotas de capital, sem mencionar o prejuízo financeiro e a inadimplência quatro vezes superior à dos concorrentes.",
+    "texto": "Enquanto as notícias destacam a solidez de três décadas da cooperativa e seu impacto positivo nas regiões atendidas, os dados do balanço revelam geração de prejuízo (ROE de -41,9%) e inadimplência de 13,0%, quatro vezes superior à dos pares.",
     "evidencias": [
      "F2",
      "F3",
-     "N1",
-     "N2",
-     "N7"
+     "N2"
+    ]
+   },
+   {
+    "texto": "A cobertura midiática foca em premiações de clima de trabalho (GPTW) e ações comemorativas para associados, omitindo a rápida perda de capitalização demonstrada pela queda de 8,5 p.p. no Índice de Basileia.",
+    "evidencias": [
+     "F6",
+     "N3",
+     "N4",
+     "N5",
+     "N6",
+     "N7",
+     "N8"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução do Índice de Basileia para verificar se haverá estabilização ou aproximação adicional do piso de 10,5%.",
-   "Comportamento da inadimplência e o impacto das perdas de crédito nos resultados operacionais.",
-   "Sustentabilidade da margem financeira diante de um custo de captação de 15,0% ao ano associado a depósitos a prazo."
+   "Evolução do Índice de Basileia para checar se continuará se aproximando do limite mínimo de 10,5%",
+   "Comportamento da carteira de crédito inadimplente e seu impacto sobre a necessidade de novas provisões",
+   "Ritmo de captação e sustentabilidade do custo de captação frente ao nível de liquidez imediata"
   ],
   "metodo": "ia",
-  "chave": "7e4d5c1019fc",
+  "chave": "75f659b04e07",
   "fatos": [
    {
     "id": "F1",
@@ -977,6 +987,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Com apoio do Sicoob Credicopa, espetáculo ‘Nas Águas do Imaginar’ celebra a inclusão no domingo (20) em Patos de Minas",
+    "data": "2026-12-19",
+    "fonte": "Sou Patos",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTFCa2xCbUkyZFBDR1NEQ1FPMm1iY0hRUW1UeDgzcHpTYlc4V2djWXVuQTNLWUNrMzBVc2o5aFF6cF8zSjZMa0NWYnpiZjFtMnhXOXRNMWhJQXVtV01TZHhROGhkZ0x3Y1RxVWpWaC1ULW9rbk8yQkdfU0ZzM1lwanJqOWVxcmdkVjJzYmpwTHdCZHdyaW5QU3FJRVZ3RmJ0Mnl3QnYwZ1p1LVdoOGtKZmYwNXltNFY0NFBEbkhCSUpXOEcyWnNDS1YzME1TZXhDV1JpQQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
     "texto": "Mais de 30 anos de história: Sicoob Credicopa fortalece regiões inteiras",
     "data": "2026-12-12",
     "fonte": "Globo",
@@ -984,7 +1002,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional no prêmio Melhores Empresas para Trabalhar do GPTW",
     "data": "2026-12-08",
     "fonte": "Sou Patos",
@@ -992,7 +1010,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Great Place To Work – Sicoob Credicopa conquista 4º lugar em ranking nacional",
     "data": "2026-12-08",
     "fonte": "Patos Notícias",
@@ -1000,7 +1018,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Sicoob Credicopa conquista 4º lugar nacional entre as melhores empresas para trabalhar",
     "data": "2026-12-08",
     "fonte": "Patos Hoje",
@@ -1008,7 +1026,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Sicoob Credicopa é eleito uma das melhores empresas para trabalhar do Brasil e fica em 4º lugar em sua categoria",
     "data": "2026-12-08",
     "fonte": "JP Agora",
@@ -1016,7 +1034,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional entre as melhores empresas para trabalhar, na categoria Cooperativas de Crédito de Médio e Grande Porte",
     "data": "2026-12-08",
     "fonte": "Patrocínio Online",
@@ -1024,19 +1042,11 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Associados do Sicoob Credicopa faturam 1 milhão de pontos Coopera na promoção “Meu Capital Rende Prêmios”",
     "data": "2026-12-08",
     "fonte": "Patos 1",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkNtcll6RTRqTXRXVkMwV1c4YVFnT0d4ZUdFQktqbF9EaEpDWlEyQkI1dndPLUV5S2ZRc2RiMlllNHlILVJUZnVJbVc0WEludEo2b1VHWFE2aV9pUmctVXFUTDByTFpkcmlXTUNEUnhVSXE4MTkzMndYRk84bHozQXhpM25mVE1SVHdUcV9hZHRHWGJaQkJObTd3SHRGdF9SX2ZJazQ4bGROOXpieFJBcDQxdk5jZnBmdElRYTNZaHZtaGtsdi0yMGU4ckx6dGN4cnZR?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Associados Credicopa faturam 1 milhão de pontos Coopera na promoção “Meu Capital Rende Prêmios”",
-    "data": "2026-12-04",
-    "fonte": "Patos Hoje",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUGxJS0U0Rm9RYXFGSEdoNFdmX1h0S2swRVpVMEZ1LXRrUXI0SWtfX0xZQU5zYmg4S1l6Q25CQURvX3F1NEdYRTRiYmt5MVoxU2VOYWhETzZuaG1XTVpvc3VlcUZlT2hneHNzM2NZdXVrbWU2RjJoT1FpdGtQNHB2a3ZwaW5HRWhVN2x4R2dLaFVoU3JVV2xTY0swRzF4X3lYamdGVGx4elY2bkZRT0NhX3hhMUh3Zk05UjRqQlF1MmRlUWFkTEZwa2pHTkhubk1McGxpTA?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
@@ -1328,63 +1338,64 @@
   "anomes": 202609
  },
  "C0084693": {
-  "resumo": "O Nubank destaca-se pela elevada rentabilidade e avanço em soluções tecnológicas. No entanto, entra no radar de risco por apresentar uma taxa de inadimplência superior à média do setor e baixos índices de liquidez imediata.",
+  "resumo": "O Nubank entrou no radar devido a uma inadimplência de 10,0% da carteira (3,5 vezes acima da mediana dos pares) e um nível de liquidez imediata comprimido em 1,4% da captação. Ao mesmo tempo, a instituição apresenta forte rentabilidade com ROE de 49,9% e índice de Basileia de 15,7%. O noticiário recente esteve concentrado em discussões sobre segurança de dados e grandes investimentos institucionais.",
   "pontos": [
    {
-    "texto": "A inadimplência atinge 10,0% da carteira de crédito, o que representa 3,5 vezes a mediana dos concorrentes.",
+    "texto": "A inadimplência acima de 15 dias alcançou 10,0%, patamar 3,5 vezes superior à mediana observada no setor.",
     "evidencias": [
      "F3",
      "F10"
     ]
    },
    {
-    "texto": "A liquidez imediata sobre a captação é de 1,4%, patamar bem abaixo dos pares do mercado.",
+    "texto": "A liquidez imediata representa apenas 1,4% da captação, nível consideravelmente inferior ao de instituições equivalentes.",
     "evidencias": [
      "F2",
      "F9"
     ]
    },
    {
-    "texto": "O banco registra ROE de 49,9% com crescimento de 23,9% na carteira de crédito e 25,7% na captação em 12 meses.",
+    "texto": "Uma parcela relevante do ativo (33,5%) encontra-se alocada fora de caixa, títulos públicos, crédito e cartão.",
     "evidencias": [
-     "F6",
-     "F7",
-     "F11"
+     "F1"
     ]
    },
    {
-    "texto": "Há 33,5% do ativo alocado fora de caixa, títulos, crédito e cartão, considerados de difícil avaliação.",
+    "texto": "A instituição mantém forte rentabilidade e crescimento contínuo, com ROE de 49,9%, expansão de 23,9% na carteira de crédito e índice de Basileia em 15,7%.",
     "evidencias": [
-     "F1"
+     "F5",
+     "F7",
+     "F11"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias destacam avanços em inteligência artificial e selos de prevenção a fraudes, enquanto os dados financeiros mostram uma inadimplência elevada de 10,0%.",
+    "texto": "Enquanto as notícias divulgam grandes contratos de patrocínio com valores milionários na TV e eventos, os indicadores operacionais mostram liquidez imediata de apenas 1,4% e inadimplência de 10,0%.",
     "evidencias": [
+     "F2",
      "F3",
-     "F10",
-     "N4",
-     "N5",
-     "N7",
      "N8"
     ]
    },
    {
-    "texto": "Há cobertura jornalística sobre a análise de tributação de LCI e LCA, mas os dados indicam que 81,0% da captação vem de depósitos a prazo (CDB).",
+    "texto": "A cobertura recente foca majoritariamente em supostos vazamentos de dados e novos recursos tecnológicos, enquanto os principais pontos de atenção prudencial decorrem da qualidade da carteira e do colchão de liquidez.",
     "evidencias": [
-     "F4",
-     "N2"
+     "F2",
+     "F3",
+     "N1",
+     "N4",
+     "N5"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da taxa de inadimplência e qualidade da carteira de crédito",
-   "Comportamento do nível de liquidez imediata frente às captações"
+   "Evolução da inadimplência da carteira de crédito e seu reflexo nas provisões",
+   "Comportamento do nível de liquidez imediata em relação ao ritmo de captações",
+   "Composição e liquidez dos ativos alocados fora das categorias tradicionais de crédito e tesouraria"
   ],
   "metodo": "ia",
-  "chave": "fc91f287dbdd",
+  "chave": "f63fa20ce92d",
   "fatos": [
    {
     "id": "F1",
@@ -1434,6 +1445,46 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Nubank nega vazamento de 120 milhões de registros na dark web",
+    "data": "2026-12-20",
+    "fonte": "TV Sim Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUpQNDY3ZHJKYkZtOTJvOTQ0RW4tR3pJUWtNdVRBS0s2R0d6UDlCd3BFMlZGRzJCc3NXeFZCRVAyQXpnTmluTEdDSGtUaDlqUVBjWUMtMzM2LXlsLVFsN2p5V3RxTmdiLWVxeURtdFl5azNod2NXd3JWZllNU2FHdV8xbFdwV3EyUUltX1lYUFEyM1JCM3dHWDBjRm56WFNWeHZzV1FsdEhhS0preGtUc1V1N3FQMmM?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N2",
+    "texto": "Nubank nega ter sofrido vazamento de dados anunciado na dark web",
+    "data": "2026-12-20",
+    "fonte": "Acia Araçatuba",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1VxUWthSW5keFpGVlpUeTY1b3dHdDAycV9MTXMxSXBldU5yXy1uU01tTTNiaER5WElwaVd1dGZNSnBuTlRrcjNRLS1BaWpFSVM3ZVllNFBKY1JLc3kxOEJhejFReWU0ck1SS3ZLbXVHUDFzMGw4bU81aU02NllWQm1hUUs5UWk0TUpOQnlIU3g?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N3",
+    "texto": "Anyma traz o espetáculo audiovisual ÆDEN ao Nubank Parque nesta quarta",
+    "data": "2026-12-19",
+    "fonte": "Site GLP4",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSENkcVhqaVZGMG5KWl9FMEJtLVkxUDY4QUdSaDRaTmlfaUZjUG1kVFFVampKWHQ3Z3ByR2VSTWNfWXJJcnZJM2w3ZDdnQ25STGJFYVRKTE5DNUlzN2JUbjJpaUZDckNJNkdYSjFlYUI3NkJxWW5tMXdQeF9YWUh0X2NfVFFfb1pFem1ONXN0SGRWdWN4d1VKbFlBVU8?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
+    "texto": "Nubank nega suposto vazamento de dados após anúncio na dark web; veja o que diz a fintech",
+    "data": "2026-12-19",
+    "fonte": "Seu Dinheiro",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlJjcVVFc1lON19ZSDZmNWh0bVM4bHlpU0ZNdnRVVmZubldZS08yYnpaell5el9ycjR2ZnFteVgzelNtY3FnZFVGLXRrTUtPMUJfT1NwUTVSdmFUQm1fYjIycDF5T2wyQVlnMzNNT2l6TE5zblVpMWN1NW5UTG5JQWxLbzZNTS12LTlTRlVoSDl5ZHU4ZGpxMndKUkdRc2o1MWw5eFRtMVNPSTBYQkc5UzhqVnhjTEV4SW5MSlg0T1BiTWtJVjVWUHZ2eDdHX190MUE?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N5",
+    "texto": "Nubank liga conta ao ChatGPT e levanta riscos de segurança",
+    "data": "2026-12-18",
+    "fonte": "SpaceMoney",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jXzZpN19UTUxHaTZiTGNzNk5vNnQ5ajgtR3JTLUNtUFhNYmtvQldibmVkS0Vpb2M3WE5jWXZqV1ozd3VpNVUtVUlGOEliaVprcDVaM1ZWN0wxWUtIUkpZVFlSaGdobzFacTNfVVVOc0JTcmdIYkxzRw?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N6",
     "texto": "HGRE11: R$ 787,6 milhões em compras; Nubank entra",
     "data": "2026-12-18",
     "fonte": "ativovirtual.com.br",
@@ -1441,7 +1492,7 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N2",
+    "id": "N7",
     "texto": "Nubank analisa impacto da tributação de 5% sobre LCI e LCA para emissões a partir de 2027",
     "data": "2026-12-18",
     "fonte": "Brasil Inovador",
@@ -1449,51 +1500,11 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N3",
-    "texto": "Muse, da Meta, poderá pagar contas pelo Nubank com seu aval",
-    "data": "2026-12-18",
-    "fonte": "Let's Money",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRndXbWtoRldMeDJ3ZVM0ODREY2cxb1BIaEk2UWhkd0w1ZFRZNkZZSWtLb1pxM1ZBYWxuVVppYkJrTkUwUFJ2Mko5WktxTDNnTmQ5U3FkMHE5bFpyX3RiN1RfeHBMbGpmTGJJcTlEdG5kRHJ3OWZJclVmMnJRRDFjUlFn?oc=5",
-    "tipo": "Outro assunto"
-   },
-   {
-    "id": "N4",
-    "texto": "Nubank recebe selo de prevenção a fraudes pelo segundo ano; veja os outros 15 certificados",
-    "data": "2026-12-17",
-    "fonte": "Xataka Brasil",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnczX0pUd0Z2MFNOel9qTGVvODVnNnZDcHNYNGpoYzBNa0Jndlc0NTl2ZklYWWRmSFNMUUtTTldXNVpUQ1JBOGZjWFBMaVgyRC1CcVl5RnVIbWdZc29ZLUE5bGtYZW43dkxVNVdxQjJBbGJJd0lyWWRZaE1QSThFM29ONnpacHZlS2JBcXVqU0hDS1N4bDFBWU90ZTNUQ0NEaHFmeEF3b3dKSE85VWN4N2dLR1pRMzg3WTVRMkxn?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N5",
-    "texto": "Nubank, Itaú e PicPay recebem selo da Fin contra fraudes",
-    "data": "2026-12-16",
-    "fonte": "Let's Money",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkNmRi1UYlNyakRzWHdzTmZ5eGxwZlFCc25XYmk5ZHVIVDdNTzF1REt3dHBueUhBQTRpRmpNcURIYktnU2lxRThrbEl3REhEcm0xUXFFWE1EU0J3d0w4ZXFwQnh2b3A4ckVyUTl1Q3pDZE5CSEFabmpYTFBpQW8wTmUxRWNRdTY3?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Clientes do Nubank poderão consultar finanças e preparar pagamentos com IA",
-    "data": "2026-12-16",
-    "fonte": "CidadeMarketing",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcm02UUplVktpYTlPRzRNQzFQQ0lpb3dzX3FMT0pqQjhvbndZa3BjRWFJelZ5R3llTmxScGE5a1c3X3B4V190bmdBc19IbGxkOXlYUHV1QmVJejJSckRMcTczMHdkTzNVaUZBYTlLcmRsWWxHMWhWZGd2Y1BpdnhxVHBKTS1WdU9PWGFsYnNYNWRyTndRb244dnQ4T1Z0eEQ5Q3JDZmFqZVRra2F2Mms1Rmc0ZGRRbWhTVlF2eVdzMm9nX296S1pCejZXONIB0AFBVV95cUxOZ2ZnNXR5RXpZb3hYTW4ybUxpekJQTGxhMXY2ZEZIU3NWbWxxUFJvNzZsM0dyNmRrMEFrWUYtZGJRZ3BCUmFHMjFkSXFfM1RGMEhEUGMtZExFaTllVWNpdzhlMjAxTTJqUVJOYWcxM0thWDB2emVWdjNZVmxZZjM5OGZQSko4QWV0UmRFeUlXM09kVTNEbnd3M3NJNmJ6MU1teG55bkxjRi1IamRMSW50MHhoQklFZEhsblI0ZE81YW9fT0VfOU40SVdyWHM4QjU3?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Nubank lança integração com agentes de inteligência artificial para transações via Pix",
-    "data": "2026-12-16",
-    "fonte": "Brasil Inovador",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWRMZmtzd3NvSXJnQkJraE9Yd2hfYVFwV1hpSDR5UVcyTWFsbk1UTnhodFJaLVQ4U19pajBuX2ZvcjdQNE5RYWwtckRFdG4zTm8xckpITGU5SGVRSnFJaXFLLTJoV3hJVy10QUFlOE9uX3R5TlpUekI3YkgwUmVQUTMxZmYwZFdXNllaTzFxaXFDQVRnbHhVbG5obVlhc19EUnR3U24xYzQteDE0cGRGQng1d01aRXNm?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
     "id": "N8",
-    "texto": "Nubank libera integração com ChatGPT e Claude: veja como funciona",
-    "data": "2026-12-15",
-    "fonte": "UOL",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFNoSjNkYnAzcHBNZWhOT3BaSTA0Y3gtQzRTWmNqc1NEcnJYYnZDNUVTQ2t0ekhBcFY1QzJjcF8xc3duSmhQbnVhQjBkZVV4dC1oV1FtNFhUVHpGV2xjMWdybDlQSXo1U20wbmNHMzVZQkhfczNsblpPOWZ0Yk5zYkdCYW9VQUotYk5scUNpWXA0eEdoUy1uVGpQU1NVQzVHWHNWZjJ1X3J6RlVKYjFaLXJSdEtLZEUtWmZPeUlrMG1Wd21SdWR3?oc=5",
+    "texto": "Globo fecha contrato milionário com Nubank; empresa vai patrocinar 'Avenida Brasil 2' e JN",
+    "data": "2026-12-18",
+    "fonte": "Diario de Cuiabá",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRVRaMEhrbGdWVjlYbHYxNEc5LWRxN3JwQmpnejVKRlJHYk5FM3VaU3laZjN4cS1IaHk4Ukp2WE5abTlWZU1jRXViREZ4TFBrQzVhREpFQVFvMFNlR25PaXJSbzliMThJNldBS2s5OWlmbHZXZ2piNUUtdE9CZk5TekN5WXF0eS1CX2RFWGpyMnVBNnRiclpYZGNGRnJBUExlSG9GcEd6SDh2NTFKOUNtcS1uRWpwNFQ4dlhTTkRTRXc1bnFZbG9tOWtOLU5raTVHblBvRg?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
@@ -1736,10 +1747,10 @@
   "anomes": 202609
  },
  "C0085506": {
-  "resumo": "O Banco Qista entrou no radar devido à proximidade do seu Índice de Basileia em relação ao piso regulatório mínimo, após significativa deterioração anual. A instituição também enfrenta forte aumento da inadimplência, que supera com folga a mediana dos pares, somado à liquidez imediata zerada.",
+  "resumo": "A Qista entrou no radar devido à proximidade de seu Índice de Basileia ao limite mínimo regulatório, acompanhada por uma expressiva elevação na inadimplência ao longo dos últimos 12 meses. Além disso, a instituição apresenta liquidez imediata nula e dependência total de captação via depósitos a prazo.",
   "pontos": [
    {
-    "texto": "O Índice de Basileia atingiu 10,6%, situando-se a menos de 1 ponto percentual do mínimo regulatório de 10,5%, após registrar uma queda de 5,4 pontos percentuais em 12 meses.",
+    "texto": "O Índice de Basileia atingiu 10,6%, situando-se a menos de 1 ponto percentual do mínimo exigido de 10,5%, após registrar uma redução de 5,4 pontos percentuais em 12 meses.",
     "evidencias": [
      "F1",
      "F3",
@@ -1747,7 +1758,7 @@
     ]
    },
    {
-    "texto": "A taxa de inadimplência subiu 11,3 pontos percentuais em 12 meses, alcançando 16,6% da carteira de crédito, o que representa 5,2 vezes a mediana observada entre os pares.",
+    "texto": "A inadimplência alcançou 16,6% da carteira de crédito, nível 5,2 vezes superior à mediana dos pares, refletindo um aumento de 11,3 pontos percentuais no intervalo de um ano.",
     "evidencias": [
      "F2",
      "F6",
@@ -1755,29 +1766,40 @@
     ]
    },
    {
-    "texto": "A liquidez imediata sobre a captação está em 0,0%, enquanto 100,0% dos recursos captados têm origem exclusiva em depósitos a prazo (CDB).",
+    "texto": "A carteira de crédito encolheu 3,4% em 12 meses, ao mesmo tempo em que a captação cresceu 4,6%, sendo integralmente composta por depósitos a prazo (CDB).",
     "evidencias": [
-     "F4",
      "F5",
-     "F10"
-    ]
-   },
-   {
-    "texto": "A carteira de crédito recuou 3,4% em 12 meses, ao mesmo tempo em que a captação total avançou 4,6%.",
-    "evidencias": [
      "F8",
      "F9"
     ]
+   },
+   {
+    "texto": "A liquidez imediata sobre a captação está em 0,0%, patamar significativamente inferior ao observado no restante do segmento.",
+    "evidencias": [
+     "F4",
+     "F10"
+    ]
    }
   ],
-  "contradicoes": [],
+  "contradicoes": [
+   {
+    "texto": "Enquanto o noticiário destaca ações de reposicionamento de marca com a adoção do nome da revista Placar, os dados prudenciais revelam pressão severa sobre o capital e forte deterioração na qualidade do crédito.",
+    "evidencias": [
+     "F1",
+     "F2",
+     "F3",
+     "F6",
+     "N1"
+    ]
+   }
+  ],
   "acompanhar": [
-   "Evolução do Índice de Basileia e eventual necessidade de recomposição de capital para evitar descumprimento regulatório",
-   "Comportamento da inadimplência acima de 15 dias e seus reflexos sobre o provisionamento e o resultado",
-   "Condições de liquidez e capacidade de honrar resgates diante da concentração total do funding em depósitos a prazo"
+   "A recomposição do Índice de Basileia para evitar o descumprimento do patamar regulatório mínimo.",
+   "A trajetória da inadimplência da carteira de crédito e a necessidade de provisionamento adicional.",
+   "A gestão dos vencimentos dos depósitos a prazo e os níveis de liquidez imediata da instituição."
   ],
   "metodo": "ia",
-  "chave": "9f2a4d61155c",
+  "chave": "46802e752f2d",
   "fatos": [
    {
     "id": "F1",
@@ -1824,7 +1846,16 @@
     "texto": "Inadimplência (carteira vencida há mais de 15 dias): 16,6% (balanço de set/2026)"
    }
   ],
-  "noticias": [],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Financeira Qista adota nome da revista esportiva Placar",
+    "data": "2026-12-19",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOck1fRFdyTzFsN0VVWWxrUXBYTl9IajRleDhjLVROTFY1a0ZtVUNvMi1BeWVoRW1icjJ2bUY0THJTR3YxZ3JjblpPenJkQktVaGlsU0VDbk0zaERibUpuSzZDZ3N3dlkzLTZiQ0RBZW53Ym92ZmgwRnZYSHE5U0c2YTlqZWxQaFpFdG4w?oc=5",
+    "tipo": "Outro assunto"
+   }
+  ],
   "anomes": 202609
  },
  "08075352": {

@@ -1,75 +1,68 @@
 {
  "C0081799": {
-  "resumo": "O Banco Digimais chama a atenção por apresentar indicadores de solvência e rentabilidade em níveis críticos, com índice de Basileia e patrimônio líquido negativos, além de expressivo prejuízo e inadimplência muito acima do mercado. Notícias recentes citam aportes bilionários do controlador para reforçar a instituição, mas relatam também questionamentos de auditoria sobre a sua continuidade e menções em investimentos com déficit.",
+  "resumo": "O Banco Digimais apresenta múltiplos indicadores de risco, como índice de Basileia negativo, alta inadimplência e custo de captação elevado, além de capital próprio insuficiente. As notícias de aportes e investimentos não se refletem na melhoria dos indicadores financeiros.",
   "pontos": [
    {
-    "texto": "O banco opera com índice de Basileia negativo em -11,6% e patrimônio líquido negativo equivalente a -3,6% do ativo, após queda de 23,6 pontos percentuais no indicador de capital em 12 meses.",
+    "texto": "Índice de Basileia de -11,6%, muito abaixo do mínimo regulatório de 10,5%",
     "evidencias": [
      "F1",
-     "F6",
-     "F8",
      "F9"
     ]
    },
    {
-    "texto": "A instituição acumulou forte prejuízo no período, registrando ROE de -2337,3% em 12 meses, cenário também citado na imprensa.",
+    "texto": "Patrimônio líquido representa apenas -3,6% do ativo, indicando capital próprio negativo",
     "evidencias": [
-     "F3",
-     "F15",
-     "N7"
+     "F8"
     ]
    },
    {
-    "texto": "A taxa de inadimplência alcançou 34,6% da carteira de crédito, o equivalente a 11,0 vezes a mediana dos pares, acompanhada por um custo de captação de 16,6% ao ano.",
+    "texto": "Inadimplência de 34,6% da carteira, 11 vezes a mediana dos pares",
     "evidencias": [
      "F4",
-     "F5",
-     "F12",
      "F14"
     ]
    },
    {
-    "texto": "A captação é quase que integralmente concentrada em depósitos a prazo (99,8%), enquanto 34,9% dos ativos estão fora de caixa, títulos públicos, crédito ou cartão.",
+    "texto": "Custo de captação de 16,6% ao ano, 1,3 vezes a mediana dos pares, comprimindo a margem de lucro",
     "evidencias": [
-     "F2",
-     "F7"
+     "F5",
+     "F12"
     ]
    },
    {
-    "texto": "O banco foi citado em notícias sobre déficits em investimentos de fundo de previdência/saúde e sobre questionamentos de auditoria quanto à sua continuidade operacional.",
+    "texto": "34,9% do ativo está em títulos, crédito e cartão, ativos de difícil avaliação",
     "evidencias": [
-     "N2",
-     "N3",
-     "N8"
+     "F2"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Notícias informam um aporte de mais de R$ 1,7 bilhão realizado pelo controlador para reforçar o caixa, contudo os dados regulatórios de setembro de 2026 ainda registram patrimônio líquido e Basileia em terreno negativo.",
+    "texto": "Aportes anunciados de R$ 1,714 bi (N7) e R$ 137,5 mi (N1) não se traduzem em melhora do índice de Basileia nem do patrimônio líquido, que permanecem negativos",
     "evidencias": [
+     "N7",
+     "N1",
      "F1",
-     "F8",
-     "N6",
-     "N8"
+     "F8"
     ]
    },
    {
-    "texto": "A carteira de crédito expandiu 10,9% em 12 meses, mesmo em um contexto de inadimplência de 34,6% e dúvidas levantadas por auditoria sobre a sobrevivência da instituição.",
+    "texto": "Reportes de investimento de planos de saúde dos servidores federais (N1, N4) contrastam com a estrutura de financiamento onde 99,8% da captação vem de depósitos a prazo, indicando que os aportes não alteraram a base de recursos",
     "evidencias": [
-     "F4",
-     "F11",
-     "N8"
+     "N1",
+     "N4",
+     "F7"
     ]
    }
   ],
   "acompanhar": [
-   "Efetivação e reflexo contábil do aporte anunciado no patrimônio líquido e no índice de Basileia.",
-   "Evolução e contenção da inadimplência da carteira de crédito.",
-   "Posicionamento e notas explicativas da auditoria independente nos próximos balanços."
+   "Evolução do índice de Basileia no próximo trimestre",
+   "Variação do patrimônio líquido e relação com o ativo",
+   "Taxa de inadimplência da carteira de crédito",
+   "Custo de captação comparado à mediana dos pares"
   ],
   "metodo": "ia",
-  "chave": "2e8df48ede57",
+  "chave": "0949796b4515",
   "fatos": [
    {
     "id": "F1",
@@ -135,6 +128,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Gestora de planos de saúde de servidores federais investiu R$ 137,5 mi no Master, BRB e Digimais e fez aportes na Fictor",
+    "data": "2026-12-20",
+    "fonte": "Times Brasil | CNBC",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0I0R1lqalRtM29FT2dCaGRWTlNVWE9FQVdsdHpxZlFYdDhfWmtqd3YwTnBqRTZjX3YzZmRKNjBDR09hNXFzVm1hZmt3a1NTNEM1aFJWRXlmQXA2MjRRb0ZMVlRfeDI0Y0Q1OERMTXBXLXVFalV6aXE1X2dqMXRHYnR4SlVvTE0xQk9SUnRvZTY5dlpvdGZJeGFudnUwd0k2c0s1bGpKNlBuY1lDVUNFT2tYQVVwN2gxTnN3RkNGYUdZSGlrYl9oTzBucDNoaGdPbGRXVUNSeTJET0FfUnp1NUwwRHFNSXM?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N2",
     "texto": "OPINIÃO | RAQUEL LANDIM: Na complicada engenharia financeira que se criou para salvar o BRB, coube ao contribuinte do Distrito Federal a pesada conta da roubalheira do Master.⁣ ⁣ Foi criada uma nova empresa pública que vai assumir os passivos do",
     "data": "2026-12-19",
     "fonte": "Instagram",
@@ -142,7 +143,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Geap acumula déficit de R$ 700 milhões após investir em fundos ligados a Master, Fictor, BRB e Digimais",
     "data": "2026-12-14",
     "fonte": "Gazeta Mercantil",
@@ -150,7 +151,7 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Plano de saúde dos servidores federais em crise aportou em Master, Fictor, BRB e Digimais",
     "data": "2026-12-14",
     "fonte": "Estadão",
@@ -158,7 +159,7 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Ministério Público suspeita que CEO da Fictor inflou capital de R$ 4,2 milhões para R$ 997,8 milhões sem aporte real",
     "data": "2026-11-26",
     "fonte": "Jornal Grande Bahia",
@@ -166,7 +167,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Fictor, que tentou comprar o Master, é alvo de operação policial",
     "data": "2026-11-26",
     "fonte": "InvestNews",
@@ -174,7 +175,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Edir Macedo reforça caixa do Digimais com aporte de R$ 1,714 bilhão",
     "data": "2026-11-25",
     "fonte": "Brasil Fora da Caverna",
@@ -182,20 +183,12 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "O Globo relata dívidas de empresas e igrejas ligadas a líderes evangélicos e prejuízo no Digimais",
     "data": "2026-11-24",
     "fonte": "Jornal Diário do Povo",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNXc0X3FfUUpydU9lbHhjYmRjTHRQLVp0RVBZbGlDZTZGRVltQkJwRFB3LXFpclhma1RvUGNEWFVaUHZNbXQxLUIyeW03YkFTb2FpcmNySmZMWUJ5MXdXUE9oU0dPOFJaTy1tM21SOG80c2tubE1ZU3NPdTlSY0FfVHNYLVR4V21SNmNRLUNjU0FXdW1ycW9MeXcycTdVeHJJal9qWDBVZHhUOW16VTZvMXJWdWlSU3RUNlJpQU00TmU1NFYxSlZJLUVPZXdvdlVCUDB1dQ?oc=5",
     "tipo": "Prejuízo ou resultado ruim"
-   },
-   {
-    "id": "N8",
-    "texto": "Edir Macedo injeta R$ 1,7 bilhão no Banco Digimais, mas auditoria põe em dúvida a sobrevivência do banco - Ver-o-Fato",
-    "data": "2026-11-22",
-    "fonte": "Ver-o-Fato",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObm5jbExqZjFZcjJFMEpseUxNZ1FXRnBhbEtVWGZCUGpMalRGa0FEaUxEYTJtejcxNWdmNkg2Z1pWQVVIcGtBRHhzMnFXRHVmZS11bjhFeVhpSXpIeFhSZ2JFYXlraDN3TEI2VlJmWnd5cGpjUi1hYzJ3aE1wTzhlRkxsYzYxQnhScXY0VG14aU5PYkpsQWJXRnlhOUF5VTY3V1RGQjNzaU80SHZjZVFYZlpVbjBnU21JSTFhUWdSMDFveEx0SjZj?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202609
@@ -860,19 +853,31 @@
   "anomes": 202609
  },
  "71297899": {
-  "resumo": "O Sicoob Credicopa entrou no radar de risco devido ao prejuízo acumulado e ao aumento expressivo da inadimplência, que atingiu quatro vezes a mediana dos pares. Além disso, o Índice de Basileia apresentou forte queda de 8,5 pontos percentuais em 12 meses, aproximando-se do mínimo regulatório. Esse quadro de estresse financeiro contrasta com a imagem estritamente positiva e institucional veiculada na mídia recente.",
+  "resumo": "O Sicoob Credicopa chama atenção pelo forte crescimento da captação acompanhado de deterioração da rentabilidade, alta inadimplência e queda no índice de Basileia. As notícias recentes, porém, destacam apenas conquistas de prêmios e ações comunitárias, sem refletir esses sinais de risco.",
   "pontos": [
    {
-    "texto": "A cooperativa registrou prejuízo relevante em 12 meses, refletido em um ROE de -41,9%, acompanhado de uma taxa de inadimplência elevada em 13,0% da carteira.",
+    "texto": "Captação cresceu 58,2% em 12 meses, muito acima dos 26,7% de crescimento da carteira de crédito, indicando descompasso entre recursos captados e empréstimos concedidos.",
+    "evidencias": [
+     "F1",
+     "F5",
+     "F10"
+    ]
+   },
+   {
+    "texto": "Inadimplência de 13,0% da carteira, quatro vezes a mediana dos pares, sinalizando deterioração da qualidade de crédito.",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "ROE negativo de -41,9% evidencia prejuízo significativo no período analisado.",
     "evidencias": [
      "F2",
-     "F3",
-     "F13",
      "F14"
     ]
    },
    {
-    "texto": "A solvência sofreu forte deterioração, com o Índice de Basileia caindo 8,5 p.p. em 12 meses e atingindo 12,6%, nível próximo ao piso regulatório de 10,5%.",
+    "texto": "Índice de Basileia em 12,6% com queda de 8,5 p.p. nos últimos 12 meses, aproximando‑se do limite regulatório mínimo.",
     "evidencias": [
      "F4",
      "F6",
@@ -880,52 +885,43 @@
     ]
    },
    {
-    "texto": "Houve aceleração forte na captação de recursos (alta de 58,2%), concentrada majoritariamente em depósitos a prazo (71,3%), superando amplamente o ritmo de expansão da carteira de crédito em 31,5 p.p., com custo de captação em 15,0%.",
+    "texto": "Custo de captação de 15,0% reduz a margem de lucro e pressiona a rentabilidade.",
     "evidencias": [
-     "F1",
-     "F5",
-     "F7",
-     "F9",
-     "F10",
      "F11"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata sobre o total captado situa-se em patamar reduzido de 6,4%.",
-    "evidencias": [
-     "F12"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Enquanto as notícias destacam a solidez de três décadas da cooperativa e seu impacto positivo nas regiões atendidas, os dados do balanço revelam geração de prejuízo (ROE de -41,9%) e inadimplência de 13,0%, quatro vezes superior à dos pares.",
+    "texto": "Enquanto os indicadores apontam prejuízo, alta inadimplência e risco de liquidez, as notícias celebram prêmios de melhor empresa para trabalhar e ações comunitárias, mostrando desconexão entre imagem e performance financeira.",
     "evidencias": [
      "F2",
      "F3",
-     "N2"
-    ]
-   },
-   {
-    "texto": "A cobertura midiática foca em premiações de clima de trabalho (GPTW) e ações comemorativas para associados, omitindo a rápida perda de capitalização demonstrada pela queda de 8,5 p.p. no Índice de Basileia.",
-    "evidencias": [
-     "F6",
-     "N3",
      "N4",
      "N5",
      "N6",
      "N7",
      "N8"
     ]
+   },
+   {
+    "texto": "A forte captação (71,3% proveniente de CDBs) não é mencionada nas notícias, que focam apenas em eventos positivos, ocultando vulnerabilidade de liquidez.",
+    "evidencias": [
+     "F7",
+     "N1",
+     "N2",
+     "N3"
+    ]
    }
   ],
   "acompanhar": [
-   "Evolução do Índice de Basileia para checar se continuará se aproximando do limite mínimo de 10,5%",
-   "Comportamento da carteira de crédito inadimplente e seu impacto sobre a necessidade de novas provisões",
-   "Ritmo de captação e sustentabilidade do custo de captação frente ao nível de liquidez imediata"
+   "Evolução do ROE no próximo trimestre",
+   "Tendência da inadimplência",
+   "Índice de Basileia",
+   "Custo de captação"
   ],
   "metodo": "ia",
-  "chave": "75f659b04e07",
+  "chave": "16879b734713",
   "fatos": [
    {
     "id": "F1",
@@ -987,6 +983,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Cooperadas do Sicoob Credicopa são premiadas em sorteio do Seguro PPR",
+    "data": "2026-12-20",
+    "fonte": "Folha Patense",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNzVJcmV3M3pfeU1XcFlqMlYzZkxibElXYmplOEFPbmZlaXFweXpwZU1Zb2gyMTNwMzNiNFpXQXZLSkI4QmJwMV9OMWxDMjdoWTNBOUlET0R3NmcyVU1mamZGbWVjOWpzeF9TX3Iyemxvd0QtQVJwMWtoSDN6Nm5DUlo5VHZ4U3NUaXE3MF9odGFkTmRLeW1RZGdhc1lfSzZpb2xZ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
     "texto": "Com apoio do Sicoob Credicopa, espetáculo ‘Nas Águas do Imaginar’ celebra a inclusão no domingo (20) em Patos de Minas",
     "data": "2026-12-19",
     "fonte": "Sou Patos",
@@ -994,7 +998,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Mais de 30 anos de história: Sicoob Credicopa fortalece regiões inteiras",
     "data": "2026-12-12",
     "fonte": "Globo",
@@ -1002,7 +1006,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional no prêmio Melhores Empresas para Trabalhar do GPTW",
     "data": "2026-12-08",
     "fonte": "Sou Patos",
@@ -1010,7 +1014,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Great Place To Work – Sicoob Credicopa conquista 4º lugar em ranking nacional",
     "data": "2026-12-08",
     "fonte": "Patos Notícias",
@@ -1018,7 +1022,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Sicoob Credicopa conquista 4º lugar nacional entre as melhores empresas para trabalhar",
     "data": "2026-12-08",
     "fonte": "Patos Hoje",
@@ -1026,7 +1030,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Sicoob Credicopa é eleito uma das melhores empresas para trabalhar do Brasil e fica em 4º lugar em sua categoria",
     "data": "2026-12-08",
     "fonte": "JP Agora",
@@ -1034,19 +1038,11 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional entre as melhores empresas para trabalhar, na categoria Cooperativas de Crédito de Médio e Grande Porte",
     "data": "2026-12-08",
     "fonte": "Patrocínio Online",
     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQX2Y3YWtnSWxPNDdYUG9hdzRHMi1iMHM1WjMtb2RXSTNYUUNEV1hvc1VpejV6TVY3WVktU2tOaVUwSW1tRUxGQlMtd0pwY3VsLXJFVG4wVzNtZV81U0w5RW9MNU12dWppOHRtNjEzbEJUWE5WR2Etb0JGM1dIWHd6U3ptdlR1U2FQUV9sczFKeE1ERGFxYVZLRm5ldTJCUmppNDVRb01aTjRiOHZvTmlpMU9NTXlkUUVUY2NBTThYUVNyZkMxLVJGYXB6WEJONUw2ejlfLUp0bW9SY0tpdmZMZkdYYlZiSll3TF8wbmFLaVluOHpQWDB1cFF3RGtNYWhEU3JjUkx5VThmRFZLQXY4bm1HcUF4RGZ4?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Associados do Sicoob Credicopa faturam 1 milhão de pontos Coopera na promoção “Meu Capital Rende Prêmios”",
-    "data": "2026-12-08",
-    "fonte": "Patos 1",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkNtcll6RTRqTXRXVkMwV1c4YVFnT0d4ZUdFQktqbF9EaEpDWlEyQkI1dndPLUV5S2ZRc2RiMlllNHlILVJUZnVJbVc0WEludEo2b1VHWFE2aV9pUmctVXFUTDByTFpkcmlXTUNEUnhVSXE4MTkzMndYRk84bHozQXhpM25mVE1SVHdUcV9hZHRHWGJaQkJObTd3SHRGdF9SX2ZJazQ4bGROOXpieFJBcDQxdk5jZnBmdElRYTNZaHZtaGtsdi0yMGU4ckx6dGN4cnZR?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
@@ -1609,61 +1605,58 @@
   "anomes": 202609
  },
  "C0084480": {
-  "resumo": "O Banco BBC opera com índice de Basileia próximo ao piso regulatório de 10,5%, após forte expansão na captação e no crédito em 12 meses. A liquidez imediata encontra-se em nível baixo de 1,0% e a rentabilidade do período foi modesta, com ROE de 0,2%. Além disso, o fluxo de notícias associadas ao termo refere-se à rede de comunicação britânica, sem relação com os dados operacionais da instituição financeira.",
+  "resumo": "O Banco BBC chama atenção pelo Índice de Basileia próximo do piso regulatório e por uma liquidez imediata muito baixa frente ao volume captado. Além disso, a instituição apresenta forte expansão de crédito e captação aliada a uma rentabilidade anual praticamente nula.",
   "pontos": [
    {
-    "texto": "O índice de Basileia atingiu 11,2%, situando-se a menos de 1 ponto percentual do limite mínimo regulatório de 10,5%.",
+    "texto": "O Índice de Basileia está em 11,2%, a menos de 1 ponto percentual do mínimo exigido de 10,5%, indicando margem estreita de solvência regulatória.",
     "evidencias": [
      "F1",
      "F5"
     ]
    },
    {
-    "texto": "Houve forte expansão do balanço, com aumento de 56,5% na captação e de 53,6% na carteira de crédito em 12 meses.",
-    "evidencias": [
-     "F2",
-     "F6",
-     "F7"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata corresponde a apenas 1,0% do total captado, nível bem abaixo dos pares de mercado.",
+    "texto": "A liquidez imediata representa apenas 1,0% do total captado, patamar bem inferior ao observado em pares do mercado.",
     "evidencias": [
      "F3",
      "F9"
     ]
    },
    {
-    "texto": "A captação está fortemente concentrada em depósitos a prazo (CDB), que somam 95,3% do total, com custo anual de captação de 12,1%.",
+    "texto": "A captação cresceu 56,5% e a carteira de crédito avançou 53,6% em 12 meses, com 95,3% dos recursos concentrados em depósitos a prazo (CDB).",
     "evidencias": [
+     "F2",
      "F4",
-     "F8"
+     "F6",
+     "F7"
     ]
    },
    {
-    "texto": "Apesar da taxa de inadimplência de 2,0%, a rentabilidade sobre o patrimônio (ROE) foi de 0,2% em 12 meses.",
+    "texto": "O retorno sobre o patrimônio (ROE) foi de apenas 0,2% em 12 meses, contrastando com um custo de captação de 12,1%.",
     "evidencias": [
-     "F10",
+     "F8",
      "F11"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias monitoradas reportam apurações internas ou matérias jornalísticas ligadas ao grupo de mídia britânico BBC, não guardando qualquer relação com a evolução dos números de crédito ou a solvência do banco.",
+    "texto": "As notícias capturadas não condizem com a realidade do banco nem tratam de sua situação financeira, pois referem-se a matérias da rede de comunicação britânica BBC sobre temas variados e uma investigação corporativa dessa emissora.",
     "evidencias": [
-     "F6",
-     "N2"
+     "N1",
+     "N2",
+     "N3",
+     "N4",
+     "N5"
     ]
    }
   ],
   "acompanhar": [
-   "Capacidade de manutenção do índice de Basileia acima do mínimo regulatório diante da expansão do crédito.",
-   "Evolução da liquidez imediata frente à concentração de vencimentos dos depósitos a prazo.",
-   "Trajetória da rentabilidade (ROE) e impactos do custo de captação sobre as margens financeiras."
+   "Evolução do Índice de Basileia e eventual necessidade de aporte de capital",
+   "Nível de liquidez imediata e comportamento dos resgates dos depósitos a prazo",
+   "Desempenho da inadimplência e rentabilidade operacional diante do ritmo de expansão do crédito"
   ],
   "metodo": "ia",
-  "chave": "5a5624d4a153",
+  "chave": "7b2f8e5230c2",
   "fatos": [
    {
     "id": "F1",
@@ -1713,6 +1706,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
+    "data": "2026-12-20",
+    "fonte": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2cWZoTEpLVzRHOVZmSWdxeDI0OUp1QXhHLVh1YTl1OFRIMTRHR0NCNTliaFowYW96V3hzTjRubENlcnR4dTlqLTJMYnRUMGtjdDl6VnJVWEo5MGRQQlJMLUVDQdIBaEFVX3lxTE9NWWlLaGNsZERscTVKckZ1VGlTOFRHYkM4bVI2N1FHdkhTM2t2X2JSemdjRzRZYkQyZXo4TEJYVEJCQ3RYV00zbWNicXB4N0plTWw3M2thOGV5dk1fTW41ZlpUSHN4RFhF?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N2",
     "texto": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga falhas e mistérios da tragédia 10 anos depois",
     "data": "2026-12-14",
     "fonte": "BBC",
@@ -1720,7 +1721,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "“BBC” é investigada por suspeita de antissemitismo contra funcionários",
     "data": "2026-11-29",
     "fonte": "Poder360",
@@ -1728,7 +1729,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "A jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos, tema do filme do momento",
     "data": "2026-11-28",
     "fonte": "BBC",
@@ -1736,7 +1737,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Caso Epstein: Perito diz que fotos da autópsia sugerem que ele foi assassinado na prisão",
     "data": "2026-11-17",
     "fonte": "BBC",

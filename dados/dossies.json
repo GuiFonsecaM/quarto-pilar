@@ -682,50 +682,69 @@
   "anomes": 202609
  },
  "C0084820": {
-  "resumo": "O Mercado Pago aparece no radar de risco devido ao ritmo acelerado de expansão de crédito concomitante a uma taxa de inadimplência expressiva, muito acima da média dos pares. Adicionalmente, a instituição opera com reduzida liquidez imediata e expressiva parcela do ativo fora das linhas financeiras convencionais. Esse quadro de alavancagem requer acompanhamento próximo da sustentabilidade das captações.",
+  "resumo": "Mercado Pago aparece no radar por seu rápido crescimento de captação e carteira de crédito, porém apresenta indicadores de risco elevados, como alta inadimplência, baixa proporção de patrimônio líquido e grande parte dos ativos fora de caixa. Além disso, notícias recentes mostram expansão de produtos ao mesmo tempo em que enfrenta restrições operacionais, gerando tensões entre desempenho e solidez.",
   "pontos": [
    {
-    "texto": "A inadimplência da carteira atingiu 20,2%, patamar 8,2 vezes superior à mediana dos pares, enquanto a carteira de crédito seguiu em expansão acelerada de 69,7% em 12 meses.",
+    "texto": "Captação cresceu 66,7% e a carteira de crédito 69,7% em 12 meses, indicando expansão acelerada que pode pressionar a qualidade dos ativos.",
+    "evidencias": [
+     "F1",
+     "F8"
+    ]
+   },
+   {
+    "texto": "68,9% do ativo está em títulos, crédito e cartão, ativos de difícil avaliação, reduzindo a transparência da posição financeira.",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Inadimplência de 20,2% da carteira, 8,2 vezes a mediana dos pares, sinalizando risco de crédito significativo.",
     "evidencias": [
      "F3",
-     "F8",
      "F11"
     ]
    },
    {
-    "texto": "A liquidez imediata sobre a captação encontra-se em 0,6%, com 68,9% do ativo alocado fora de caixa, títulos, crédito e cartão, fatia que avançou 8,3 pontos percentuais no período.",
-    "evidencias": [
-     "F2",
-     "F5",
-     "F10"
-    ]
-   },
-   {
-    "texto": "A instituição apresenta patrimônio líquido correspondente a 5,5% do ativo total, com índice de Basileia registrado em 14,1%.",
+    "texto": "Patrimônio líquido representa apenas 5,5% do ativo, embora o Índice de Basileia esteja em 14,1%, indicando vulnerabilidade a choques.",
     "evidencias": [
      "F4",
      "F6"
+    ]
+   },
+   {
+    "texto": "Lançamento de cartão global e oferta de CDB com rendimento de 130% do CDI demonstram busca por novos negócios apesar dos indicadores de risco.",
+    "evidencias": [
+     "N6",
+     "N7"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "A instituição mantém forte incentivo comercial à captação, oferecendo CDB a 130% do CDI e lançando novos produtos de cartão, em um momento de liquidez imediata muito baixa (0,6%) e inadimplência de dois dígitos na carteira de crédito.",
+    "texto": "A oferta de novos produtos (cartão global, CDB) contrasta com a liquidez imediata sobre a captação de apenas 0,6% e a alta inadimplência, sugerindo que a expansão pode estar sobrecarregando a capacidade de pagamento.",
     "evidencias": [
      "F10",
-     "F11",
-     "N5",
-     "N6"
+     "F3",
+     "N6",
+     "N7"
+    ]
+   },
+   {
+    "texto": "A exclusão de Mercado Pago das loterias pela Caixa (N1) parece incompatível com o forte crescimento de captação registrado (F7), indicando que a base de captação pode estar se enfraquecendo.",
+    "evidencias": [
+     "F7",
+     "N1"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução do índice de inadimplência da carteira de crédito nos próximos balanços.",
-   "Comportamento do colchão de liquidez imediata frente ao ritmo de crescimento das captações.",
-   "Composição e liquidez dos ativos alocados fora das modalidades bancárias usuais."
+   "Evolução da taxa de inadimplência nos próximos meses",
+   "Variação do Índice de Basileia e do patrimônio líquido relativo ao ativo",
+   "Impacto da exclusão das loterias na captação de recursos",
+   "Desempenho e aceitação do cartão global e dos CDBs ofertados"
   ],
   "metodo": "ia",
-  "chave": "1254638299fd",
+  "chave": "30afbacdbbfe",
   "fatos": [
    {
     "id": "F1",
@@ -779,6 +798,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Caixa exclui Mercado Pago e RecargaPay das loterias, incluindo Mega da Virada, e oficializa pagamento de prêmios via Pix",
+    "data": "2026-12-22",
+    "fonte": "BitNotícias",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObjF3VzVvMVJIOWk3VTBOeXhXZW5SSXN0TzR6NVNzR0xOZTRMVmJ6YWgyc19hRlhMbXdkbm9PZ2ZEUFJrLXJQYUlWN2NCRG9ZQTdieFYxOVV2TGY5MTA3T0huT0tnRFk5Ykh1UWFhcmhCVXUzZktLaEIyNWhHM2JMQi00eHRKdWs?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N2",
     "texto": "MiniPay da Opera lança chave Pix e saldo em USDT",
     "data": "2026-12-22",
     "fonte": "www.guairanews.com",
@@ -786,7 +813,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Dois moradores de Araraquara perdem R$ 3,5 mil",
     "data": "2026-12-22",
     "fonte": "Araraquara News",
@@ -794,7 +821,7 @@
     "tipo": "Prejuízo ou resultado ruim"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Moradores de Araraquara perdem R$ 3,5 mil da conta sem autorização",
     "data": "2026-12-21",
     "fonte": "Araraquara Agora",
@@ -802,7 +829,7 @@
     "tipo": "Prejuízo ou resultado ruim"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "“Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027",
     "data": "2026-12-21",
     "fonte": "Money Times",
@@ -810,7 +837,7 @@
     "tipo": "Saída de executivos ou troca de auditor"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Mercado Pago lança cartão global para compras no exterior em mais de 130 moedas",
     "data": "2026-12-17",
     "fonte": "Exame",
@@ -818,7 +845,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Mercado Pago oferece CDB com rendimento de 130% do CDI",
     "data": "2026-12-17",
     "fonte": "Let's Money",
@@ -826,20 +853,12 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Cade investiga se a Apple barra o Pix por aproximação no iPhone para favorecer o Apple Pay",
     "data": "2026-12-16",
     "fonte": "www.diariodenoticias.com.br",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUhZNHZVd2o4Q1NXMTRzWVFRbko2S0FhTkpQNDRsb09LUEhsYXJCZzUxTWJ5NUc0YkxCcm1RX3M4TF9zWHNqLXZzMFdiMnZ1S0NQb0w3b0Y2ZlNYWHdIOFBOUkRXYmJod2FwT2k3Tmgyd040UkVUajR4bkk1b2RpdFFQb1pzdFA0RzRzWk14VXQ?oc=5",
     "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N8",
-    "texto": "Caixa fora do ar? Pix apresenta instabilidade e afeta clientes de outros bancos nesta quinta (12)",
-    "data": "2026-12-12",
-    "fonte": "Mais Goiás",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGRPMlF0b2k1eUQ2cWZIUk1WZV9tdmpDVk15Q09Sdmg4R3JMbFAwYXJpVHVGQ041c3kxckRUbHViX3pxbnJvX2dnTUFMall3YUJza0ZlaXpMUk1Zak51bDFRYUV5Wno5RXdJRm9WRWQ0ZkdORWYyUU5WWUx6M3V2cElRQzIzcG1YWlFHV3pzaGhSYXNUNHVKNWNWTkFNaTNyNUdsMXhMZVoxMXF4U3dTY3o1YV8xZFVM?oc=5",
-    "tipo": "Outro assunto"
    }
   ],
   "anomes": 202609
@@ -1326,65 +1345,68 @@
   "anomes": 202609
  },
  "C0084693": {
-  "resumo": "O Nubank aparece no radar por apresentar alta concentração de ativos ilíquidos, liquidez imediata muito baixa e inadimplência bem acima da média dos pares. Além disso, o crescimento acelerado da carteira de crédito e o ROE extraordinariamente alto sugerem risco de sustentabilidade.",
+  "resumo": "O Nubank aparece no radar por apresentar indicadores de risco elevados, como alta concentração de ativos ilíquidos, liquidez imediata muito baixa e inadimplência bem acima da média dos pares. Ao mesmo tempo, as notícias divulgadas focam em lançamentos de produtos e resultados positivos, sem mencionar esses pontos críticos.",
   "pontos": [
    {
-    "texto": "33,5% do ativo está em títulos, crédito e cartão, que são difíceis de avaliar, reduzindo a qualidade do balanço",
+    "texto": "33,5% do ativo está em títulos, crédito e cartão, categorias de difícil avaliação, o que aumenta a incerteza sobre o valor real do balanço.",
     "evidencias": [
      "F1"
     ]
    },
    {
-    "texto": "Liquidez imediata corresponde a apenas 1,4% da captação, muito inferior aos concorrentes",
+    "texto": "A liquidez imediata corresponde a apenas 1,4% da captação, muito inferior ao padrão dos concorrentes, indicando vulnerabilidade para atender saques inesperados.",
     "evidencias": [
      "F2",
      "F9"
     ]
    },
    {
-    "texto": "Inadimplência de 10,0% da carteira, 3,5 vezes a mediana dos pares, indica risco de crédito elevado",
+    "texto": "A inadimplência de 10,0% da carteira é 3,5 vezes a mediana dos pares, sinalizando risco de crédito significativo.",
     "evidencias": [
      "F3",
      "F10"
     ]
    },
    {
-    "texto": "Custo de captação de 11,4% ao ano está acima da média do setor, pressionando a margem",
+    "texto": "O custo de captação em 12 meses está em 11,4%, elevado e pode pressionar a rentabilidade diante de margens já altas (ROE 49,9%).",
     "evidencias": [
-     "F8"
-    ]
-   },
-   {
-    "texto": "Crescimento da captação (25,7%) e da carteira de crédito (23,9%) em 12 meses pode sobrecarregar a gestão de risco",
-    "evidencias": [
-     "F6",
-     "F7"
-    ]
-   },
-   {
-    "texto": "ROE de 49,9% em 12 meses sugere estratégia agressiva que pode comprometer a estabilidade financeira",
-    "evidencias": [
+     "F8",
      "F11"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Apesar do alerta de fraude e inadimplência na notícia N1, o ROE extremamente alto (49,9%) indica rentabilidade que não parece refletir o nível de risco apontado",
+    "texto": "Apesar dos indicadores de alta inadimplência e baixa liquidez, as notícias N7 e N8 celebram lucro recorde e desempenho positivo, sem abordar esses riscos.",
     "evidencias": [
-     "F11",
-     "N1"
+     "F3",
+     "F9",
+     "N7",
+     "N8"
+    ]
+   },
+   {
+    "texto": "As comunicações N1 a N6 promovem benefícios de cartões e salas VIP, mas não mencionam a fragilidade de liquidez (F2) ou a alta concentração de ativos ilíquidos (F1).",
+    "evidencias": [
+     "F1",
+     "F2",
+     "N1",
+     "N2",
+     "N3",
+     "N4",
+     "N5",
+     "N6"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da inadimplência nos próximos trimestres",
-   "Índice de liquidez imediata sobre a captação",
-   "Custo médio de captação e sua tendência",
-   "Qualquer confirmação de vazamento de dados ou incidentes de segurança"
+   "Evolução da liquidez imediata sobre a captação (F2/F9)",
+   "Tendência da inadimplência (F3/F10)",
+   "Variação do custo de captação (F8)",
+   "Participação de depósitos a prazo versus depósitos à vista (F4)"
   ],
   "metodo": "ia",
-  "chave": "5bcd5f20fe12",
+  "chave": "a718e6eff7f4",
   "fatos": [
    {
     "id": "F1",
@@ -1434,132 +1456,141 @@
   "noticias": [
    {
     "id": "N1",
-    "texto": "2026: Transformações no Setor Financeiro Impulsionam Nubank e Alertam para Fraudes e Inadimplência em Cenário de Alta de Juros",
-    "data": "2026-12-21",
-    "fonte": "Repórter Maceió",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaE4zdEVkOGZGQWlnV0VOMkpuZm9FVnU5UzI2RVVkclJxdkUzd0VPM0xEUl81dTNQdUpMb0xSNi1OQWpOdFRIczlMY1VIZ0p5R1JkNTFKUUgxb0pPUklKMkRzalJRWFJzSENKWjY4ak5aWVVpalZraDVCLWM3cTQ1YUZSSWNxMjItWkZaUWNPYW0xTUUzVHdyZkNqeTB5SFNRMDJ2R3ZyLWJoc19vUHEtcldhU1lGY1F4NjljRXJOSmpCUVZPQzg4Z1R3Ul9VTmVTaWxaVnUtcUR5WHV3Ml9ERTdnY1g4YTU2MEZYcw?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
+    "texto": "Portal lança Nubank Parque em 3D com a visão de cada setor",
+    "data": "2026-12-23",
+    "fonte": "Portal do Palestra | Palmeiras",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbVFHNUppYjJpZEJiejVGQnVLcFZNdHdheDVTQnhnZUdOZVVnWktVd2FUU2ZVRXpjbnlpYWtOMkpDTGxBTjBZYkkyakQteksyTmpFLTRBT3ctRGYtblBaWV9JRDBmWTNMa2tYZnBsblpXT2gxZWVMcGIzT3RtRFEzUWxKNVMxdEQ3N3Z2eEI5YmM5aFNjWmJz0gGXAUFVX3lxTE1tUUc1SmliMmlkQmJ6NUZCdUtwVk10d2F4NVNCeGdlR05lVWdaS1V3YVRTZlVFemNueWlha04ySkNMbEFOMFliSTJqRC16SzJOakUtNEFPdy1EZi1uUFpZX0lEMGZZM0xra1hmcGxuWldPaDFlZUxwYjNPdG1EUTNRbEo1UzF0RDc3dnZ4QjliYzloU2NaYnM?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
     "id": "N2",
-    "texto": "Nubank altera horários de TED, boletos e investimentos no Natal e Ano Novo",
-    "data": "2026-12-21",
-    "fonte": "Fala Você Notícias",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN1pjSUVRbF9Wa2k4WDV6OFFpdzdqZFJCYVFBMUVRYW81S0dDSDJlejdGRzdfSFJkd3JRUUFveHM3UzgxMXVyRG5ITmdxUWVYQlFHNk9yazBWZ0drZjdGaV9XM1VlVkdUeXd1c3BwRHZFMDhGUVBuTmFuZ0FOX25nRTR1NHFCa21TUkJON2QzNGtDd3A0SlZKTFlJR2RWaktPaWNxRUlCM0dvUmJ0aFBTZGE5TW1oYjJRVFZfYlN1RW5YNDdDNlE?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Prorrogado: Nubank Ultravioleta dá 35% de bônus na primeira transferência para o LATAM Pass",
+    "data": "2026-12-22",
+    "fonte": "gamepad.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MZm9KQXhTRGNPNmR3RjhRSk01RjVVVXcxOGR1V0ZENF9OQ0dNaU13SDA4V0g2VzRRaEdwc3oxdVl0TTZIQnc?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
     "id": "N3",
-    "texto": "Nubank altera horários de TED, boletos e investimentos no fim do ano; confira",
-    "data": "2026-12-21",
-    "fonte": "A TARDE",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzNOQ05LWHBkUWNRWm5zZUZzYVY5SERabm52VGxaeVF3cXpNUWQ4UTY3bllITHBHUjFNTzVpWnBoSTFNbFJ6SnRiQ2tfOTF0S0dRVUd3Wnd0QkhzeXVuMnlRTzdxenBFR05acGd5TXI0SW5mUkl6NVZueWNOSlhLTlU3MzVmcFBNaXh4cnhIQ2JqNDBMNWNrSVZvUnRndXlyLXFlT3ZYNWpmN0s5RUEyYVctMDfSAbwBQVVfeXFMUExObGk3dG9VTXprSW10LThmd0tCV3hXaTltSDUwV1dxWlJLalF1cjljRzhhdTBORlYxZi0xR0phcnVjNml1XzQxNzN0U2JRNjZkbnR4MlVXaTFUdXRUUDlKQ2sxeEl6NkI4OWFKSllQV1BtRUliMVhvT1RVLTRzR2RZeXZ5a1Q3YVlLbHN5UmVSeHgtbDVZMDUyUzVVVEgwTGFDN1hFX1VZV3FncERzWGpqT3Z3OTBWM0xSd24?oc=5",
-    "tipo": "Outro assunto"
+    "texto": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
+    "data": "2026-12-22",
+    "fonte": "Passageiro de Primeira",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGRSaGczT2pZMk1OTHVEVnBBUDZlbi1nei1xUHFrUFcxb1ZZbm80RDZ5SzV1U3FIcnRQaVVWWFZoRVlIajdIU3gtVXZtZVJfUkxSSjVROHdhUGtyVUxsYTM3SjBicEdaOHQyNUdUMUJhYm1sREdLUTdScEpibWJWVngtcTF6bTIzT0R3QlV3SmpReVZtQWZKeVNfZUpkcm42cFBxeFhHT01YcElMNE9TcTNybmlfZ1NXMzVUUVB2RUpGQlREbGx3?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
     "id": "N4",
-    "texto": "Nubank nega vazamento de 120 milhões de registros na dark web",
-    "data": "2026-12-20",
-    "fonte": "TV Sim Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUpQNDY3ZHJKYkZtOTJvOTQ0RW4tR3pJUWtNdVRBS0s2R0d6UDlCd3BFMlZGRzJCc3NXeFZCRVAyQXpnTmluTEdDSGtUaDlqUVBjWUMtMzM2LXlsLVFsN2p5V3RxTmdiLWVxeURtdFl5azNod2NXd3JWZllNU2FHdV8xbFdwV3EyUUltX1lYUFEyM1JCM3dHWDBjRm56WFNWeHZzV1FsdEhhS0preGtUc1V1N3FQMmM?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
+    "texto": "Nubank abre sala VIP de 1.150 m² em Guarulhos com buffet, café e drinks de graça para clientes Ultravioleta",
+    "data": "2026-12-22",
+    "fonte": "gamepad.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFeGx0bzZQUTl6R0xyNl94SkQ3X0R6NmZLaUdSaE9BUi1rQW1HcEEyaE1TOVlPTklGVHk5SVhyM1lJZXM1Z3c?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
     "id": "N5",
-    "texto": "Nubank nega ter sofrido vazamento de dados anunciado na dark web",
-    "data": "2026-12-20",
-    "fonte": "Acia Araçatuba",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1VxUWthSW5keFpGVlpUeTY1b3dHdDAycV9MTXMxSXBldU5yXy1uU01tTTNiaER5WElwaVd1dGZNSnBuTlRrcjNRLS1BaWpFSVM3ZVllNFBKY1JLc3kxOEJhejFReWU0ck1SS3ZLbXVHUDFzMGw4bU81aU02NllWQm1hUUs5UWk0TUpOQnlIU3g?oc=5",
+    "texto": "“Jogo que paga no Pix” e “Nubank Cassino”: como reconhecer apps e páginas falsas",
+    "data": "2026-12-22",
+    "fonte": "The Clutch",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1hBbDUwWC1HM3dsSVdUTndMaEdkOXU3aXZuejhXSGRXMVZPS1U3U3hYdEVBN0U4LUZpVkVaeTI1VkNSaUs2TG5hS05STjBYclVUcGNzSjBxMDBzVV9xcDI4Q1I2eC1WQnVzci1EMXAwdVd2WEhjVDRtME53Z0kzbmFlSzRaN1RxNDJnMW1IQUpIUQ?oc=5",
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
     "id": "N6",
-    "texto": "Anyma traz o espetáculo audiovisual ÆDEN ao Nubank Parque nesta quarta",
-    "data": "2026-12-19",
-    "fonte": "Site GLP4",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSENkcVhqaVZGMG5KWl9FMEJtLVkxUDY4QUdSaDRaTmlfaUZjUG1kVFFVampKWHQ3Z3ByR2VSTWNfWXJJcnZJM2w3ZDdnQ25STGJFYVRKTE5DNUlzN2JUbjJpaUZDckNJNkdYSjFlYUI3NkJxWW5tMXdQeF9YWUh0X2NfVFFfb1pFem1ONXN0SGRWdWN4d1VKbFlBVU8?oc=5",
+    "texto": "Nova chance! Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
+    "data": "2026-12-22",
+    "fonte": "Melhores Cartões",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQW9KemkwNmlxRENIQmxzVm5jUUxWRHU3UGRJRlQ3cGNMb2dmUDVvSk4zZ1VVR1BHUlQ4NnpFelJ2M0F1NVJNSnQtMWQ5bzdrX2ZoNkpTQ09nLUY2X0xVR3N1Z3VseG1JWnphUGRCdnNJMnVVeF9BTjA5NGhBc19fOXlRTU45Z0FxRXNsZ1htRk9IVnNs?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
     "id": "N7",
-    "texto": "Nubank nega suposto vazamento de dados após anúncio na dark web; veja o que diz a fintech",
-    "data": "2026-12-19",
-    "fonte": "Seu Dinheiro",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlJjcVVFc1lON19ZSDZmNWh0bVM4bHlpU0ZNdnRVVmZubldZS08yYnpaell5el9ycjR2ZnFteVgzelNtY3FnZFVGLXRrTUtPMUJfT1NwUTVSdmFUQm1fYjIycDF5T2wyQVlnMzNNT2l6TE5zblVpMWN1NW5UTG5JQWxLbzZNTS12LTlTRlVoSDl5ZHU4ZGpxMndKUkdRc2o1MWw5eFRtMVNPSTBYQkc5UzhqVnhjTEV4SW5MSlg0T1BiTWtJVjVWUHZ2eDdHX190MUE?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
+    "texto": "Nubank encerra 2026 com lucro recorde e crédito em foco",
+    "data": "2026-12-22",
+    "fonte": "SpaceMoney",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aNGZoT0NqdHlfbktMTFVXWTViTUlna29oamJaUDAwRFE3bVVLUmRNX29mY1NxdnBzclJqSDB1dnhFSzdyRWR5VDExZHQxUFJmd1pXXzI2MVVXdmRmUVl2NERxNENlMzFqUmtqSzBQUWpCX1lxZFBSNEVR?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
     "id": "N8",
-    "texto": "Nubank liga conta ao ChatGPT e levanta riscos de segurança",
-    "data": "2026-12-18",
-    "fonte": "SpaceMoney",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jXzZpN19UTUxHaTZiTGNzNk5vNnQ5ajgtR3JTLUNtUFhNYmtvQldibmVkS0Vpb2M3WE5jWXZqV1ozd3VpNVUtVUlGOEliaVprcDVaM1ZWN0wxWUtIUkpZVFlSaGdobzFacTNfVVVOc0JTcmdIYkxzRw?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
+    "texto": "Nubank (ROXO34): como foi o desempenho em 2026 e o que esperar para 2027 - Suno",
+    "data": "2026-12-22",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hQ3ZCamdjWjZRekozYTkzc3lrckpFSG9fUmdRZlRuaXhYSmZOWjNfSlZEOGdCa3pnNGlsQ05XWkRUTTZsWWtQY09ua2NIdzBlUGlJOWNTbTZ1cGVVNEpQMEpORE5GT0c4c1lyWE9TRHhZM1ZIVUR5WnVBbi1tZDDSAYQBQVVfeXFMUHkwUm90c2I3NkcxSWdILXh6Nk1ETmVxb0RSbVhTRzFPZHJMTXdBZFlLd2hGRWZtSmx1dnlFaHZScjF3Q25vMGotVE9uZU9PM0k0X1hvalVodVdOUWZ4WEExcmJiNllhek4wUE9UN09HYUd4RmYzY19vYTR6SHRmVnRBSXhE?oc=5",
+    "tipo": "Outro assunto"
    }
   ],
   "anomes": 202609
  },
  "C0084480": {
-  "resumo": "O BBC aparece no radar devido a indicadores de liquidez muito baixos, custos de captação elevados e rentabilidade quase nula, apesar de um forte crescimento de captação e crédito. Além disso, há risco reputacional apontado por investigações recentes que não se refletem nos números divulgados.",
+  "resumo": "O BBC aparece no radar por indicadores de risco de capital, liquidez e rentabilidade, além de um crescimento acelerado de captação concentrada em CDBs. As notícias trazem questões de governança e reputação que não se refletem nos dados financeiros apresentados, gerando inconsistências.",
   "pontos": [
    {
-    "texto": "A liquidez imediata sobre a captação está em 1,0%, muito abaixo dos pares, o que indica vulnerabilidade para atender saques inesperados",
+    "texto": "O Índice de Basileia está em 11,2%, apenas 0,7 ponto percentual acima do mínimo exigido de 10,5%, indicando pouca margem de segurança.",
+    "evidencias": [
+     "F1",
+     "F5"
+    ]
+   },
+   {
+    "texto": "A liquidez imediata corresponde a apenas 1,0% da captação, valor muito inferior ao dos pares, sinalizando vulnerabilidade em situações de saída de recursos.",
     "evidencias": [
      "F3",
      "F9"
     ]
    },
    {
-    "texto": "O custo de captação de 12,1% é alto e compromete a margem de lucro, refletido no ROE de apenas 0,2% em 12 meses",
+    "texto": "A captação cresceu 56,5% em 12 meses, mas 95,3% desse volume vem de depósitos a prazo (CDB), apontando risco de concentração de fontes de recursos.",
     "evidencias": [
-     "F8",
+     "F2",
+     "F4",
+     "F6"
+    ]
+   },
+   {
+    "texto": "O ROE de 0,2% demonstra rentabilidade praticamente nula, o que pode comprometer a geração de valor para acionistas.",
+    "evidencias": [
      "F11"
     ]
    },
    {
-    "texto": "A rápida expansão da captação (+56,5%) e da carteira de crédito (+53,6%) pode estar sobrecarregando a estrutura de capital, já que o Índice de Basileia está apenas 0,7 ponto percentual acima do mínimo exigido",
+    "texto": "O crédito cresceu 53,6% em 12 meses, enquanto a inadimplência está em 2,0%; o ritmo acelerado de crédito pode pressionar a qualidade da carteira.",
     "evidencias": [
-     "F2",
      "F7",
-     "F1",
-     "F5"
+     "F10"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Apesar do crescimento de 56,5% na captação, a liquidez imediata de 1,0% não condiz com a expectativa de solidez que esse aumento deveria proporcionar",
+    "texto": "Notícias como N5 (investigação por antissemitismo) e N1 (ligações políticas) apontam riscos reputacionais e de governança, porém os fatos financeiros não apresentam qualquer registro de sanções, multas ou impactos operacionais relacionados.",
     "evidencias": [
-     "F2",
-     "F9"
-    ]
-   },
-   {
-    "texto": "A notícia N4 sobre investigação de antissemitismo aponta risco reputacional, mas os indicadores financeiros (F1‑F11) não mostram deterioração de capital ou rentabilidade relacionada a esse risco",
-    "evidencias": [
-     "N4",
-     "F11"
-    ]
-   },
-   {
-    "texto": "Diversas notícias (N1, N2, N3, N5, N6) tratam de casos criminais ou culturais sem conexão direta com o banco, indicando que os fatos financeiros não capturam possíveis impactos de reputação ou governança",
-    "evidencias": [
+     "N5",
      "N1",
+     "F1",
+     "F5"
+    ]
+   },
+   {
+    "texto": "Diversas notícias (N2, N3, N4, N6, N7) tratam de casos criminais ou eventos externos que não têm relação direta com os indicadores de risco bancário, indicando uma desconexão entre o conteúdo noticioso e os dados de risco.",
+    "evidencias": [
      "N2",
      "N3",
-     "N5",
-     "N6"
+     "N4",
+     "N6",
+     "N7",
+     "F2",
+     "F8"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da liquidez imediata (percentual sobre captação)",
-   "Variação do custo de captação e sua relação com a margem de lucro",
-   "ROE trimestral e tendência de rentabilidade",
-   "Desdobramentos da investigação de antissemitismo e possíveis impactos reputacionais"
+   "Evolução do Índice de Basileia no próximo trimestre",
+   "Variação da liquidez imediata e sua comparação com o setor",
+   "Composição da captação (percentual de CDBs vs outras fontes)",
+   "Taxa de inadimplência e crescimento da carteira de crédito"
   ],
   "metodo": "ia",
-  "chave": "bcc5708a4d19",
+  "chave": "974069b81ae9",
   "fatos": [
    {
     "id": "F1",
@@ -1609,6 +1640,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
+    "data": "2026-12-23",
+    "fonte": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFd2FDVFRtNFR4ZEp5TjdOT3hxTy1CNnJ3WU5kVTVodFNoVkRTUjNoSG5IRlNqN0wycEVXejVacW5ZbVhla09jTGVUNE1pbUwzRFFBMk9YVXFFeFdRQWEzMENGWdIBaEFVX3lxTE9HUzJLNVNyRHE1S3hpNHJ2RHZBOW01U28zS3c1QldmYldoQWZ4WGpVcm1kRmt2MGNYb3JaWmNqdlhJOHdRZEdOSmgtSXhKTUg1clJWd0ZBbjVyR1VDODZtZmk2YkVKZVJ1?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N2",
     "texto": "Philip Young, empresário e ex-vereador britânico que dopava e abusava da esposa, é sentenciado à prisão perpétua",
     "data": "2026-12-21",
     "fonte": "BBC",
@@ -1616,7 +1655,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
     "data": "2026-12-20",
     "fonte": "BBC",
@@ -1624,7 +1663,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga falhas e mistérios da tragédia 10 anos depois",
     "data": "2026-12-14",
     "fonte": "BBC",
@@ -1632,7 +1671,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "“BBC” é investigada por suspeita de antissemitismo contra funcionários",
     "data": "2026-11-29",
     "fonte": "Poder360",
@@ -1640,7 +1679,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "A jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos, tema do filme do momento",
     "data": "2026-11-28",
     "fonte": "BBC",
@@ -1648,7 +1687,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Caso Epstein: Perito diz que fotos da autópsia sugerem que ele foi assassinado na prisão",
     "data": "2026-11-17",
     "fonte": "BBC",

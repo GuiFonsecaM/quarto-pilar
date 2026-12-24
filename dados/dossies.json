@@ -864,31 +864,24 @@
   "anomes": 202609
  },
  "71297899": {
-  "resumo": "O Sicoob Credicopa chama atenção pelo forte crescimento da captação acompanhado de deterioração da rentabilidade, alta inadimplência e queda no índice de Basileia. As notícias recentes, porém, destacam apenas conquistas de prêmios e ações comunitárias, sem refletir esses sinais de risco.",
+  "resumo": "O Sicoob Credicopa entra no radar devido a indicadores operacionais pressionados, caracterizados por prejuízo, inadimplência acima do mercado e queda no Índice de Basileia. Em contrapartida, a cobertura de imprensa foca em premiações corporativas, ações comunitárias e sorteios para clientes.",
   "pontos": [
    {
-    "texto": "Captação cresceu 58,2% em 12 meses, muito acima dos 26,7% de crescimento da carteira de crédito, indicando descompasso entre recursos captados e empréstimos concedidos.",
-    "evidencias": [
-     "F1",
-     "F5",
-     "F10"
-    ]
-   },
-   {
-    "texto": "Inadimplência de 13,0% da carteira, quatro vezes a mediana dos pares, sinalizando deterioração da qualidade de crédito.",
-    "evidencias": [
-     "F3"
-    ]
-   },
-   {
-    "texto": "ROE negativo de -41,9% evidencia prejuízo significativo no período analisado.",
+    "texto": "A instituição registrou prejuízo relevante no período, com ROE de -41,9%.",
     "evidencias": [
      "F2",
      "F14"
     ]
    },
    {
-    "texto": "Índice de Basileia em 12,6% com queda de 8,5 p.p. nos últimos 12 meses, aproximando‑se do limite regulatório mínimo.",
+    "texto": "A inadimplência alcançou 13,0% da carteira de crédito, o que representa 4,0 vezes a mediana registrada pelos pares.",
+    "evidencias": [
+     "F3",
+     "F13"
+    ]
+   },
+   {
+    "texto": "O Índice de Basileia recuou 8,5 p.p. em 12 meses, caindo para 12,6% e aproximando-se do mínimo regulatório de 10,5%.",
     "evidencias": [
      "F4",
      "F6",
@@ -896,43 +889,38 @@
     ]
    },
    {
-    "texto": "Custo de captação de 15,0% reduz a margem de lucro e pressiona a rentabilidade.",
+    "texto": "Houve expressivo aumento da captação (58,2%), superando o ritmo da carteira de crédito em 31,5 p.p., com 71,3% dos recursos vindos de depósitos a prazo.",
     "evidencias": [
-     "F11"
+     "F1",
+     "F5",
+     "F7",
+     "F9",
+     "F10"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Enquanto os indicadores apontam prejuízo, alta inadimplência e risco de liquidez, as notícias celebram prêmios de melhor empresa para trabalhar e ações comunitárias, mostrando desconexão entre imagem e performance financeira.",
+    "texto": "As notícias destacam premiação da instituição no ranking GPTW, reputação de mais de 30 anos e prêmios entregues a cooperados, sem mencionar o prejuízo financeiro acumulado e a inadimplência elevada no período.",
     "evidencias": [
      "F2",
      "F3",
+     "N1",
+     "N2",
      "N4",
      "N5",
      "N6",
      "N7",
      "N8"
     ]
-   },
-   {
-    "texto": "A forte captação (71,3% proveniente de CDBs) não é mencionada nas notícias, que focam apenas em eventos positivos, ocultando vulnerabilidade de liquidez.",
-    "evidencias": [
-     "F7",
-     "N1",
-     "N2",
-     "N3"
-    ]
    }
   ],
   "acompanhar": [
-   "Evolução do ROE no próximo trimestre",
-   "Tendência da inadimplência",
-   "Índice de Basileia",
-   "Custo de captação"
+   "A trajetória do Índice de Basileia em relação ao piso exigido de 10,5%.",
+   "A capacidade de recuperação dos resultados operacionais (ROE) e a contenção da inadimplência."
   ],
   "metodo": "ia",
-  "chave": "16879b734713",
+  "chave": "92e84e7f8435",
   "fatos": [
    {
     "id": "F1",
@@ -994,6 +982,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Cooperada do Sicoob Credicopa, em Paracatu (MG), ganha caminhonete 0 km na Poupança Premiada Sicoob 2026",
+    "data": "2026-12-23",
+    "fonte": "Paracatu News",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXFiVmpYaVBVZUVZUmF4dEN4azFYSTZhQTNLaTlBdC1JTXRMVU50aXNObTRVZGxzOWthUEpxVmphZ3QtMVFHajBqVUtVR1YyRGJOSk9Md3pQQW5YUVg0MHFBNzJmUFZETkhiNUhDN0hmRG5JdDVOX1RBa1EyOG52QmtEOFppRUI3N2UxT3JpUG10MHdZUUhHMVd6VmhaMEpDdi1TUkZ0bl9PeFh1MnEwN2NmRXNCQzhuamtuUnVyT3lOb0Fkd2lySnZUbDVOaWsxUHpHMlQ3U3JUUQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
     "texto": "Cooperadas do Sicoob Credicopa são premiadas em sorteio do Seguro PPR",
     "data": "2026-12-20",
     "fonte": "Folha Patense",
@@ -1001,7 +997,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Com apoio do Sicoob Credicopa, espetáculo ‘Nas Águas do Imaginar’ celebra a inclusão no domingo (20) em Patos de Minas",
     "data": "2026-12-19",
     "fonte": "Sou Patos",
@@ -1009,7 +1005,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "Mais de 30 anos de história: Sicoob Credicopa fortalece regiões inteiras",
     "data": "2026-12-12",
     "fonte": "Globo",
@@ -1017,7 +1013,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional no prêmio Melhores Empresas para Trabalhar do GPTW",
     "data": "2026-12-08",
     "fonte": "Sou Patos",
@@ -1025,7 +1021,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Great Place To Work – Sicoob Credicopa conquista 4º lugar em ranking nacional",
     "data": "2026-12-08",
     "fonte": "Patos Notícias",
@@ -1033,7 +1029,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Sicoob Credicopa conquista 4º lugar nacional entre as melhores empresas para trabalhar",
     "data": "2026-12-08",
     "fonte": "Patos Hoje",
@@ -1041,19 +1037,11 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Sicoob Credicopa é eleito uma das melhores empresas para trabalhar do Brasil e fica em 4º lugar em sua categoria",
     "data": "2026-12-08",
     "fonte": "JP Agora",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNkpYLTVRWmdrMk9zTkhMZC0xUnhPcG5MZk9Cb2lXQ2NOSUFtYzBlQkw5QjV1R1lSX21oWlM1aFZXVmloVEJZT2RDcTFEZkpseG9ZQ04wUTZ2djEwY0hpZU95ZkhvU2JLa01HWGZGMVJuNWxXcmZoYmV6dGg4RXZzcVV3QV9DNDVWRkJQdjdldWVkaDZLTmo0bFppck5BaDZXNUNpbmpXZEZINC1Xd0lfaE9TZzdjcm1nLWh2UHZCQlJiWC1kZnlCMGdZdXlCZw?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Sicoob Credicopa conquista o 4º lugar nacional entre as melhores empresas para trabalhar, na categoria Cooperativas de Crédito de Médio e Grande Porte",
-    "data": "2026-12-08",
-    "fonte": "Patrocínio Online",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQX2Y3YWtnSWxPNDdYUG9hdzRHMi1iMHM1WjMtb2RXSTNYUUNEV1hvc1VpejV6TVY3WVktU2tOaVUwSW1tRUxGQlMtd0pwY3VsLXJFVG4wVzNtZV81U0w5RW9MNU12dWppOHRtNjEzbEJUWE5WR2Etb0JGM1dIWHd6U3ptdlR1U2FQUV9sczFKeE1ERGFxYVZLRm5ldTJCUmppNDVRb01aTjRiOHZvTmlpMU9NTXlkUUVUY2NBTThYUVNyZkMxLVJGYXB6WEJONUw2ejlfLUp0bW9SY0tpdmZMZkdYYlZiSll3TF8wbmFLaVluOHpQWDB1cFF3RGtNYWhEU3JjUkx5VThmRFZLQXY4bm1HcUF4RGZ4?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
@@ -1169,10 +1157,19 @@
   "anomes": 202609
  },
  "C0080642": {
-  "resumo": "A Porto Seguro entrou no radar de risco devido ao aumento expressivo da inadimplência e à forte disparidade entre o crescimento das captações e da carteira de crédito. Enquanto os indicadores operacionais do banco mostram pressão na qualidade dos ativos e baixa liquidez imediata, o noticiário recente foca em aportes corporativos na divisão de saúde ou temas alheios à instituição financeira. Trata-se de um sinal de alerta estatístico sobre a eficiência e a alocação dos recursos captados.",
+  "resumo": "O banco Porto Seguro atrai atenção por um crescimento acelerado na captação de recursos e forte rentabilidade, impulsionado também por aportes no seu grupo. No entanto, apresenta uma taxa de inadimplência bastante elevada em comparação aos pares e um indicador de liquidez imediata reduzido. Além disso, há notícias que mencionam a cidade homônima e não se aplicam à saúde financeira da instituição.",
   "pontos": [
    {
-    "texto": "A inadimplência atingiu 14,8% da carteira, operando em patamar 4,7 vezes superior à mediana dos pares e registrando alta de 4,3 pontos percentuais em 12 meses.",
+    "texto": "A captação de recursos cresceu 98,1% em 12 meses, avançando 84,0 p.p. acima do crescimento da carteira de crédito, que subiu 14,1%.",
+    "evidencias": [
+     "F1",
+     "F3",
+     "F6",
+     "F7"
+    ]
+   },
+   {
+    "texto": "A inadimplência alcançou 14,8% da carteira, um aumento de 4,3 p.p. em 12 meses e valor 4,7 vezes superior à mediana dos concorrentes.",
     "evidencias": [
      "F2",
      "F4",
@@ -1180,17 +1177,7 @@
     ]
    },
    {
-    "texto": "O volume de captação avançou 98,1% em 12 meses, superando o crescimento da carteira de crédito em 84,0 pontos percentuais, com custo de captação em 12,4%.",
-    "evidencias": [
-     "F1",
-     "F3",
-     "F6",
-     "F7",
-     "F8"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata sobre a captação encontra-se em 1,5%, em um contexto de índice de Basileia de 13,6% e ROE de 16,2%.",
+    "texto": "A instituição mantém rentabilidade sólida com ROE de 16,2% e Índice de Basileia de 13,6%, embora a liquidez imediata sobre a captação esteja em 1,5%.",
     "evidencias": [
      "F5",
      "F9",
@@ -1200,36 +1187,30 @@
   ],
   "contradicoes": [
    {
-    "texto": "As notícias destacam um aporte relevante de mais de R$ 462 milhões da IFC na controlada Porto Saúde, transmitindo uma imagem de solidez e expansão institucional, enquanto os dados financeiros do banco apontam inadimplência elevada de 14,8% e baixa liquidez imediata de 1,5%.",
+    "texto": "Notícias relativas a ações policiais e ao turismo dizem respeito à cidade de Porto Seguro na Bahia, não possuindo vínculo com os indicadores financeiros da instituição.",
     "evidencias": [
-     "F2",
-     "F9",
-     "F10",
-     "N2",
-     "N3",
-     "N4",
-     "N5",
-     "N6",
-     "N7"
+     "N1",
+     "N2"
     ]
    },
    {
-    "texto": "Parte expressiva da cobertura recente associa o nome da instituição a eventos municipais de turismo e educação, omitindo por completo a deterioração do crédito e o descompasso na captação bancária.",
+    "texto": "Enquanto o noticiário destaca um aporte relevante de R$ 462 milhões do IFC na Porto Saúde, os dados bancários evidenciam alta inadimplência de 14,8% e baixa liquidez imediata de 1,5%.",
     "evidencias": [
-     "F3",
-     "F4",
-     "N1",
+     "F2",
+     "F9",
+     "N3",
+     "N5",
      "N8"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução do índice de inadimplência e provisões para devedores duvidosos nos próximos balanços.",
-   "Destinação do excedente de captação e seu reflexo no nível de liquidez imediata.",
-   "Comportamento da margem financeira frente ao custo de captação de 12,4%."
+   "Comportamento e gestão do nível de inadimplência nos próximos trimestres.",
+   "Níveis de liquidez imediata em relação ao ritmo de captação de recursos.",
+   "Impactos dos investimentos recebidos pelo grupo sobre a estrutura financeira do banco."
   ],
   "metodo": "ia",
-  "chave": "75c5b85f3f5a",
+  "chave": "45c6fcedceae",
   "fatos": [
    {
     "id": "F1",
@@ -1279,6 +1260,14 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "FICCO/BA, FICCO/Porto Seguro e PMBA desarticulam laboratório de drogas em Porto Seguro/BA — Polícia Federal",
+    "data": "2026-12-23",
+    "fonte": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNTV6LW9XVDRwRTdJTVh6VEpGYzJnOG5JU2FxbEljemxnZGVTTG5XMi1zOWRHX0hESDMzRWxkMHRXbWhyMzBDOWpXRkVvUlhYWDdKQUYzNUdZamhhamZseklKWFhadW9oV2NMZGNKYkwxTU1vbWEwWEtzMjdtclVNQzNiMzZObWdaeV9QbUJWanFQcFpITW5oaXF3cWg4dmdZOHE4ZUc3WjdYZ09hRVJidUFDV1h2U3RhajBIbW9ybWFzNmctLVI5QUxCQnhkS21TdFJYWGx2LXlYQQ?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N2",
     "texto": "Parceria entre Azul, Air France e KLM abre perspectivas a novas conexões para Porto Seguro",
     "data": "2026-12-17",
     "fonte": "Portal Turismo Total",
@@ -1286,7 +1275,7 @@
     "tipo": "Outro assunto"
    },
    {
-    "id": "N2",
+    "id": "N3",
     "texto": "Porto Seguro (PSSA3): braço do Banco Mundial investe R$ 462 milhões na Porto Saúde; veja valuation",
     "data": "2026-12-17",
     "fonte": "Guia do Investidor",
@@ -1294,7 +1283,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N3",
+    "id": "N4",
     "texto": "IFC conclui aporte de R$ 462 milhões na Porto Saúde, controlada da Porto Seguro (PSSA3)",
     "data": "2026-12-17",
     "fonte": "BPMoney",
@@ -1302,7 +1291,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N4",
+    "id": "N5",
     "texto": "Porto Seguro (PSSA3) recebe aporte de R$ 462 milhões do IFC",
     "data": "2026-12-17",
     "fonte": "Money Times",
@@ -1310,7 +1299,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N5",
+    "id": "N6",
     "texto": "Porto Seguro conclui investimento de R$ 462,9 milhões do IFC na Porto Saúde",
     "data": "2026-12-17",
     "fonte": "ADVFN",
@@ -1318,7 +1307,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N6",
+    "id": "N7",
     "texto": "Porto Seguro conclui investimento de USD 80 milhões do IFC na Porto Saúde (PSSA3)",
     "data": "2026-12-17",
     "fonte": "Clube FII News",
@@ -1326,87 +1315,81 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N7",
+    "id": "N8",
     "texto": "Porto (PSSA3) recebe aporte de R$ 462 mi do braço do Banco Mundial na Porto Saúde",
     "data": "2026-12-17",
     "fonte": "InfoMoney",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPell4YnJTVG9JcG1mQXBjc2prRVpxcW1HazM1VnllRUJlZnlmWW5TeEZsQUF0THlGNlFnN2FnSEpDWlp4OXlJV09CcTkzMFhTVFhGVmFONzFmOXBCM290VDJKRjlOTjNzQm5BYmM0Z0dqaXc5WjJPVkViQkdjZ2tiNlBVQWllNFVIMlA1VVd5VUdpZERnNDk2d2ZNSmxFWTNMVlcyV0dXQmpkUHdKWkk5OHFFNGN0MTUw0gG-AUFVX3lxTE40R25zVk1UanhyLVFVakRzejJnV1hUcmpUQ2FqQXVQSTBkLVZjbmlpbG82Ym9SWkdHQkV4dTBXQmV2OWRUR1VuVHVBWUh5aTNMQkxUdUhzRnNkbERrY1RMdloyd2NSQlp2S05haHZZYW1qUk1TNUEwaUVkQ2I2dUZjaWFaN291b00xaFpId1lIUzI1SUY1Z1dQSFhHVXJhQjNmZm1NVGdvOVRRS3cwN3ZNQjZCR000VlRxQVBxQ0E?oc=5",
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
-   },
-   {
-    "id": "N8",
-    "texto": "Porto Seguro conquista mais uma certificação de qualidade na Educação",
-    "data": "2026-12-16",
-    "fonte": "oXarope",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczBTMTQ4TlQ5TEFNeXc2UGF1ZFNnd0RTbVBSTThRMFhLckxzZ3JNS3lFOVhoS3lRTEhBcGFUdVVCQ2VSeGdzVldXYjFBbzJ1T3Q2dGMwcTdDb0ZvaUJkbTFfZ2x6bkI4LTdERjZ4RERWc0NSOEVCQzVKdVBWMFE4M1ZYTWpQQjFKWmJhQTlaUjI5R2FTZXh4LUdn?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202609
  },
  "C0084693": {
-  "resumo": "O Nubank aparece no radar por apresentar indicadores de risco elevados, como alta concentração de ativos ilíquidos, liquidez imediata muito baixa e inadimplência bem acima da média dos pares. Ao mesmo tempo, as notícias divulgadas focam em lançamentos de produtos e resultados positivos, sem mencionar esses pontos críticos.",
+  "resumo": "O Nubank entra no radar de análise por apresentar rentabilidade alta com ROE de 49,9%, em paralelo a indicadores de risco como inadimplência de 10,0% e baixa liquidez imediata de 1,4%. Enquanto os números mostram desafios na qualidade da carteira e liquidez, o noticiário foca em ações de marketing, benefícios premium e gestão de imagem.",
   "pontos": [
    {
-    "texto": "33,5% do ativo está em títulos, crédito e cartão, categorias de difícil avaliação, o que aumenta a incerteza sobre o valor real do balanço.",
-    "evidencias": [
-     "F1"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata corresponde a apenas 1,4% da captação, muito inferior ao padrão dos concorrentes, indicando vulnerabilidade para atender saques inesperados.",
-    "evidencias": [
-     "F2",
-     "F9"
-    ]
-   },
-   {
-    "texto": "A inadimplência de 10,0% da carteira é 3,5 vezes a mediana dos pares, sinalizando risco de crédito significativo.",
+    "texto": "A taxa de inadimplência está em 10,0% da carteira, atingindo 3,5 vezes a mediana dos pares de mercado.",
     "evidencias": [
      "F3",
      "F10"
     ]
    },
    {
-    "texto": "O custo de captação em 12 meses está em 11,4%, elevado e pode pressionar a rentabilidade diante de margens já altas (ROE 49,9%).",
+    "texto": "A liquidez imediata em relação à captação é de apenas 1,4%, patamar bem abaixo do observado em concorrentes.",
     "evidencias": [
-     "F8",
+     "F2",
+     "F9"
+    ]
+   },
+   {
+    "texto": "O banco registra elevada rentabilidade (ROE de 49,9%) e Índice de Basileia confortável em 15,7%.",
+    "evidencias": [
+     "F5",
      "F11"
+    ]
+   },
+   {
+    "texto": "A captação cresceu 25,7% em 12 meses, concentrando 81,0% dos recursos em depósitos a prazo (CDB).",
+    "evidencias": [
+     "F4",
+     "F6"
+    ]
+   },
+   {
+    "texto": "Uma parcela significativa do ativo (33,5%) é composta por itens de difícil avaliação fora de caixa, títulos, crédito e cartão.",
+    "evidencias": [
+     "F1"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Apesar dos indicadores de alta inadimplência e baixa liquidez, as notícias N7 e N8 celebram lucro recorde e desempenho positivo, sem abordar esses riscos.",
+    "texto": "Enquanto os dados operacionais indicam atenção para a inadimplência de 10,0% e baixa liquidez de 1,4%, o foco das notícias está em investimentos de experiência do cliente, como sala VIP e evento em parque.",
     "evidencias": [
+     "F2",
      "F3",
-     "F9",
-     "N7",
-     "N8"
+     "N1",
+     "N6"
     ]
    },
    {
-    "texto": "As comunicações N1 a N6 promovem benefícios de cartões e salas VIP, mas não mencionam a fragilidade de liquidez (F2) ou a alta concentração de ativos ilíquidos (F1).",
+    "texto": "Notícias relatam alertas sobre golpes com o nome da instituição e negações de vazamento de dados, sem que isso tenha impedido a expansão contínua da captação (25,7%) e da carteira de crédito (23,9%).",
     "evidencias": [
-     "F1",
-     "F2",
-     "N1",
+     "F6",
+     "F7",
      "N2",
-     "N3",
-     "N4",
-     "N5",
-     "N6"
+     "N7"
     ]
    }
   ],
   "acompanhar": [
-   "Evolução da liquidez imediata sobre a captação (F2/F9)",
-   "Tendência da inadimplência (F3/F10)",
-   "Variação do custo de captação (F8)",
-   "Participação de depósitos a prazo versus depósitos à vista (F4)"
+   "Trajetória da taxa de inadimplência e medidas para recomposição da liquidez imediata.",
+   "Impacto do custo de captação de 11,4% sobre o ROE nos próximos períodos.",
+   "Comportamento da fatia de 33,5% do ativo classificada fora das linhas tradicionais."
   ],
   "metodo": "ia",
-  "chave": "a718e6eff7f4",
+  "chave": "1b69fee00f4e",
   "fatos": [
    {
     "id": "F1",
@@ -1456,6 +1439,22 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Anyma leva espetáculo audiovisual ao Nubank Parque nesta quarta em São Paulo",
+    "data": "2026-12-23",
+    "fonte": "Portal NN1",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXd2dmVJZnhsZEFlMzc5VWwwOVhzSkh4UkpTUXFsUEdScHlGS3FDZlBLbUZCQzBsU2pSenhRMUFGZzBEcVNqZk1yWngxYTRRbF9CUmQzZHp1ZUQxXzdhd3IybW9IMGlDcnRYeG9OMkpRcjN2NWVIUHpkNkpENXg2QmZKUzEtMTk2ckhiTXVHZjA3LXM1ZFIyT1JGNTVGLTNsNzRaMEtTZmp3Zw?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Nubank nega vazamento de 120 milhões de registros em 2026",
+    "data": "2026-12-23",
+    "fonte": "SempreUpdate",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBabW5QeGJjMFRlSmVTRHZ5UVhrNk9pYXRoSlJOU2gyUGlTQ2JXbmNTbEd4aGlrLUFKS005emxhR3pCb3g1aHNVdU9YVWdXUlNGWkF2S0VZN21TMzNUV3ZuSGNjUzY0LVNhVFVaMlVmTQ?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N3",
     "texto": "Portal lança Nubank Parque em 3D com a visão de cada setor",
     "data": "2026-12-23",
     "fonte": "Portal do Palestra | Palmeiras",
@@ -1463,7 +1462,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N4",
     "texto": "Prorrogado: Nubank Ultravioleta dá 35% de bônus na primeira transferência para o LATAM Pass",
     "data": "2026-12-22",
     "fonte": "gamepad.com.br",
@@ -1471,7 +1470,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N5",
     "texto": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
     "data": "2026-12-22",
     "fonte": "Passageiro de Primeira",
@@ -1479,7 +1478,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N6",
     "texto": "Nubank abre sala VIP de 1.150 m² em Guarulhos com buffet, café e drinks de graça para clientes Ultravioleta",
     "data": "2026-12-22",
     "fonte": "gamepad.com.br",
@@ -1487,7 +1486,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N7",
     "texto": "“Jogo que paga no Pix” e “Nubank Cassino”: como reconhecer apps e páginas falsas",
     "data": "2026-12-22",
     "fonte": "The Clutch",
@@ -1495,28 +1494,12 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N6",
+    "id": "N8",
     "texto": "Nova chance! Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
     "data": "2026-12-22",
     "fonte": "Melhores Cartões",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQW9KemkwNmlxRENIQmxzVm5jUUxWRHU3UGRJRlQ3cGNMb2dmUDVvSk4zZ1VVR1BHUlQ4NnpFelJ2M0F1NVJNSnQtMWQ5bzdrX2ZoNkpTQ09nLUY2X0xVR3N1Z3VseG1JWnphUGRCdnNJMnVVeF9BTjA5NGhBc19fOXlRTU45Z0FxRXNsZ1htRk9IVnNs?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Nubank encerra 2026 com lucro recorde e crédito em foco",
-    "data": "2026-12-22",
-    "fonte": "SpaceMoney",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aNGZoT0NqdHlfbktMTFVXWTViTUlna29oamJaUDAwRFE3bVVLUmRNX29mY1NxdnBzclJqSDB1dnhFSzdyRWR5VDExZHQxUFJmd1pXXzI2MVVXdmRmUVl2NERxNENlMzFqUmtqSzBQUWpCX1lxZFBSNEVR?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Nubank (ROXO34): como foi o desempenho em 2026 e o que esperar para 2027 - Suno",
-    "data": "2026-12-22",
-    "fonte": "Suno - Investimentos Inteligentes",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hQ3ZCamdjWjZRekozYTkzc3lrckpFSG9fUmdRZlRuaXhYSmZOWjNfSlZEOGdCa3pnNGlsQ05XWkRUTTZsWWtQY09ua2NIdzBlUGlJOWNTbTZ1cGVVNEpQMEpORE5GT0c4c1lyWE9TRHhZM1ZIVUR5WnVBbi1tZDDSAYQBQVVfeXFMUHkwUm90c2I3NkcxSWdILXh6Nk1ETmVxb0RSbVhTRzFPZHJMTXdBZFlLd2hGRWZtSmx1dnlFaHZScjF3Q25vMGotVE9uZU9PM0k0X1hvalVodVdOUWZ4WEExcmJiNllhek4wUE9UN09HYUd4RmYzY19vYTR6SHRmVnRBSXhE?oc=5",
-    "tipo": "Outro assunto"
    }
   ],
   "anomes": 202609
@@ -2822,56 +2805,59 @@
   "anomes": 202609
  },
  "C0084686": {
-  "resumo": "A Stone apresenta alta rentabilidade com ROE de 43,9% e forte expansão de 75,9% no crédito, mas entra no radar devido ao custo de captação de 17,1% ao ano, bem acima da média dos pares. A instituição também registra consumo de capital com queda no índice de Basileia e possui 88,2% do seu ativo alocado fora dos padrões tradicionais de caixa e crédito.",
+  "resumo": "A instituição apresenta forte expansão na sua carteira de crédito e alta rentabilidade, além de novos aportes internacionais. Por outro lado, registra queda no Índice de Basileia, custo de captação acima da média do mercado e elevada proporção de ativos de menor liquidez direta. Esses fatores justificam o acompanhamento atento da sua estrutura de risco.",
   "pontos": [
    {
-    "texto": "O custo de captação atingiu 17,1% ao ano, nível equivalente a 1,6 vez a mediana dos pares de mercado, somado a uma liquidez imediata de 7,0% sobre os recursos captados.",
+    "texto": "O banco apresentou forte crescimento de 75,9% na carteira de crédito no período de 12 meses, com ROE expressivo de 43,9% e inadimplência baixa em 0,3%.",
+    "evidencias": [
+     "F6",
+     "F9",
+     "F10"
+    ]
+   },
+   {
+    "texto": "O custo de captação é de 17,1% ao ano (1,6x a mediana dos pares) e o Índice de Basileia teve uma queda de 4,0 p.p. em 12 meses, ficando em 13,7%.",
     "evidencias": [
      "F1",
-     "F7",
-     "F8"
-    ]
-   },
-   {
-    "texto": "A carteira de crédito cresceu 75,9% em 12 meses, ao mesmo tempo em que o índice de Basileia recuou 4,0 pontos percentuais, ficando em 13,7%.",
-    "evidencias": [
      "F3",
      "F4",
-     "F6"
+     "F7"
     ]
    },
    {
-    "texto": "Uma parcela expressiva do ativo total (88,2%) está fora de caixa, títulos públicos, crédito e cartões, caracterizando ativos de avaliação mais complexa.",
+    "texto": "A liquidez imediata sobre a captação é de 7,0%, enquanto 88,2% dos ativos estão fora de caixa, títulos, crédito e cartão.",
     "evidencias": [
-     "F2"
-    ]
-   },
-   {
-    "texto": "A rentabilidade permanece elevada, com um ROE de 43,9% em 12 meses.",
-    "evidencias": [
-     "F10"
+     "F2",
+     "F8"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Enquanto notícias do setor apontam avanço da inadimplência e desafios de atrasos no pagamento em fintechs, além de retração generalizada nas vendas do varejo apurada pela própria Stone, os dados do balanço registram uma inadimplência de apenas 0,3% em meio a uma forte expansão de 75,9% no crédito.",
+    "texto": "As notícias indicam a estruturação de US$ 150 milhões focados na expansão para pequenos negócios e microempresas, enquanto dados apontados pela própria instituição mostram uma queda de 2,9% nas vendas do varejo no mesmo período.",
     "evidencias": [
-     "F6",
-     "F9",
      "N2",
-     "N6",
-     "N7"
+     "N3",
+     "N4",
+     "N6"
+    ]
+   },
+   {
+    "texto": "Apesar do indicador de rentabilidade (ROE) atingir 43,9%, o custo de captação do banco permanece elevado em 17,1% ao ano, sendo 1,6 vez maior que a mediana do mercado.",
+    "evidencias": [
+     "F1",
+     "F7",
+     "F10"
     ]
    }
   ],
   "acompanhar": [
-   "A trajetória da inadimplência e a necessidade de provisionamento diante da rápida expansão da carteira de crédito e da fraqueza no varejo.",
-   "O comportamento do índice de Basileia e a capacidade de sustentar o crescimento sem novas quedas na solvência.",
-   "A pressão das despesas financeiras com captação a 17,1% e o nível de liquidez imediata sobre as captações."
+   "A trajetória do Índice de Basileia e os níveis de liquidez imediata nos próximos balanços.",
+   "O comportamento da inadimplência frente ao forte crescimento de 75,9% na carteira de crédito.",
+   "A efetiva alocação e retorno do aporte de US$ 150 milhões diante do cenário de retração no varejo."
   ],
   "metodo": "ia",
-  "chave": "8db9dc976e97",
+  "chave": "326747d960f3",
   "fatos": [
    {
     "id": "F1",
@@ -2917,6 +2903,38 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Fintech Stone Up, do Amazonas, prevê maquininhas em 2027",
+    "data": "2026-12-23",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVZBZXlnd1F1QjRlSWVTckQ2RHhYZ1AteUxWNjRGQ3BiV2sxY05ldVpXcE5XdFY5ZW9PRVdfU3dtOVluM2N1dnV4WGh1b21vVUIwU1ZHRGg4cXpobGxQdTFNdml0RHdhMGcwdVVSZWljVzdVSlZpQ0pJQ0UxeWdZRUtqc3RDQ2JhRnc?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Stone receberá US$ 150 mi para pequenos negócios na Amazônia",
+    "data": "2026-12-23",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUNsY2ZpNXpQTDhWaXBRcFd5WEQ0OGFHWW1XZGg4YkwySnVNVzcxSnhKcV82cGdSZWRlZi1Ra1NjbTZCcGZCMFFMNFJma0JEdXhJVElZalBhTzRUNXBZZ2tld2dVN0RNOEZSZTdNRG9tbzd2NWNPVmFBYWVlRGJGNVpaU0JYVEhBbm1hbGprOA?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
+    "texto": "Stone expande atuação na Amazônia com aporte de US$ 150 milhões da IFC para microempresas",
+    "data": "2026-12-22",
+    "fonte": "Brasil Inovador",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQy11OHMzc1loaG55RGNvN0dXM2MxOGl6SzR5LWZxZTIzRjZjdW1UU2d6SWhoVm9ac0E1M1ltTC1kTFc0UzgtT3p6dHJHQmd5VEdZMHFNVld2YTNYQW9sODhvTTdPZnlib2RiVzQtbDRBOGpXdVVwSEhUYmdTMlNOVFBGbnJwZjhsWV9yNGFPdFg3VHpOUjdYSzlhOVlva3ZKX21WMkUtOUxlcmJPVk9DYV9IcDltdl9EeG1J?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
+    "texto": "IFC e Stone montam estrutura de US$ 150 milhões",
+    "data": "2026-12-22",
+    "fonte": "SpaceMoney",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1Ykx3Wkl0Qlk3cVUzM2N5NE5QdkctUjR4NzVkRGVObTUxWUU4b3NCaDhGamlhUFpPemg4M1hEdmNFdGlabm8wQUdOcG5zdE1kVTlyNWpBenFDTHEwRlE1cW9wXy1yZi10YnkybmMxaVI4RDd1cFI2Q1Nn?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N5",
     "texto": "Brasil e China promovem integração inédita de seus sistemas de pagamento PIX e UnionPay",
     "data": "2026-12-17",
     "fonte": "Hora do Povo",
@@ -2924,7 +2942,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N6",
     "texto": "Vendas do varejo caem 2,9% em novembro e retração atinge todos os setores, aponta Stone",
     "data": "2026-12-16",
     "fonte": "Gazeta Mercantil",
@@ -2932,7 +2950,7 @@
     "tipo": "Prejuízo ou resultado ruim"
    },
    {
-    "id": "N3",
+    "id": "N7",
     "texto": "Stone abre espaço com café e entrada gratuita em Pinheiros",
     "data": "2026-12-16",
     "fonte": "Let's Money",
@@ -2940,43 +2958,11 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N8",
     "texto": "Trabalhadores do grupo Stone aprovam ACT 2026/2027",
     "data": "2026-12-09",
     "fonte": "SINDPD",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNlEzV0JxMkE5MTVmSTNZOGk4VjlnWDluRWpuRFdrQVlBNS1OZ0R1MWUwQ1pFb09ZSnhJVS02dzBiQy1zOXZRM0xJX2RBcENSZU8tRThZblQ0aUxrQXNRc2lZTWhyeWp1MHJwVXlSeVVDUENZNDZiMjZDdE1rYVRMb0pB?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N5",
-    "texto": "Linvo, de Florianópolis, vence categoria Maior Crescimento Revelação no Stone Partner Program 2026",
-    "data": "2026-12-09",
-    "fonte": "Deolhonailha",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlV6aUdad2Jycy01c2Y3TnBjeGRidC1oUTcxTDd2VkQ3OGk5ZWpUSnN6WDRDa0NtTk12end5dzl0TEdRQnJIZ0NiTVhxbjJ5aFNmZk5IV3AxSDZUTE5XanRYVXFORFhlaENBY29ZN1E3U09ibnFmTDJTakFZNG9DaDNJdWtOc2tvcGQ0Sl9BR01zU1MyeGRwQ29Wcy1qVXZPRjFJT05pLWkydTVLc0FSUzQzQkRHV2UzTlhMY0I2MnBiQWJDVmQ4TGdR?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Lucro das Fintechs e Bancos Digitais no 3T26 Atinge R$ 9,16 Bilhões, Mas Crescimento Enfrenta Desafios e Atrasos nos Pagamentos.",
-    "data": "2026-11-30",
-    "fonte": "Repórter Maceió",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMVd5b3ExNEFHbFBSaGRnNVZJTk1QOU53VW9hdHJLZjVESm0tOEE2UE5BRV9pdllnQV9HOEloM1F1U3VvbXBicDd1c1hHVG50b2o0QldZZElfaEtzWkotWHVBS3VFa2ZOTENQZ2VoSzVqQm9HellFUXlsaWM4X1FQRG1XR0tEZjc0RjJuMkk1QWo0Rm02allnX3pMZ0l2Si1vMk5sZ3EzbnNsM08wRHpOZG1LdFBwZWtUeWRaSXoybG1QTDFJZGpRdjJoVldwdVlxNHNuVlJaSlk4X3VIb1hjUFJYYW56UTVlemNZ?oc=5",
-    "tipo": "Atraso em pagamentos, resgates ou CDBs"
-   },
-   {
-    "id": "N7",
-    "texto": "Fintechs lucram R$ 9,16 bi no 3T26, mas calote avança nos balanços",
-    "data": "2026-11-30",
-    "fonte": "Finsiders Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmRLNF9kMDNvclNteklsUjRkdE03cS12WWNfVGpuS3RDSUNwZjVVQkdZWk5UX29ULXNlYXphd3dVMHNmcmF4Q2gtUG5xaEJNdUJSbkprQ1dCSFlmbFpYZjFqRlhIUVJxZ0FINXRwQm96QzhDc04tRVJFenlvYk15SXltZWt5ZV9jOC1IVnhpWlFNdDZObDdyVWJNektfcHN2VVRPTXQ3VHBMZk5taV83UU9XaDJES1BKRlhj?oc=5",
-    "tipo": "Atraso em pagamentos, resgates ou CDBs"
-   },
-   {
-    "id": "N8",
-    "texto": "Visa amplia testes de comércio agêntico com adquirentes e lojistas na América Latina - E-Commerce Brasil",
-    "data": "2026-11-20",
-    "fonte": "E-Commerce Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVkhSQmVjeW0yRkUwekVtbmxyZGdtZjN3ZDZqSWNKMEFaazVqZ1JFRjRSSzNBQTBsX3VyTXRiTFNFU196Xy1vZ2pFS2VGbFU2Zy1vNU9YNFpEOThhcUF2dHpHYlF1RGhpNE5zUTBlNjZIajliNjhEeWRHVXFzQ3Y5cGdiOVM4bEln?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],

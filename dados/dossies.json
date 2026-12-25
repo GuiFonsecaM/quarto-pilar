@@ -340,25 +340,20 @@
   "anomes": 202609
  },
  "C0080381": {
-  "resumo": "O Banco Paulista chama a atenção do mercado devido a indicadores de risco pressionados, com prejuízo expressivo, inadimplência elevada e Índice de Basileia próximo do limite regulatório. Em contrapartida, as notícias mais recentes tratam de vitórias no campo jurídico, sem abordar o momento financeiro da instituição.",
+  "resumo": "O Banco Paulista apresenta fragilidade financeira com índice de Basileia muito próximo ao mínimo regulatório e prejuízo expressivo em 12 meses. O cenário de risco é acentuado pela inadimplência em patamar elevado e notícias recentes de alertas do Banco Central sobre incidentes de segurança ou fraude.",
   "pontos": [
    {
-    "texto": "Rentabilidade fortemente impactada, registrando ROE negativo de -47,1% e prejuízo no período de 12 meses.",
+    "texto": "A instituição opera com margem de solvência estreita, tendo índice de Basileia em 11,2% frente ao mínimo de 10,5%, combinada a um patrimônio líquido de apenas 5,0% do ativo e ROE de -47,1%.",
     "evidencias": [
+     "F1",
      "F2",
+     "F6",
+     "F8",
      "F14"
     ]
    },
    {
-    "texto": "Índice de Basileia em 11,2%, ficando a menos de 1 ponto percentual do mínimo exigido de 10,5%, além de um patrimônio líquido representando apenas 5,0% do ativo.",
-    "evidencias": [
-     "F1",
-     "F6",
-     "F8"
-    ]
-   },
-   {
-    "texto": "Inadimplência em 13,2% da carteira, nível 4,1 vezes superior à mediana dos pares, após subir 5,8 pontos percentuais em 12 meses.",
+    "texto": "A qualidade do crédito mostra deterioração relevante, com taxa de inadimplência de 13,2% (4,1 vezes a mediana dos pares) e avanço de 5,8 pontos percentuais no ano.",
     "evidencias": [
      "F3",
      "F7",
@@ -366,23 +361,34 @@
     ]
    },
    {
-    "texto": "Estrutura de captação concentrada em depósitos a prazo (91,7% em CDB) e custo elevado de 15,4% ao ano (1,3x a mediana dos pares), com liquidez imediata em 8,0%.",
+    "texto": "A estrutura de funding é altamente concentrada em depósitos a prazo (91,7%) e exige custo elevado de 15,4% ao ano, superando a mediana dos pares.",
     "evidencias": [
      "F4",
      "F5",
-     "F9",
-     "F10",
-     "F11",
-     "F12"
+     "F11"
+    ]
+   },
+   {
+    "texto": "O banco enfrentou alerta do regulador e confirmação de incidente envolvendo suspeita de fraude ou ataque cibernético com bloqueio de recursos.",
+    "evidencias": [
+     "N1",
+     "N2"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "O noticiário do período destaca decisões judiciais favoráveis com anulação de processos, enquanto os dados financeiros do balanço mostram deterioração operacional e prejuízos operacionais.",
+    "texto": "A captação cresceu 24,0% e a carteira de crédito expandiu 16,2%, movimento expansivo que destoa do prejuízo acumulado de -47,1% de ROE e da perda de qualidade dos ativos.",
     "evidencias": [
      "F2",
-     "F3",
+     "F7",
+     "F9",
+     "F10"
+    ]
+   },
+   {
+    "texto": "Enquanto notícias judiciais apontaram alívio no âmbito da Lava Jato com anulação de ações, a instituição passou a enfrentar novos riscos operacionais e apurações de fraude pelo Banco Central no mesmo mês.",
+    "evidencias": [
      "N1",
      "N2",
      "N3",
@@ -391,12 +397,12 @@
    }
   ],
   "acompanhar": [
-   "Trajetória do Índice de Basileia e eventual necessidade de aporte de capital",
-   "Evolução da taxa de inadimplência e do custo das provisões",
-   "Comportamento do custo de captação e manutenção da liquidez imediata"
+   "Necessidade de aporte para sustentar o índice de Basileia acima de 10,5%.",
+   "Desdobramentos e eventuais perdas financeiras decorrentes do incidente cibernético/fraude investigado pelo BC.",
+   "Evolução da inadimplência e custos de captação nos próximos balanços."
   ],
   "metodo": "ia",
-  "chave": "32b137090afc",
+  "chave": "2ea967edbf2f",
   "fatos": [
    {
     "id": "F1",
@@ -458,6 +464,22 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Banco Paulista confirma incidente e BC manda bancos bloquearem recursos suspeitos",
+    "data": "2026-12-25",
+    "fonte": "Painel Político",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQejZzTmtjWXdUdHN5S3pOTWhPdHJJdWN5RmZneDV3XzJQQmwybGhvRkFzNmdsdDRDeGc2MmQyZDA1dWJFUFhhN1drcFprUDUweklrSzRVUkpWMVlPOEhtUm9HcnhJcWlVSm1zYzdqanBTcDBleTBFajM4elZDNlJta2xPcUY2MTRCMVdZ?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N2",
+    "texto": "BC alerta para possível ataque cibernético ou fraude no Banco Paulista",
+    "data": "2026-12-24",
+    "fonte": "Finsiders Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0R1NDYtTkpDcmVtd2RjS1d5SFVqLTg5OHpiY2V2LVRzb2VabW1Sb1FWdnh0dVFaazJEekJhVzh3Y0NqQmZOZEcxU0U2ckI3dkpIWlBKZ2pnUVp5NW1FbmJyMDZRRHFNU2JVaENMTlJ3WUpyRFhrUkhhXzBFdHVxOGJidG9RS00wVWNyVnYyWlYxbjNKVTBEVlpfZk1YRXY0ZGhPOWYyajliUVdqY25wVlVtalg2eUMtVzN5OW80VlFhWms?oc=5",
+    "tipo": "Investigação, operação policial ou suspeita de fraude"
+   },
+   {
+    "id": "N3",
     "texto": "TRF-4 impõe nova derrota à Lava Jato e anula ações contra Banco Paulista",
     "data": "2026-12-14",
     "fonte": "Plantão Brasil",
@@ -465,7 +487,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N2",
+    "id": "N4",
     "texto": "TRF-4 mantém anulação de ações da Lava Jato contra Banco Paulista e invalida delações",
     "data": "2026-12-14",
     "fonte": "Diário do Centro do Mundo",
@@ -473,7 +495,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N3",
+    "id": "N5",
     "texto": "TRF-4 mantém anulação de ações da Lava Jato por provas ilegais da Odebrecht",
     "data": "2026-12-14",
     "fonte": "Jurinews",
@@ -481,7 +503,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N4",
+    "id": "N6",
     "texto": "TRF-4 mantém trancamento de ações da 'lava-jato' por prova inicial imprestável",
     "data": "2026-12-14",
     "fonte": "Consultor Jurídico",
@@ -489,7 +511,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N5",
+    "id": "N7",
     "texto": "Exclusivo: BTG Pactual estaria negociando compra do BRB; dívida da instituição pode superar R$ 18 bilhões",
     "data": "2026-11-23",
     "fonte": "tmc.com.br",
@@ -497,7 +519,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N6",
+    "id": "N8",
     "texto": "Furto mirim de R$ 25 mil em Robux expõe brecha entre bancos, lojas e pais",
     "data": "2026-11-15",
     "fonte": "Rádio Geek",
@@ -864,24 +886,19 @@
   "anomes": 202609
  },
  "71297899": {
-  "resumo": "O Sicoob Credicopa entra no radar devido a indicadores operacionais pressionados, caracterizados por prejuízo, inadimplência acima do mercado e queda no Índice de Basileia. Em contrapartida, a cobertura de imprensa foca em premiações corporativas, ações comunitárias e sorteios para clientes.",
+  "resumo": "O Sicoob Credicopa entrou no radar devido a um prejuízo expressivo em 12 meses, combinado com inadimplência bem superior à média dos pares e queda acentuada no Índice de Basileia. Ao mesmo tempo em que os dados contábeis apontam deterioração financeira e margem de capital apertada, a divulgação pública foca em premiações institucionais e ações promocionais.",
   "pontos": [
    {
-    "texto": "A instituição registrou prejuízo relevante no período, com ROE de -41,9%.",
+    "texto": "A cooperativa registrou resultado negativo significativo, com ROE de -41,9% em 12 meses, acompanhado de inadimplência de 13,0%, nível quatro vezes maior que a mediana dos pares.",
     "evidencias": [
      "F2",
+     "F3",
+     "F13",
      "F14"
     ]
    },
    {
-    "texto": "A inadimplência alcançou 13,0% da carteira de crédito, o que representa 4,0 vezes a mediana registrada pelos pares.",
-    "evidencias": [
-     "F3",
-     "F13"
-    ]
-   },
-   {
-    "texto": "O Índice de Basileia recuou 8,5 p.p. em 12 meses, caindo para 12,6% e aproximando-se do mínimo regulatório de 10,5%.",
+    "texto": "O Índice de Basileia sofreu redução de 8,5 pontos percentuais em 12 meses, situando-se em 12,6% e aproximando-se do patamar mínimo regulatório de 10,5%.",
     "evidencias": [
      "F4",
      "F6",
@@ -889,26 +906,23 @@
     ]
    },
    {
-    "texto": "Houve expressivo aumento da captação (58,2%), superando o ritmo da carteira de crédito em 31,5 p.p., com 71,3% dos recursos vindos de depósitos a prazo.",
+    "texto": "Houve forte expansão da captação de recursos (58,2%), ritmo que superou o crescimento da carteira de crédito em 31,5 pontos percentuais, concentrando 71,3% dos recursos em depósitos a prazo com custo de 15,0%.",
     "evidencias": [
      "F1",
      "F5",
      "F7",
      "F9",
-     "F10"
+     "F10",
+     "F11"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias destacam premiação da instituição no ranking GPTW, reputação de mais de 30 anos e prêmios entregues a cooperados, sem mencionar o prejuízo financeiro acumulado e a inadimplência elevada no período.",
+    "texto": "Enquanto as notícias destacam o fortalecimento econômico regional e o reconhecimento institucional da cooperativa no mercado, os balanços revelam prejuízo financeiro relevante e inadimplência elevada.",
     "evidencias": [
      "F2",
      "F3",
-     "N1",
-     "N2",
-     "N4",
-     "N5",
      "N6",
      "N7",
      "N8"
@@ -916,11 +930,12 @@
    }
   ],
   "acompanhar": [
-   "A trajetória do Índice de Basileia em relação ao piso exigido de 10,5%.",
-   "A capacidade de recuperação dos resultados operacionais (ROE) e a contenção da inadimplência."
+   "Evolução do Índice de Basileia e eventual necessidade de recomposição de capital para manter folga sobre o mínimo de 10,5%.",
+   "Trajetória da inadimplência e das despesas com provisão para perdas de crédito.",
+   "Capacidade de reversão do prejuízo operacional diante do elevado custo de captação."
   ],
   "metodo": "ia",
-  "chave": "92e84e7f8435",
+  "chave": "f6b661751de3",
   "fatos": [
    {
     "id": "F1",
@@ -982,6 +997,22 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Cooperada do Sicoob Credicopa, em Paracatu, ganha caminhonete 0 km na Poupança Premiada Sicoob 2026",
+    "data": "2026-12-24",
+    "fonte": "Patos Agora",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRWVpSU5Ob1Z5WFFFY1ctSkJ1bWthVVRRUzVjTVJhd2hqSHo3YWJYYXQydlJxX3doNVdYRG1fTGowcTRHRkdaYXRGNmFVWDBRSnJWZmpHOTY2LThkSnphNEo1Ukp2anZ3S0pvSUVBOUJwdng4aDk3NzN1dmhOWWY0ZWNqZ1R2QW93RDJmcHJWZFpmQTZZa3BKNFJnNFJlelFXUTV6YW11b2hZLWpCZndDaDZDRlJWUWRrWXdobmZaQXNna0VmaF9N?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Cooperada do Sicoob Credicopa ganha caminhonete 0 km na Poupança Premiada Sicoob 2026",
+    "data": "2026-12-24",
+    "fonte": "Patos Hoje",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSEg5UzFxY0JVTmpERGNxd0xXbU9LNU9JelFCVThLOUxibkdvOVliU3NoLW9VbjFxaGhNa2J1U0R2SzVvS1ZWVVQxNUhkQmd5cVFJdExzQi1JNWFuSTUzRHlPMHR5eFI5NnFRTDZCRGRuVF9NOVFqbVZveG1kUzB2VGM5bW1aODJWYVFtZGRFR1VfaE5ydWsyVzUwcWNUN1l2RmxScElVUmxnVl9GcjNwVWg3RU9tTUlPenVNLXViWlVZeFQzejBiS3Fn?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
     "texto": "Cooperada do Sicoob Credicopa, em Paracatu (MG), ganha caminhonete 0 km na Poupança Premiada Sicoob 2026",
     "data": "2026-12-23",
     "fonte": "Paracatu News",
@@ -989,7 +1020,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N4",
     "texto": "Cooperadas do Sicoob Credicopa são premiadas em sorteio do Seguro PPR",
     "data": "2026-12-20",
     "fonte": "Folha Patense",
@@ -997,7 +1028,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N5",
     "texto": "Com apoio do Sicoob Credicopa, espetáculo ‘Nas Águas do Imaginar’ celebra a inclusão no domingo (20) em Patos de Minas",
     "data": "2026-12-19",
     "fonte": "Sou Patos",
@@ -1005,7 +1036,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N6",
     "texto": "Mais de 30 anos de história: Sicoob Credicopa fortalece regiões inteiras",
     "data": "2026-12-12",
     "fonte": "Globo",
@@ -1013,7 +1044,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N7",
     "texto": "Sicoob Credicopa conquista o 4º lugar nacional no prêmio Melhores Empresas para Trabalhar do GPTW",
     "data": "2026-12-08",
     "fonte": "Sou Patos",
@@ -1021,27 +1052,11 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N8",
     "texto": "Great Place To Work – Sicoob Credicopa conquista 4º lugar em ranking nacional",
     "data": "2026-12-08",
     "fonte": "Patos Notícias",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN09PLXMtVnNNemRkd2JTejZOV1lwNGo1RzdjS3d4SG9zeTZtX0w2VUtoMDRwTmViSFFUaWVranF0ODVfR0pJLWZvdzlaNVJUWWdLam9iTllLVWRmd2FEY1VZMV9ob2sta291d0xDbVZGdzhreEhTTnNUaFFNOGZGbzNtTHNwaDJnMm5La0pn?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Sicoob Credicopa conquista 4º lugar nacional entre as melhores empresas para trabalhar",
-    "data": "2026-12-08",
-    "fonte": "Patos Hoje",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYk9MeTJyWm9uaWNyNzZ2ck85WEdYeklpeERhNWVPX2pkZk43SXNld1g2dWduVEFHZXVjYVVTN2FHWXdCd0lvaDYtUVFlZy12LVZSVkhQUTdfaHF2YklvQ2hRQ3RfcndRcE5oOHFlYkdNRTZZVmZLd3pFNG5mRnVHQmdnS0hvNjZ6QjBha0JNMEQ0dS00dFFDaUxvZzZ0bGdMdEVMWFNMR0ZMMEpyaDJIeFczUVpkNndPTlVhaS1ON2pvSWxXZS1OZU9kSQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Sicoob Credicopa é eleito uma das melhores empresas para trabalhar do Brasil e fica em 4º lugar em sua categoria",
-    "data": "2026-12-08",
-    "fonte": "JP Agora",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNkpYLTVRWmdrMk9zTkhMZC0xUnhPcG5MZk9Cb2lXQ2NOSUFtYzBlQkw5QjV1R1lSX21oWlM1aFZXVmloVEJZT2RDcTFEZkpseG9ZQ04wUTZ2djEwY0hpZU95ZkhvU2JLa01HWGZGMVJuNWxXcmZoYmV6dGg4RXZzcVV3QV9DNDVWRkJQdjdldWVkaDZLTmo0bFppck5BaDZXNUNpbmpXZEZINC1Xd0lfaE9TZzdjcm1nLWh2UHZCQlJiWC1kZnlCMGdZdXlCZw?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
@@ -1326,70 +1341,65 @@
   "anomes": 202609
  },
  "C0084693": {
-  "resumo": "O Nubank entra no radar de análise por apresentar rentabilidade alta com ROE de 49,9%, em paralelo a indicadores de risco como inadimplência de 10,0% e baixa liquidez imediata de 1,4%. Enquanto os números mostram desafios na qualidade da carteira e liquidez, o noticiário foca em ações de marketing, benefícios premium e gestão de imagem.",
+  "resumo": "O Nubank apresenta alta rentabilidade com ROE de 49,9% e autorizações recentes do Banco Central para reforço de capital. No entanto, a instituição figura no radar devido ao nível de inadimplência de 10,0%, que supera em 3,5 vezes a mediana dos pares, somado a uma baixa liquidez imediata de 1,4% da captação. Adicionalmente, 33,5% dos ativos estão concentrados fora dos instrumentos tradicionais e mais líquidos.",
   "pontos": [
    {
-    "texto": "A taxa de inadimplência está em 10,0% da carteira, atingindo 3,5 vezes a mediana dos pares de mercado.",
-    "evidencias": [
-     "F3",
-     "F10"
-    ]
-   },
-   {
-    "texto": "A liquidez imediata em relação à captação é de apenas 1,4%, patamar bem abaixo do observado em concorrentes.",
+    "texto": "A liquidez imediata representa apenas 1,4% da captação total, patamar consideravelmente abaixo do observado em instituições equivalentes.",
     "evidencias": [
      "F2",
      "F9"
     ]
    },
    {
-    "texto": "O banco registra elevada rentabilidade (ROE de 49,9%) e Índice de Basileia confortável em 15,7%.",
+    "texto": "A inadimplência da carteira com atrasos superiores a 15 dias atinge 10,0%, nível 3,5 vezes maior que a mediana do mercado.",
     "evidencias": [
-     "F5",
-     "F11"
+     "F3",
+     "F10"
     ]
    },
    {
-    "texto": "A captação cresceu 25,7% em 12 meses, concentrando 81,0% dos recursos em depósitos a prazo (CDB).",
-    "evidencias": [
-     "F4",
-     "F6"
-    ]
-   },
-   {
-    "texto": "Uma parcela significativa do ativo (33,5%) é composta por itens de difícil avaliação fora de caixa, títulos, crédito e cartão.",
+    "texto": "Uma fatia de 33,5% do ativo total está alocada fora de caixa, títulos, operações de crédito e cartões, classificando-se como ativos de difícil avaliação.",
     "evidencias": [
      "F1"
+    ]
+   },
+   {
+    "texto": "A estrutura de funding é altamente concentrada, com 81,0% dos recursos captados via depósitos a prazo (CDB).",
+    "evidencias": [
+     "F4"
+    ]
+   },
+   {
+    "texto": "Apesar dos sinais de risco em liquidez e crédito, a instituição mantém ROE de 49,9%, Basileia de 15,7% e crescimento de crédito e captação acima de 20% em 12 meses.",
+    "evidencias": [
+     "F5",
+     "F6",
+     "F7",
+     "F11"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "Enquanto os dados operacionais indicam atenção para a inadimplência de 10,0% e baixa liquidez de 1,4%, o foco das notícias está em investimentos de experiência do cliente, como sala VIP e evento em parque.",
+    "texto": "As notícias destacam aportes financeiros e autorização do Banco Central para ampliação relevante de capital, além de foco em produtos de alta renda, enquanto os dados financeiros evidenciam aperto na liquidez imediata e inadimplência bem superior à média dos pares.",
     "evidencias": [
      "F2",
      "F3",
+     "F9",
+     "F10",
      "N1",
-     "N6"
-    ]
-   },
-   {
-    "texto": "Notícias relatam alertas sobre golpes com o nome da instituição e negações de vazamento de dados, sem que isso tenha impedido a expansão contínua da captação (25,7%) e da carteira de crédito (23,9%).",
-    "evidencias": [
-     "F6",
-     "F7",
      "N2",
      "N7"
     ]
    }
   ],
   "acompanhar": [
-   "Trajetória da taxa de inadimplência e medidas para recomposição da liquidez imediata.",
-   "Impacto do custo de captação de 11,4% sobre o ROE nos próximos períodos.",
-   "Comportamento da fatia de 33,5% do ativo classificada fora das linhas tradicionais."
+   "Comportamento da inadimplência da carteira de crédito nos próximos trimestres.",
+   "Evolução do indicador de liquidez imediata frente ao volume captado em CDBs.",
+   "Reflexo dos aportes autorizados pelo Banco Central na recomposição da liquidez e do patrimônio."
   ],
   "metodo": "ia",
-  "chave": "1b69fee00f4e",
+  "chave": "4701f7d333bd",
   "fatos": [
    {
     "id": "F1",
@@ -1439,6 +1449,30 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "BC aprova aporte de R$ 45 milhões no Nubank S.A.",
+    "data": "2026-12-24",
+    "fonte": "SpaceMoney",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UQXJ5QmE3QkhWZ3pFQlRTRkJPRi1ReDJmU1Y4SERSQmpXSnFzbzU5bXVhVXZHdGRXM0NZUVpwckVheXpyV2ZDNlZySzBwaEFZZzBJaWpKYlJCbndYemtoakxQN003NHM3QjlZSW4xU0h3dzQ?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N2",
+    "texto": "Banco Central autoriza Nubank a aumentar capital em 155%",
+    "data": "2026-12-24",
+    "fonte": "BitNotícias",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ1kxeEpVUllyelZIYVVValBNclEwNDBXWHQtZE41VWloMUxoZGt4ZEdLODNyUHgxM3JQNHVUWWhpT0xDV2dyWV9OaHN2VklXZmZlSzRha2pfUkRMeFJ2d3huUk5hbnF3bVZCanFNWWlia0VpN2ZJdC1LRXRtOEltcnBR?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N3",
+    "texto": "Nu Asset tem ETFs de IPCA+ com prazo-alvo de 2, 5 ou 10 anos",
+    "data": "2026-12-24",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0hCaE9tZkRUSUQ3RVNBaC1aUms0R29nWnZlSHRFSk9yQ20tNVZHQ2gyYlVYOUhZS2JsSkdRNmdRRDdNaGpvQUxoWEhRNTJMbERTQ1VJaERCdWk4U3J2bHB3TWt4QTJTbXNZVGxEQ2wxUG5oR3FDWmw2SXRCME9rbkQ1QjV0NlJQdkd4Y3g2TWRQQQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N4",
     "texto": "Anyma leva espetáculo audiovisual ao Nubank Parque nesta quarta em São Paulo",
     "data": "2026-12-23",
     "fonte": "Portal NN1",
@@ -1446,7 +1480,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N5",
     "texto": "Nubank nega vazamento de 120 milhões de registros em 2026",
     "data": "2026-12-23",
     "fonte": "SempreUpdate",
@@ -1454,7 +1488,7 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    },
    {
-    "id": "N3",
+    "id": "N6",
     "texto": "Portal lança Nubank Parque em 3D com a visão de cada setor",
     "data": "2026-12-23",
     "fonte": "Portal do Palestra | Palmeiras",
@@ -1462,7 +1496,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N7",
     "texto": "Prorrogado: Nubank Ultravioleta dá 35% de bônus na primeira transferência para o LATAM Pass",
     "data": "2026-12-22",
     "fonte": "gamepad.com.br",
@@ -1470,38 +1504,112 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N8",
     "texto": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
     "data": "2026-12-22",
     "fonte": "Passageiro de Primeira",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGRSaGczT2pZMk1OTHVEVnBBUDZlbi1nei1xUHFrUFcxb1ZZbm80RDZ5SzV1U3FIcnRQaVVWWFZoRVlIajdIU3gtVXZtZVJfUkxSSjVROHdhUGtyVUxsYTM3SjBicEdaOHQyNUdUMUJhYm1sREdLUTdScEpibWJWVngtcTF6bTIzT0R3QlV3SmpReVZtQWZKeVNfZUpkcm42cFBxeFhHT01YcElMNE9TcTNybmlfZ1NXMzVUUVB2RUpGQlREbGx3?oc=5",
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N6",
-    "texto": "Nubank abre sala VIP de 1.150 m² em Guarulhos com buffet, café e drinks de graça para clientes Ultravioleta",
-    "data": "2026-12-22",
-    "fonte": "gamepad.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFeGx0bzZQUTl6R0xyNl94SkQ3X0R6NmZLaUdSaE9BUi1rQW1HcEEyaE1TOVlPTklGVHk5SVhyM1lJZXM1Z3c?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "“Jogo que paga no Pix” e “Nubank Cassino”: como reconhecer apps e páginas falsas",
-    "data": "2026-12-22",
-    "fonte": "The Clutch",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1hBbDUwWC1HM3dsSVdUTndMaEdkOXU3aXZuejhXSGRXMVZPS1U3U3hYdEVBN0U4LUZpVkVaeTI1VkNSaUs2TG5hS05STjBYclVUcGNzSjBxMDBzVV9xcDI4Q1I2eC1WQnVzci1EMXAwdVd2WEhjVDRtME53Z0kzbmFlSzRaN1RxNDJnMW1IQUpIUQ?oc=5",
-    "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N8",
-    "texto": "Nova chance! Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
-    "data": "2026-12-22",
-    "fonte": "Melhores Cartões",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQW9KemkwNmlxRENIQmxzVm5jUUxWRHU3UGRJRlQ3cGNMb2dmUDVvSk4zZ1VVR1BHUlQ4NnpFelJ2M0F1NVJNSnQtMWQ5bzdrX2ZoNkpTQ09nLUY2X0xVR3N1Z3VseG1JWnphUGRCdnNJMnVVeF9BTjA5NGhBc19fOXlRTU45Z0FxRXNsZ1htRk9IVnNs?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
+  "anomes": 202609
+ },
+ "C0081452": {
+  "resumo": "O Scotiabank Brasil entrou no radar estatístico devido à forte expansão de seu balanço, impulsionada por uma captação que dobrou em 12 meses a um custo relevante em relação aos pares. Por outro lado, a instituição reporta capitalização e liquidez confortáveis, sem registros de inadimplência no período analisado.",
+  "pontos": [
+   {
+    "texto": "A captação de recursos registrou expansão de 103,7% em 12 meses, com custo de captação de 23,3% ao ano, representando 1,9 vez a mediana dos pares.",
+    "evidencias": [
+     "F1",
+     "F2",
+     "F7",
+     "F9"
+    ]
+   },
+   {
+    "texto": "O ritmo de captação avançou 34,3 pontos percentuais a mais que a carteira de crédito, contribuindo para o aumento de 67,5% no ativo total.",
+    "evidencias": [
+     "F3",
+     "F5",
+     "F8"
+    ]
+   },
+   {
+    "texto": "Os indicadores de solvência e liquidez permanecem elevados, com Índice de Basileia em 36,9%, liquidez imediata sobre a captação em 69,5%, inadimplência de 0,0% e ROE de 11,3%.",
+    "evidencias": [
+     "F6",
+     "F10",
+     "F11",
+     "F12"
+    ]
+   }
+  ],
+  "contradicoes": [
+   {
+    "texto": "Há divergência interna no desempenho do crédito: enquanto a carteira cresceu 69,4%, a receita gerada pelas operações de crédito avançou apenas 34,7%.",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "acompanhar": [
+   "A convergência entre o crescimento da carteira de crédito e as receitas operacionais correspondentes.",
+   "A trajetória do custo de captação e seus reflexos sobre o retorno sobre o patrimônio (ROE).",
+   "A manutenção dos patamares de liquidez imediata frente ao ritmo acelerado de crescimento dos passivos."
+  ],
+  "metodo": "ia",
+  "chave": "8642a7a87aa2",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Captação cresceu 103,7% em 12 meses"
+   },
+   {
+    "id": "F2",
+    "texto": "Custo de captação de 23,3% ao ano, 1,9x a mediana dos pares"
+   },
+   {
+    "id": "F3",
+    "texto": "Captação cresceu 34,3 p.p. a mais que a carteira de crédito em 12 meses"
+   },
+   {
+    "id": "F4",
+    "texto": "Carteira cresceu 69,4%, mas a receita de crédito só 34,7% — não condiz"
+   },
+   {
+    "id": "F5",
+    "texto": "Ativo total cresceu 67,5% em 12 meses"
+   },
+   {
+    "id": "F6",
+    "texto": "Índice de Basileia: 36,9% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da captação em 12 meses: 103,7% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 69,4% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Custo de captação em 12 meses: 23,3% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Liquidez imediata sobre a captação: 69,5% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F12",
+    "texto": "ROE em 12 meses: 11,3% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [],
   "anomes": 202609
  },
  "C0084480": {
@@ -1678,104 +1786,6 @@
     "tipo": "Investigação, operação policial ou suspeita de fraude"
    }
   ],
-  "anomes": 202609
- },
- "C0081452": {
-  "resumo": "O Scotiabank Brasil entrou no radar estatístico devido à forte expansão de seu balanço, impulsionada por uma captação que dobrou em 12 meses a um custo relevante em relação aos pares. Por outro lado, a instituição reporta capitalização e liquidez confortáveis, sem registros de inadimplência no período analisado.",
-  "pontos": [
-   {
-    "texto": "A captação de recursos registrou expansão de 103,7% em 12 meses, com custo de captação de 23,3% ao ano, representando 1,9 vez a mediana dos pares.",
-    "evidencias": [
-     "F1",
-     "F2",
-     "F7",
-     "F9"
-    ]
-   },
-   {
-    "texto": "O ritmo de captação avançou 34,3 pontos percentuais a mais que a carteira de crédito, contribuindo para o aumento de 67,5% no ativo total.",
-    "evidencias": [
-     "F3",
-     "F5",
-     "F8"
-    ]
-   },
-   {
-    "texto": "Os indicadores de solvência e liquidez permanecem elevados, com Índice de Basileia em 36,9%, liquidez imediata sobre a captação em 69,5%, inadimplência de 0,0% e ROE de 11,3%.",
-    "evidencias": [
-     "F6",
-     "F10",
-     "F11",
-     "F12"
-    ]
-   }
-  ],
-  "contradicoes": [
-   {
-    "texto": "Há divergência interna no desempenho do crédito: enquanto a carteira cresceu 69,4%, a receita gerada pelas operações de crédito avançou apenas 34,7%.",
-    "evidencias": [
-     "F4"
-    ]
-   }
-  ],
-  "acompanhar": [
-   "A convergência entre o crescimento da carteira de crédito e as receitas operacionais correspondentes.",
-   "A trajetória do custo de captação e seus reflexos sobre o retorno sobre o patrimônio (ROE).",
-   "A manutenção dos patamares de liquidez imediata frente ao ritmo acelerado de crescimento dos passivos."
-  ],
-  "metodo": "ia",
-  "chave": "8642a7a87aa2",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Captação cresceu 103,7% em 12 meses"
-   },
-   {
-    "id": "F2",
-    "texto": "Custo de captação de 23,3% ao ano, 1,9x a mediana dos pares"
-   },
-   {
-    "id": "F3",
-    "texto": "Captação cresceu 34,3 p.p. a mais que a carteira de crédito em 12 meses"
-   },
-   {
-    "id": "F4",
-    "texto": "Carteira cresceu 69,4%, mas a receita de crédito só 34,7% — não condiz"
-   },
-   {
-    "id": "F5",
-    "texto": "Ativo total cresceu 67,5% em 12 meses"
-   },
-   {
-    "id": "F6",
-    "texto": "Índice de Basileia: 36,9% (balanço de set/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da captação em 12 meses: 103,7% (balanço de set/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 69,4% (balanço de set/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Custo de captação em 12 meses: 23,3% (balanço de set/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Liquidez imediata sobre a captação: 69,5% (balanço de set/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 0,0% (balanço de set/2026)"
-   },
-   {
-    "id": "F12",
-    "texto": "ROE em 12 meses: 11,3% (balanço de set/2026)"
-   }
-  ],
-  "noticias": [],
   "anomes": 202609
  },
  "C0085506": {
@@ -2805,59 +2815,71 @@
   "anomes": 202609
  },
  "C0084686": {
-  "resumo": "A instituição apresenta forte expansão na sua carteira de crédito e alta rentabilidade, além de novos aportes internacionais. Por outro lado, registra queda no Índice de Basileia, custo de captação acima da média do mercado e elevada proporção de ativos de menor liquidez direta. Esses fatores justificam o acompanhamento atento da sua estrutura de risco.",
+  "resumo": "A Stone chama atenção no radar pelo forte ritmo de expansão do crédito e rentabilidade elevada, combinados a um custo de captação acima da média dos pares e queda no índice de capitalização. Além disso, a grande proporção de ativos fora das categorias tradicionais e a liquidez imediata reduzida exigem monitoramento prudencial. A continuidade desse crescimento em segmentos de pequenos negócios ocorre em meio a sinais de retração no comércio apontados pela própria instituição.",
   "pontos": [
    {
-    "texto": "O banco apresentou forte crescimento de 75,9% na carteira de crédito no período de 12 meses, com ROE expressivo de 43,9% e inadimplência baixa em 0,3%.",
+    "texto": "A carteira de crédito expandiu expressivos 75,9% em 12 meses, impulsionada por novas iniciativas e aportes para financiamento a micro e pequenas empresas.",
     "evidencias": [
      "F6",
-     "F9",
-     "F10"
+     "N1",
+     "N5"
     ]
    },
    {
-    "texto": "O custo de captação é de 17,1% ao ano (1,6x a mediana dos pares) e o Índice de Basileia teve uma queda de 4,0 p.p. em 12 meses, ficando em 13,7%.",
+    "texto": "O custo de captação atingiu 17,1% ao ano, situando-se 1,6 vez acima da mediana dos pares de mercado.",
     "evidencias": [
      "F1",
-     "F3",
-     "F4",
      "F7"
     ]
    },
    {
-    "texto": "A liquidez imediata sobre a captação é de 7,0%, enquanto 88,2% dos ativos estão fora de caixa, títulos, crédito e cartão.",
+    "texto": "O Índice de Basileia recuou 4,0 pontos percentuais em 12 meses, situando-se em 13,7%, acompanhado de uma liquidez imediata sobre a captação de 7,0%.",
     "evidencias": [
-     "F2",
+     "F3",
+     "F4",
      "F8"
+    ]
+   },
+   {
+    "texto": "A maior parte do balanço (88,2% do ativo) está alocada fora de caixa, títulos públicos, crédito tradicional e cartão, representando ativos de avaliação mais complexa.",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Apesar do cenário de rápido crescimento, a rentabilidade permanece alta (ROE de 43,9%) com inadimplência acima de 15 dias reportada em patamar baixo de 0,3%.",
+    "evidencias": [
+     "F9",
+     "F10"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias indicam a estruturação de US$ 150 milhões focados na expansão para pequenos negócios e microempresas, enquanto dados apontados pela própria instituição mostram uma queda de 2,9% nas vendas do varejo no mesmo período.",
+    "texto": "A própria Stone divulgou retração generalizada de 2,9% nas vendas do varejo em novembro, mas mantém uma estratégia de expansão acelerada de crédito para pequenos negócios, com apoio de novos aportes.",
     "evidencias": [
-     "N2",
-     "N3",
-     "N4",
-     "N6"
+     "F6",
+     "N1",
+     "N8"
     ]
    },
    {
-    "texto": "Apesar do indicador de rentabilidade (ROE) atingir 43,9%, o custo de captação do banco permanece elevado em 17,1% ao ano, sendo 1,6 vez maior que a mediana do mercado.",
+    "texto": "Enquanto o custo de captação geral da instituição figura em patamar elevado de 17,1% ao ano (1,6x a mediana dos pares), a instituição estrutura captação de US$ 150 milhões junto a um organismo multilateral (IFC) voltada ao fomento regional.",
     "evidencias": [
      "F1",
-     "F7",
-     "F10"
+     "N2",
+     "N6"
     ]
    }
   ],
   "acompanhar": [
-   "A trajetória do Índice de Basileia e os níveis de liquidez imediata nos próximos balanços.",
-   "O comportamento da inadimplência frente ao forte crescimento de 75,9% na carteira de crédito.",
-   "A efetiva alocação e retorno do aporte de US$ 150 milhões diante do cenário de retração no varejo."
+   "Evolução da inadimplência da carteira de crédito recém-originada para pequenos negócios",
+   "Comportamento do Índice de Basileia e da liquidez imediata frente ao ritmo de concessão",
+   "Trajetória do custo de captação e impacto do aporte de US$ 150 milhões da IFC na estrutura de financiamento",
+   "Detalhamento e composição dos ativos que estão fora das linhas usuais de caixa, títulos e crédito"
   ],
   "metodo": "ia",
-  "chave": "326747d960f3",
+  "chave": "d5d871e59ac6",
   "fatos": [
    {
     "id": "F1",
@@ -2903,6 +2925,22 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "Brasil: Stone recebe US$ 150 milhões da IFC para ampliar crédito a pequenos negócios no Amazonas e no Pará",
+    "data": "2026-12-24",
+    "fonte": "Prensa Mercosur",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNnc3a0VLcklOMXFfSDBRa2RNbncwdVRfLVI2djlHc3VFc3REdExMZ2EzbkhObGhmUGgzc29idGpqSGE3NEp4MVlNNTh5eldFN2YtSHhHQk5lYktwNG91RzZ0dGhYdXJ5X3RsMHE3cXV5czQ4X0JVNFBLd3VhcGlpb0ptZ1VSNE5mQklBanduY1JUdWduaTNHUVVxUkRmWU1xZUVSY1JXMGZHM3ZvaTJGUjg3WTF2bjZuTGtzdlNPSF9KdEZrTDZJZ3FWaTFXWVB3U0tyMEl1Q0luY0U?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "IFC destina US$ 150 milhões à Stone para financiar negócios na Amazônia",
+    "data": "2026-12-24",
+    "fonte": "Acia Araçatuba",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFVoaHh4NlJpYUlhUU9hOHdCck1TLW9XeHJDUUxqc2xaSWdhSTM1OF8zY1R0YVRjdTVYdUJSNXFtUnJVRVF6U1JRYjdzMzRFa0oyMTZoaUZjTzh5N1ppSV9ESndCS2ZVZW5MaFRWdmpwR1h3RTYtUkg4TXJmMHBad1U4X2dLdGpnS0VsUFZ0c2t6SWZNTEE?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N3",
     "texto": "Fintech Stone Up, do Amazonas, prevê maquininhas em 2027",
     "data": "2026-12-23",
     "fonte": "Let's Money",
@@ -2910,7 +2948,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N2",
+    "id": "N4",
     "texto": "Stone receberá US$ 150 mi para pequenos negócios na Amazônia",
     "data": "2026-12-23",
     "fonte": "Let's Money",
@@ -2918,7 +2956,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N3",
+    "id": "N5",
     "texto": "Stone expande atuação na Amazônia com aporte de US$ 150 milhões da IFC para microempresas",
     "data": "2026-12-22",
     "fonte": "Brasil Inovador",
@@ -2926,7 +2964,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N6",
     "texto": "IFC e Stone montam estrutura de US$ 150 milhões",
     "data": "2026-12-22",
     "fonte": "SpaceMoney",
@@ -2934,7 +2972,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N7",
     "texto": "Brasil e China promovem integração inédita de seus sistemas de pagamento PIX e UnionPay",
     "data": "2026-12-17",
     "fonte": "Hora do Povo",
@@ -2942,28 +2980,12 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N6",
+    "id": "N8",
     "texto": "Vendas do varejo caem 2,9% em novembro e retração atinge todos os setores, aponta Stone",
     "data": "2026-12-16",
     "fonte": "Gazeta Mercantil",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55ejBTcnBGdkUxeEdYTWU2MGNMZEJMYkZRV1N6VTZ1VHZlZEFlcDNOQVN1WFZjN2dPR0xYT3A4WTJvWkVDVnZHdGxwdEp0XzBfOThlVjl1NWNWWDFVajlKcWpiQThQcEZ5SGhuSTJpZHV4dG03LWc?oc=5",
     "tipo": "Prejuízo ou resultado ruim"
-   },
-   {
-    "id": "N7",
-    "texto": "Stone abre espaço com café e entrada gratuita em Pinheiros",
-    "data": "2026-12-16",
-    "fonte": "Let's Money",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNakZLZFM0elhPTGZOaHVTUXJHZGZzNWR4YUZGMTBmMGV3LWEzaTgxRHZlMVh3VVM1WkZNcmxIRnZ2OE4zeFVyQzhKVk9ZVEtVNGdYR2ZITXRqX1hnU21yU1h5dW92TGNZSXBuMVh0WFo1aWwzNFZWU0p3ME9RM29EcFJtcFBHRkJTVEJV?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Trabalhadores do grupo Stone aprovam ACT 2026/2027",
-    "data": "2026-12-09",
-    "fonte": "SINDPD",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNlEzV0JxMkE5MTVmSTNZOGk4VjlnWDluRWpuRFdrQVlBNS1OZ0R1MWUwQ1pFb09ZSnhJVS02dzBiQy1zOXZRM0xJX2RBcENSZU8tRThZblQ0aUxrQXNRc2lZTWhyeWp1MHJwVXlSeVVDUENZNDZiMjZDdE1rYVRMb0pB?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202609

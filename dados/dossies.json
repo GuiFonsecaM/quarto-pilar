@@ -1341,65 +1341,65 @@
   "anomes": 202609
  },
  "C0084693": {
-  "resumo": "O Nubank apresenta alta rentabilidade com ROE de 49,9% e autorizações recentes do Banco Central para reforço de capital. No entanto, a instituição figura no radar devido ao nível de inadimplência de 10,0%, que supera em 3,5 vezes a mediana dos pares, somado a uma baixa liquidez imediata de 1,4% da captação. Adicionalmente, 33,5% dos ativos estão concentrados fora dos instrumentos tradicionais e mais líquidos.",
+  "resumo": "O Nubank entrou no radar de análise por apresentar inadimplência acima da média dos concorrentes e um nível reduzido de liquidez imediata. Em contrapartida, a instituição mantém forte rentabilidade (ROE de 49,9%) e teve autorizações do Banco Central para reforçar seu capital.",
   "pontos": [
    {
-    "texto": "A liquidez imediata representa apenas 1,4% da captação total, patamar consideravelmente abaixo do observado em instituições equivalentes.",
-    "evidencias": [
-     "F2",
-     "F9"
-    ]
-   },
-   {
-    "texto": "A inadimplência da carteira com atrasos superiores a 15 dias atinge 10,0%, nível 3,5 vezes maior que a mediana do mercado.",
+    "texto": "A inadimplência de 10,0% na carteira de crédito é 3,5 vezes maior do que a mediana observada nos concorrentes.",
     "evidencias": [
      "F3",
      "F10"
     ]
    },
    {
-    "texto": "Uma fatia de 33,5% do ativo total está alocada fora de caixa, títulos, operações de crédito e cartões, classificando-se como ativos de difícil avaliação.",
+    "texto": "A liquidez imediata sobre a captação é de 1,4%, valor bem abaixo dos pares do mercado.",
     "evidencias": [
-     "F1"
+     "F2",
+     "F9"
     ]
    },
    {
-    "texto": "A estrutura de funding é altamente concentrada, com 81,0% dos recursos captados via depósitos a prazo (CDB).",
+    "texto": "Mais de um terço do ativo (33,5%) é composto por itens de difícil avaliação fora de caixa e crédito, enquanto 81,0% da captação depende de depósitos a prazo.",
     "evidencias": [
+     "F1",
      "F4"
     ]
    },
    {
-    "texto": "Apesar dos sinais de risco em liquidez e crédito, a instituição mantém ROE de 49,9%, Basileia de 15,7% e crescimento de crédito e captação acima de 20% em 12 meses.",
+    "texto": "O Banco Central autorizou o Nubank a realizar aumentos de capital na instituição.",
     "evidencias": [
-     "F5",
-     "F6",
-     "F7",
-     "F11"
+     "N3",
+     "N4",
+     "N5"
     ]
    }
   ],
   "contradicoes": [
    {
-    "texto": "As notícias destacam aportes financeiros e autorização do Banco Central para ampliação relevante de capital, além de foco em produtos de alta renda, enquanto os dados financeiros evidenciam aperto na liquidez imediata e inadimplência bem superior à média dos pares.",
+    "texto": "O banco reporta alta rentabilidade com ROE de 49,9%, mesmo sustentando uma inadimplência elevada de 10,0% e liquidez imediata de apenas 1,4%.",
     "evidencias": [
      "F2",
      "F3",
-     "F9",
-     "F10",
+     "F11"
+    ]
+   },
+   {
+    "texto": "Apesar do crescimento de 25,7% na captação e 23,9% na carteira de crédito, o banco enfrenta litígios judiciais envolvendo segurança/golpes e precisou negar alegações de vazamento de dados.",
+    "evidencias": [
+     "F6",
+     "F7",
      "N1",
      "N2",
-     "N7"
+     "N8"
     ]
    }
   ],
   "acompanhar": [
-   "Comportamento da inadimplência da carteira de crédito nos próximos trimestres.",
-   "Evolução do indicador de liquidez imediata frente ao volume captado em CDBs.",
-   "Reflexo dos aportes autorizados pelo Banco Central na recomposição da liquidez e do patrimônio."
+   "A trajetória da taxa de inadimplência de 10,0% nos próximos trimestres.",
+   "A evolução do nível de liquidez imediata em relação à captação.",
+   "A consolidação do aumento de capital aprovado pelo Banco Central no Índice de Basileia."
   ],
   "metodo": "ia",
-  "chave": "4701f7d333bd",
+  "chave": "174f842614dc",
   "fatos": [
    {
     "id": "F1",
@@ -1449,6 +1449,30 @@
   "noticias": [
    {
     "id": "N1",
+    "texto": "TJMT nega ressarcimento a cliente do Nubank após golpe do falso advogado de R$ 12,6 mil",
+    "data": "2026-12-25",
+    "fonte": "JBNEWS",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnR3R2taT2x5cTBWWmtyTXJQcUs0cjJDcl80OEFHS0RBLWI3RUNkd19GUktMc19JM095SWRjSmFEZkxueUF5TXNhYmRhR0wwcXhEbFlKRVhSb1huR2J5UXpIZHRJOWw3NTRIcjl4TUYtNks1cGZ3NVBlQ0hpUlFWTjdQSm02OEEzbFBsbElfMlRkZUg4eHlITGZuQWhxQzZYbDdRUjR5TkdaNGxPSUE?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N2",
+    "texto": "TJMT cancela cobrança de R$ 8,5 mil do Nubank após golpe da falsa central; multa de R$ 2 mil por descumprimento",
+    "data": "2026-12-25",
+    "fonte": "JBNEWS",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWI1T2U3U0ZMeUZyMnN4WVpaM2w0a204VVh5eHFJQnh1eURkN01OYnpzQTF1U2F1dXpDQ0huZzNiTDNiUlc5M1l1eUpwbXpKNk5jRVV2UTI4Yk9KU05ydXQyWHVsRkc5TTRJQlBmRVFBVEloZ0puS2d1bHJRWnRPNGtpbnhwRGJZMmZrVTlDRUs4dTVfQUVrc0xXWldET3FrXzE2U3lvMHpubWY5VWY1S2lHTjR2QXl6OVpnS3lEcEpCSUNmeFpETTJnaw?oc=5",
+    "tipo": "Outro assunto"
+   },
+   {
+    "id": "N3",
+    "texto": "BC decide processo para subir capital do banco do Nubank",
+    "data": "2026-12-25",
+    "fonte": "Let's Money",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFVSNE9pa19HOG9fWTdySXZoT2VLVVJDTXJRYlItOUt1Z3V5dTdiVkhIeHBsSUJKYy1hUmdnczhURVdCYmJ5WGctRF9QcHJrckVQejZZUGppaWptTW9zMXA1VDRuRVp0a2Q5UnRNNUFQVkREMS1zUm9kdmtQNEYxNnBFZUJOcGRvb0lOb3lKZTlvUQ?oc=5",
+    "tipo": "Venda do banco, busca de comprador ou aporte de capital"
+   },
+   {
+    "id": "N4",
     "texto": "BC aprova aporte de R$ 45 milhões no Nubank S.A.",
     "data": "2026-12-24",
     "fonte": "SpaceMoney",
@@ -1456,7 +1480,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N2",
+    "id": "N5",
     "texto": "Banco Central autoriza Nubank a aumentar capital em 155%",
     "data": "2026-12-24",
     "fonte": "BitNotícias",
@@ -1464,7 +1488,7 @@
     "tipo": "Venda do banco, busca de comprador ou aporte de capital"
    },
    {
-    "id": "N3",
+    "id": "N6",
     "texto": "Nu Asset tem ETFs de IPCA+ com prazo-alvo de 2, 5 ou 10 anos",
     "data": "2026-12-24",
     "fonte": "Let's Money",
@@ -1472,7 +1496,7 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N4",
+    "id": "N7",
     "texto": "Anyma leva espetáculo audiovisual ao Nubank Parque nesta quarta em São Paulo",
     "data": "2026-12-23",
     "fonte": "Portal NN1",
@@ -1480,36 +1504,12 @@
     "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    },
    {
-    "id": "N5",
+    "id": "N8",
     "texto": "Nubank nega vazamento de 120 milhões de registros em 2026",
     "data": "2026-12-23",
     "fonte": "SempreUpdate",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBabW5QeGJjMFRlSmVTRHZ5UVhrNk9pYXRoSlJOU2gyUGlTQ2JXbmNTbEd4aGlrLUFKS005emxhR3pCb3g1aHNVdU9YVWdXUlNGWkF2S0VZN21TMzNUV3ZuSGNjUzY0LVNhVFVaMlVmTQ?oc=5",
     "tipo": "Investigação, operação policial ou suspeita de fraude"
-   },
-   {
-    "id": "N6",
-    "texto": "Portal lança Nubank Parque em 3D com a visão de cada setor",
-    "data": "2026-12-23",
-    "fonte": "Portal do Palestra | Palmeiras",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbVFHNUppYjJpZEJiejVGQnVLcFZNdHdheDVTQnhnZUdOZVVnWktVd2FUU2ZVRXpjbnlpYWtOMkpDTGxBTjBZYkkyakQteksyTmpFLTRBT3ctRGYtblBaWV9JRDBmWTNMa2tYZnBsblpXT2gxZWVMcGIzT3RtRFEzUWxKNVMxdEQ3N3Z2eEI5YmM5aFNjWmJz0gGXAUFVX3lxTE1tUUc1SmliMmlkQmJ6NUZCdUtwVk10d2F4NVNCeGdlR05lVWdaS1V3YVRTZlVFemNueWlha04ySkNMbEFOMFliSTJqRC16SzJOakUtNEFPdy1EZi1uUFpZX0lEMGZZM0xra1hmcGxuWldPaDFlZUxwYjNPdG1EUTNRbEo1UzF0RDc3dnZ4QjliYzloU2NaYnM?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N7",
-    "texto": "Prorrogado: Nubank Ultravioleta dá 35% de bônus na primeira transferência para o LATAM Pass",
-    "data": "2026-12-22",
-    "fonte": "gamepad.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MZm9KQXhTRGNPNmR3RjhRSk01RjVVVXcxOGR1V0ZENF9OQ0dNaU13SDA4V0g2VzRRaEdwc3oxdVl0TTZIQnc?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N8",
-    "texto": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
-    "data": "2026-12-22",
-    "fonte": "Passageiro de Primeira",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGRSaGczT2pZMk1OTHVEVnBBUDZlbi1nei1xUHFrUFcxb1ZZbm80RDZ5SzV1U3FIcnRQaVVWWFZoRVlIajdIU3gtVXZtZVJfUkxSSjVROHdhUGtyVUxsYTM3SjBicEdaOHQyNUdUMUJhYm1sREdLUTdScEpibWJWVngtcTF6bTIzT0R3QlV3SmpReVZtQWZKeVNfZUpkcm42cFBxeFhHT01YcElMNE9TcTNybmlfZ1NXMzVUUVB2RUpGQlREbGx3?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202609
@@ -2814,6 +2814,104 @@
   ],
   "anomes": 202609
  },
+ "C0081256": {
+  "resumo": "Andbank aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 2 notícia(s) relevante(s) recente(s).",
+  "pontos": [
+   {
+    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%",
+    "evidencias": [
+     "F1"
+    ]
+   },
+   {
+    "texto": "Prejuízo em 12 meses (ROE de -11,6%)",
+    "evidencias": [
+     "F2"
+    ]
+   },
+   {
+    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares",
+    "evidencias": [
+     "F3"
+    ]
+   },
+   {
+    "texto": "82,2% da captação vem de depósitos a prazo (CDB)",
+    "evidencias": [
+     "F4"
+    ]
+   }
+  ],
+  "contradicoes": [],
+  "acompanhar": [],
+  "metodo": "regras",
+  "chave": "11add1f863c0",
+  "fatos": [
+   {
+    "id": "F1",
+    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%"
+   },
+   {
+    "id": "F2",
+    "texto": "Prejuízo em 12 meses (ROE de -11,6%)"
+   },
+   {
+    "id": "F3",
+    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares"
+   },
+   {
+    "id": "F4",
+    "texto": "82,2% da captação vem de depósitos a prazo (CDB)"
+   },
+   {
+    "id": "F5",
+    "texto": "Índice de Basileia: 11,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F6",
+    "texto": "Crescimento da captação em 12 meses: 30,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F7",
+    "texto": "Crescimento da carteira de crédito em 12 meses: 19,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F8",
+    "texto": "Custo de captação em 12 meses: 15,6% (balanço de set/2026)"
+   },
+   {
+    "id": "F9",
+    "texto": "Liquidez imediata sobre a captação: 11,2% (balanço de set/2026)"
+   },
+   {
+    "id": "F10",
+    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 5,0% (balanço de set/2026)"
+   },
+   {
+    "id": "F11",
+    "texto": "ROE em 12 meses: -11,6% (balanço de set/2026)"
+   }
+  ],
+  "noticias": [
+   {
+    "id": "N1",
+    "texto": "Gestivalue Capital de Andbank WM ultrapassa os 52 milhões de patrimônio",
+    "data": "2026-12-09",
+    "fonte": "Demócrata",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUdIBswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUQ?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   },
+   {
+    "id": "N2",
+    "texto": "Banco de gestão de fortunas vai oferecer planejamento a jogadores de futebol",
+    "data": "2026-11-16",
+    "fonte": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWFpcGo4N0hzbHh0bXJZRjQ4STlucVB2dklja0s1N2dfaHN2c192akh1MVpBRXhrcmx5VkdiVy1ReHlZVTh3QVVCTXZ6dWN4bjhIeTdGYXllandvWVhtRHBFN1BzMTdZZ0lqRldQR1RUNFNkSlFWbjM1NTI5eENrUU12TjlPOVl5NE5PSzlsaXBNbXhQXzZEdVRJMTNGdE5XV3pndlBvVmd6TGNBeHd3QmhEUlQ5Z0xobUJSb1owdFZLZnFvU1ppQl9DOXVraG9VRkQtN2ExM0xEVE80ejRjdGQ5c1NyWDR0QW1qMzQ2VVl0YU1r?oc=5",
+    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
+   }
+  ],
+  "anomes": 202609
+ },
  "C0084686": {
   "resumo": "A Stone chama atenção no radar pelo forte ritmo de expansão do crédito e rentabilidade elevada, combinados a um custo de captação acima da média dos pares e queda no índice de capitalização. Além disso, a grande proporção de ativos fora das categorias tradicionais e a liquidez imediata reduzida exigem monitoramento prudencial. A continuidade desse crescimento em segmentos de pequenos negócios ocorre em meio a sinais de retração no comércio apontados pela própria instituição.",
   "pontos": [
@@ -2986,104 +3084,6 @@
     "fonte": "Gazeta Mercantil",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55ejBTcnBGdkUxeEdYTWU2MGNMZEJMYkZRV1N6VTZ1VHZlZEFlcDNOQVN1WFZjN2dPR0xYT3A4WTJvWkVDVnZHdGxwdEp0XzBfOThlVjl1NWNWWDFVajlKcWpiQThQcEZ5SGhuSTJpZHV4dG03LWc?oc=5",
     "tipo": "Prejuízo ou resultado ruim"
-   }
-  ],
-  "anomes": 202609
- },
- "C0081256": {
-  "resumo": "Andbank aparece no radar por 4 sinal(is) nos dados públicos do Banco Central e 2 notícia(s) relevante(s) recente(s).",
-  "pontos": [
-   {
-    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%",
-    "evidencias": [
-     "F1"
-    ]
-   },
-   {
-    "texto": "Prejuízo em 12 meses (ROE de -11,6%)",
-    "evidencias": [
-     "F2"
-    ]
-   },
-   {
-    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares",
-    "evidencias": [
-     "F3"
-    ]
-   },
-   {
-    "texto": "82,2% da captação vem de depósitos a prazo (CDB)",
-    "evidencias": [
-     "F4"
-    ]
-   }
-  ],
-  "contradicoes": [],
-  "acompanhar": [],
-  "metodo": "regras",
-  "chave": "11add1f863c0",
-  "fatos": [
-   {
-    "id": "F1",
-    "texto": "Basileia de 11,0%, a menos de 1 p.p. do mínimo de 10,5%"
-   },
-   {
-    "id": "F2",
-    "texto": "Prejuízo em 12 meses (ROE de -11,6%)"
-   },
-   {
-    "id": "F3",
-    "texto": "Custo de captação de 15,6% ao ano, 1,3x a mediana dos pares"
-   },
-   {
-    "id": "F4",
-    "texto": "82,2% da captação vem de depósitos a prazo (CDB)"
-   },
-   {
-    "id": "F5",
-    "texto": "Índice de Basileia: 11,0% (balanço de set/2026)"
-   },
-   {
-    "id": "F6",
-    "texto": "Crescimento da captação em 12 meses: 30,6% (balanço de set/2026)"
-   },
-   {
-    "id": "F7",
-    "texto": "Crescimento da carteira de crédito em 12 meses: 19,2% (balanço de set/2026)"
-   },
-   {
-    "id": "F8",
-    "texto": "Custo de captação em 12 meses: 15,6% (balanço de set/2026)"
-   },
-   {
-    "id": "F9",
-    "texto": "Liquidez imediata sobre a captação: 11,2% (balanço de set/2026)"
-   },
-   {
-    "id": "F10",
-    "texto": "Inadimplência (carteira vencida há mais de 15 dias): 5,0% (balanço de set/2026)"
-   },
-   {
-    "id": "F11",
-    "texto": "ROE em 12 meses: -11,6% (balanço de set/2026)"
-   }
-  ],
-  "noticias": [
-   {
-    "id": "N1",
-    "texto": "Gestivalue Capital de Andbank WM ultrapassa os 52 milhões de patrimônio",
-    "data": "2026-12-09",
-    "fonte": "Demócrata",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUdIBswFBVV95cUxPam5tdEt1UHFqdkxlVm5QQ3pUa2FfbmhhZkpsY3g5TkU3UDJ2Yzh0cjFpdnJHN2lQajBidmNMcWl0R1JkdzNoQnZ1ZkJhV2lNaDhUSDQ5clExMDRxQjRGLXg2VUxSMkRoUmdubEpJN19uRzZzUGk0SllTeEtCR2d1Wkp4R3dxeGRkdmhYamVza2kwSU1FM1BEa1JPQWlqaW5zODFnWWxDS1dJLXd6MXpaeUFzUQ?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
-   },
-   {
-    "id": "N2",
-    "texto": "Banco de gestão de fortunas vai oferecer planejamento a jogadores de futebol",
-    "data": "2026-11-16",
-    "fonte": "Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWFpcGo4N0hzbHh0bXJZRjQ4STlucVB2dklja0s1N2dfaHN2c192akh1MVpBRXhrcmx5VkdiVy1ReHlZVTh3QVVCTXZ6dWN4bjhIeTdGYXllandvWVhtRHBFN1BzMTdZZ0lqRldQR1RUNFNkSlFWbjM1NTI5eENrUU12TjlPOVl5NE5PSzlsaXBNbXhQXzZEdVRJMTNGdE5XV3pndlBvVmd6TGNBeHd3QmhEUlQ5Z0xobUJSb1owdFZLZnFvU1ppQl9DOXVraG9VRkQtN2ExM0xEVE80ejRjdGQ5c1NyWDR0QW1qMzQ2VVl0YU1r?oc=5",
-    "tipo": "Notícia positiva (lucro, captação, rating melhor)"
    }
   ],
   "anomes": 202609
